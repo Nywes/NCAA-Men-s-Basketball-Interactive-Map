@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "season": "2026-27",
   "source": "api2.acb.com",
   "rosters": {
@@ -2484,7 +2484,7 @@
         "lastName": "Agbo",
         "photo": "https://static.acb.com/media/PRO/00/00/92/60/84/0000926084_5-6_01.jpg",
         "height": 200,
-        "age": 24,
+        "age": 25,
         "nationality": "NGR",
         "position": "Forward",
         "number": "11",
