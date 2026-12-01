@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "season": "2026-27",
   "seasonName": "NBL27",
   "source": "nbl.com.au",
@@ -3499,8 +3499,8 @@
         "height": 198,
         "age": 27,
         "nationality": "AUS",
-        "position": "",
-        "number": "7",
+        "position": "Forward",
+        "number": null,
         "gp": 1,
         "min": 6.9,
         "ppg": 0,

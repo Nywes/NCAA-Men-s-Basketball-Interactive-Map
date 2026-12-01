@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "season": "2026-27",
   "source": "api-live.euroleague.net",
   "rosters": {
@@ -1766,6 +1766,21 @@
       }
     ],
     "BUD": [
+      {
+        "code": "014035",
+        "firstName": "Nate",
+        "lastName": "Mason",
+        "photo": null,
+        "height": 186,
+        "nationality": "USA",
+        "position": "Guard",
+        "number": "2",
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
       {
         "code": "015493",
         "firstName": "Luka",
@@ -5184,7 +5199,7 @@
         "code": "015418",
         "firstName": "Jaden",
         "lastName": "Shackelford",
-        "photo": null,
+        "photo": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTY8/2b2af082-12a5-4a24-9027-4e071dc52b03.png",
         "height": 191,
         "nationality": "USA",
         "position": "Guard",
