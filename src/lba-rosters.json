@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "season": "2026-27",
   "source": "legabasket.it",
   "rosters": {
@@ -484,7 +484,7 @@
         "code": "1",
         "firstName": "Abass Awudu",
         "lastName": "Abass",
-        "photo": null,
+        "photo": "https://lba-media.s3.eu-south-1.amazonaws.com/variants/omyNRFmkhCE4opWa9RpcWtoy/thumb",
         "height": 198,
         "age": 33,
         "nationality": "ITA",
@@ -4228,7 +4228,7 @@
         "lastName": "Melendez",
         "photo": "https://lba-media.s3.eu-south-1.amazonaws.com/variants/5BkBfVhvxxYKBrcN4iNMeXKW/thumb",
         "height": 210,
-        "age": 23,
+        "age": 24,
         "nationality": null,
         "position": "Forward",
         "number": "22",
@@ -5860,7 +5860,7 @@
         "lastName": "Bortolani",
         "photo": "https://lba-media.s3.eu-south-1.amazonaws.com/variants/EYnqsAcTHcLjw8nY76gxQe1Q/thumb",
         "height": 194,
-        "age": 25,
+        "age": 26,
         "nationality": "ITA",
         "position": "Guard",
         "number": "12",

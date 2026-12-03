@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "season": "2026-27",
   "source": "api2.acb.com",
   "rosters": {
@@ -2794,7 +2794,7 @@
         "lastName": "Forrest",
         "photo": "https://static.acb.com/media/PRO/00/00/92/68/65/0000926865_5-6_01.jpg",
         "height": 183,
-        "age": 26,
+        "age": 27,
         "nationality": "JAM",
         "position": "Guard",
         "number": "1",
@@ -6084,7 +6084,7 @@
         "code": "30001134",
         "firstName": "Shannon",
         "lastName": "Evans II",
-        "photo": "https://static.acb.com/media/PRO/00/00/95/27/58/0000952758_5-6_01.jpeg",
+        "photo": "https://static.acb.com/media/PRO/00/00/95/56/46/0000955646_5-6_01.jpg",
         "height": 185,
         "age": 32,
         "nationality": "GUI",

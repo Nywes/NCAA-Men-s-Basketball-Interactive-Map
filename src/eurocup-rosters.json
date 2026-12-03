@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "season": "2026-27",
   "source": "api-live.euroleague.net",
   "rosters": {
@@ -6231,6 +6231,21 @@
     ],
     "KLA": [
       {
+        "code": "014362",
+        "firstName": "Aironas",
+        "lastName": "Zymantas",
+        "photo": null,
+        "height": 202,
+        "nationality": "LTU",
+        "position": "Forward",
+        "number": "24",
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
+      {
         "code": "011334",
         "firstName": "Rytis",
         "lastName": "Sakaitis",
@@ -7741,6 +7756,21 @@
       }
     ],
     "BGS": [
+      {
+        "code": "010677",
+        "firstName": "Shannon",
+        "lastName": "Evans",
+        "photo": null,
+        "height": 185,
+        "nationality": "GUI",
+        "position": "Guard",
+        "number": "2",
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
       {
         "code": "005379",
         "firstName": "Vlatko",

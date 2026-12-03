@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "season": "2026-27",
   "seasonName": "NBL27",
   "source": "nbl.com.au",
@@ -85,19 +85,19 @@
       "group": null,
       "teamId": "3164912c-7e74-463b-8fc3-5f7d45edfcc6",
       "name": "Adelaide 36ers",
-      "wins": 7,
+      "wins": 8,
       "losses": 7,
-      "winPct": 50,
+      "winPct": 53.3,
       "lastFive": [
-        "W",
         "L",
         "W",
         "W",
-        "L"
+        "L",
+        "W"
       ],
-      "pointsFor": 1305,
-      "pointsAgainst": 1305,
-      "diff": 0
+      "pointsFor": 1391,
+      "pointsAgainst": 1380,
+      "diff": 11
     },
     {
       "rank": 6,
@@ -162,18 +162,18 @@
       "teamId": "3bdb8ad6-7cf0-464d-b62c-eaca9145d06e",
       "name": "South East Melbourne Phoenix",
       "wins": 5,
-      "losses": 10,
-      "winPct": 33.3,
+      "losses": 11,
+      "winPct": 31.3,
       "lastFive": [
         "L",
         "L",
-        "L",
         "W",
+        "L",
         "L"
       ],
-      "pointsFor": 1466,
-      "pointsAgainst": 1466,
-      "diff": 0
+      "pointsFor": 1541,
+      "pointsAgainst": 1552,
+      "diff": -11
     },
     {
       "rank": 10,
