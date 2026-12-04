@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "season": "2026-27",
   "seasonName": "NBL27",
   "source": "nbl.com.au",
@@ -104,19 +104,19 @@
       "group": null,
       "teamId": "bc5327d5-322e-4796-b103-4c3b63869edb",
       "name": "Perth Wildcats",
-      "wins": 7,
+      "wins": 8,
       "losses": 7,
-      "winPct": 50,
+      "winPct": 53.3,
       "lastFive": [
         "L",
+        "W",
+        "W",
         "L",
-        "W",
-        "W",
-        "L"
+        "W"
       ],
-      "pointsFor": 1334,
-      "pointsAgainst": 1369,
-      "diff": -35
+      "pointsFor": 1435,
+      "pointsAgainst": 1454,
+      "diff": -19
     },
     {
       "rank": 7,
@@ -124,18 +124,18 @@
       "teamId": "f8185bc5-2674-4293-a2a7-aeb8c7549b30",
       "name": "Brisbane Bullets",
       "wins": 7,
-      "losses": 8,
-      "winPct": 46.7,
+      "losses": 9,
+      "winPct": 43.8,
       "lastFive": [
+        "L",
+        "L",
+        "L",
         "W",
-        "L",
-        "L",
-        "L",
-        "W"
+        "L"
       ],
-      "pointsFor": 1436,
-      "pointsAgainst": 1493,
-      "diff": -57
+      "pointsFor": 1521,
+      "pointsAgainst": 1594,
+      "diff": -73
     },
     {
       "rank": 8,

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "season": "2026-27",
   "source": "api2.acb.com",
   "rosters": {
@@ -740,7 +740,7 @@
         "lastName": "Baugh",
         "photo": "https://static.acb.com/media/PRO/00/00/92/77/73/0000927773_5-6_01.jpg",
         "height": 191,
-        "age": 25,
+        "age": 26,
         "nationality": "COD",
         "position": "Guard",
         "number": "12",

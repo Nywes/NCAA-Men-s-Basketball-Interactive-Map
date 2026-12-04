@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "season": "2026-27",
   "source": "api-live.euroleague.net",
   "rosters": {
@@ -371,7 +371,7 @@
         "firstName": "Christian",
         "lastName": "Vital",
         "photo": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTPs/a39fb19d-cbb6-4a45-988c-4f0a3f68506d.png",
-        "height": null,
+        "height": 191,
         "nationality": "USA",
         "position": "Guard",
         "number": "1",
@@ -4490,9 +4490,9 @@
       {
         "code": "014863",
         "firstName": "Bamba",
-        "lastName": "Tijani",
+        "lastName": "Tj",
         "photo": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnOS4/bd2f93eb-6762-47c5-b9d5-3820c19078df.png",
-        "height": null,
+        "height": 194,
         "nationality": "SEN",
         "position": "Forward",
         "number": "1",
@@ -10368,6 +10368,21 @@
       }
     ],
     "BUR": [
+      {
+        "code": "008038",
+        "firstName": "Chasson",
+        "lastName": "Randle",
+        "photo": null,
+        "height": 188,
+        "nationality": "USA",
+        "position": "Guard",
+        "number": "25",
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
       {
         "code": "009299",
         "firstName": "Mantas",

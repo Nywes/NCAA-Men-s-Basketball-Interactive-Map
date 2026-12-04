@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "seasonsRange": "E2019–E2026",
   "source": "api-live.euroleague.net (résultats agrégés localement)",
   "byClub": {
@@ -50,17 +50,17 @@
         "name": "FC Barcelona",
         "logo": "https://media-cdn.incrowdsports.com/35dfa503-e417-481f-963a-bdf6f013763e.png"
       },
-      "wins": 9,
+      "wins": 10,
       "losses": 6,
-      "totalMeetings": 15,
+      "totalMeetings": 16,
       "lastMeeting": {
-        "date": "2026-01-16T20:45:00",
-        "season": "E2025",
+        "date": "2026-12-03T20:45:00",
+        "season": "E2026",
         "phase": "RS",
         "homeCode": "MAD",
-        "homeScore": 80,
+        "homeScore": 89,
         "awayCode": "BAR",
-        "awayScore": 61
+        "awayScore": 77
       }
     },
     "BAR": {
@@ -71,16 +71,16 @@
         "logo": "https://media-cdn.incrowdsports.com/371b0d9b-9250-4c09-bda7-0686cf024657.png"
       },
       "wins": 6,
-      "losses": 9,
-      "totalMeetings": 15,
+      "losses": 10,
+      "totalMeetings": 16,
       "lastMeeting": {
-        "date": "2026-01-16T20:45:00",
-        "season": "E2025",
+        "date": "2026-12-03T20:45:00",
+        "season": "E2026",
         "phase": "RS",
         "homeCode": "MAD",
-        "homeScore": 80,
+        "homeScore": 89,
         "awayCode": "BAR",
-        "awayScore": 61
+        "awayScore": 77
       }
     },
     "PAR": {
