@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "season": "2026-27",
   "source": "api-live.euroleague.net",
   "rosters": {
@@ -8520,6 +8520,21 @@
     ],
     "BCR": [
       {
+        "code": "013269",
+        "firstName": "Myles",
+        "lastName": "Cale",
+        "photo": null,
+        "height": 198,
+        "nationality": "USA",
+        "position": "Guard",
+        "number": "20",
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
+      {
         "code": "015260",
         "firstName": "Kelly",
         "lastName": "Olynyk",
@@ -10372,7 +10387,7 @@
         "code": "008038",
         "firstName": "Chasson",
         "lastName": "Randle",
-        "photo": null,
+        "photo": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHIVrs4/1b5d8cea-d9f2-4613-b6b5-2cbb9a54db9a.png",
         "height": 188,
         "nationality": "USA",
         "position": "Guard",
