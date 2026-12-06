@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "season": "2026-27",
   "seasonName": "NBL27",
   "source": "nbl.com.au",
@@ -28,41 +28,22 @@
       "group": null,
       "teamId": "41c8f340-4d0a-4d68-a3c7-1b31f643f803",
       "name": "Melbourne United",
-      "wins": 10,
+      "wins": 11,
       "losses": 6,
-      "winPct": 62.5,
+      "winPct": 64.7,
       "lastFive": [
-        "W",
         "L",
+        "W",
         "W",
         "W",
         "W"
       ],
-      "pointsFor": 1577,
-      "pointsAgainst": 1477,
-      "diff": 100
+      "pointsFor": 1678,
+      "pointsAgainst": 1558,
+      "diff": 120
     },
     {
       "rank": 3,
-      "group": null,
-      "teamId": "39fc4268-0cdf-455f-9ca1-12e344064000",
-      "name": "Sydney Kings",
-      "wins": 9,
-      "losses": 6,
-      "winPct": 60,
-      "lastFive": [
-        "W",
-        "L",
-        "W",
-        "L",
-        "L"
-      ],
-      "pointsFor": 1473,
-      "pointsAgainst": 1381,
-      "diff": 92
-    },
-    {
-      "rank": 4,
       "group": null,
       "teamId": "6bf2a6e3-2626-491d-962b-48805205c06e",
       "name": "Cairns Taipans",
@@ -81,23 +62,42 @@
       "diff": -48
     },
     {
+      "rank": 4,
+      "group": null,
+      "teamId": "39fc4268-0cdf-455f-9ca1-12e344064000",
+      "name": "Sydney Kings",
+      "wins": 9,
+      "losses": 7,
+      "winPct": 56.3,
+      "lastFive": [
+        "L",
+        "W",
+        "L",
+        "L",
+        "L"
+      ],
+      "pointsFor": 1562,
+      "pointsAgainst": 1471,
+      "diff": 91
+    },
+    {
       "rank": 5,
       "group": null,
       "teamId": "bc5327d5-322e-4796-b103-4c3b63869edb",
       "name": "Perth Wildcats",
-      "wins": 8,
+      "wins": 9,
       "losses": 7,
-      "winPct": 53.3,
+      "winPct": 56.3,
       "lastFive": [
-        "L",
         "W",
         "W",
         "L",
+        "W",
         "W"
       ],
-      "pointsFor": 1435,
-      "pointsAgainst": 1454,
-      "diff": -19
+      "pointsFor": 1525,
+      "pointsAgainst": 1543,
+      "diff": -18
     },
     {
       "rank": 6,
@@ -124,18 +124,18 @@
       "teamId": "f8185bc5-2674-4293-a2a7-aeb8c7549b30",
       "name": "Brisbane Bullets",
       "wins": 7,
-      "losses": 9,
-      "winPct": 43.8,
+      "losses": 10,
+      "winPct": 41.2,
       "lastFive": [
         "L",
         "L",
-        "L",
         "W",
+        "L",
         "L"
       ],
-      "pointsFor": 1521,
-      "pointsAgainst": 1594,
-      "diff": -73
+      "pointsFor": 1602,
+      "pointsAgainst": 1695,
+      "diff": -93
     },
     {
       "rank": 8,

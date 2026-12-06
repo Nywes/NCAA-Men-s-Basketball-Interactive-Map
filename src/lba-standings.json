@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "season": "2026-27",
   "source": "legabasket.it",
   "standings": [
@@ -27,19 +27,19 @@
       "group": null,
       "teamId": "42",
       "name": "Napoli Basketball",
-      "wins": 7,
+      "wins": 8,
       "losses": 2,
-      "winPct": 77.8,
+      "winPct": 80,
       "lastFive": [
         "W",
         "W",
         "W",
-        "W",
-        "L"
+        "L",
+        "W"
       ],
-      "pointsFor": 832,
-      "pointsAgainst": 795,
-      "diff": 37
+      "pointsFor": 925,
+      "pointsAgainst": 885,
+      "diff": 40
     },
     {
       "rank": 3,
@@ -120,30 +120,30 @@
     {
       "rank": 7,
       "group": null,
-      "teamId": "63",
-      "name": "Tezenis Verona",
-      "wins": 5,
+      "teamId": "61",
+      "name": "Umana Reyer Venezia",
+      "wins": 6,
       "losses": 4,
-      "winPct": 55.6,
+      "winPct": 60,
       "lastFive": [
         "L",
-        "L",
-        "L",
         "W",
+        "W",
+        "L",
         "W"
       ],
-      "pointsFor": 805,
-      "pointsAgainst": 815,
-      "diff": -10
+      "pointsFor": 866,
+      "pointsAgainst": 870,
+      "diff": -4
     },
     {
       "rank": 8,
       "group": null,
-      "teamId": "61",
-      "name": "Umana Reyer Venezia",
+      "teamId": "63",
+      "name": "Tezenis Verona",
       "wins": 5,
-      "losses": 4,
-      "winPct": 55.6,
+      "losses": 5,
+      "winPct": 50,
       "lastFive": [
         "L",
         "L",
@@ -151,9 +151,9 @@
         "W",
         "L"
       ],
-      "pointsFor": 774,
-      "pointsAgainst": 797,
-      "diff": -23
+      "pointsFor": 895,
+      "pointsAgainst": 908,
+      "diff": -13
     },
     {
       "rank": 9,
@@ -177,25 +177,6 @@
     {
       "rank": 10,
       "group": null,
-      "teamId": "57",
-      "name": "APU Old Wild West Udine",
-      "wins": 4,
-      "losses": 5,
-      "winPct": 44.4,
-      "lastFive": [
-        "L",
-        "W",
-        "W",
-        "L",
-        "L"
-      ],
-      "pointsFor": 728,
-      "pointsAgainst": 742,
-      "diff": -14
-    },
-    {
-      "rank": 11,
-      "group": null,
       "teamId": "106",
       "name": "Pallacanestro Trieste",
       "wins": 4,
@@ -213,23 +194,42 @@
       "diff": 36
     },
     {
-      "rank": 12,
+      "rank": 11,
       "group": null,
-      "teamId": "111",
-      "name": "Bertram Derthona Tortona",
+      "teamId": "57",
+      "name": "APU Old Wild West Udine",
       "wins": 4,
       "losses": 5,
       "winPct": 44.4,
       "lastFive": [
         "L",
+        "W",
+        "W",
+        "L",
+        "L"
+      ],
+      "pointsFor": 728,
+      "pointsAgainst": 742,
+      "diff": -14
+    },
+    {
+      "rank": 12,
+      "group": null,
+      "teamId": "111",
+      "name": "Bertram Derthona Tortona",
+      "wins": 4,
+      "losses": 6,
+      "winPct": 40,
+      "lastFive": [
         "L",
         "W",
         "W",
-        "W"
+        "W",
+        "L"
       ],
-      "pointsFor": 775,
-      "pointsAgainst": 809,
-      "diff": -34
+      "pointsFor": 848,
+      "pointsAgainst": 901,
+      "diff": -53
     },
     {
       "rank": 13,
