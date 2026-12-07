@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "season": "2026-27",
   "source": "api-live.euroleague.net",
   "rosters": {
@@ -229,7 +229,7 @@
         "lastName": "Russell",
         "photo": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnONz/bcca0fec-d463-42c1-942e-4d32eaebec50.png",
         "height": 180,
-        "nationality": "USA",
+        "nationality": "ROU",
         "position": "Guard",
         "number": "11",
         "leagueRank": {

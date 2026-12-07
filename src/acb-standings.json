@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "season": "2026-27",
   "source": "api2.acb.com",
   "standings": [
@@ -25,6 +25,25 @@
     {
       "rank": 2,
       "group": null,
+      "teamId": "13",
+      "name": "Valencia Basket",
+      "wins": 8,
+      "losses": 2,
+      "winPct": 80,
+      "lastFive": [
+        "W",
+        "W",
+        "W",
+        "W",
+        "W"
+      ],
+      "pointsFor": 1035,
+      "pointsAgainst": 911,
+      "diff": 124
+    },
+    {
+      "rank": 3,
+      "group": null,
       "teamId": "28",
       "name": "La Laguna Tenerife",
       "wins": 8,
@@ -42,26 +61,26 @@
       "diff": 86
     },
     {
-      "rank": 3,
+      "rank": 4,
       "group": null,
-      "teamId": "13",
-      "name": "Valencia Basket",
-      "wins": 7,
-      "losses": 2,
-      "winPct": 77.77777777777777,
+      "teamId": "3",
+      "name": "Kosner Baskonia",
+      "wins": 6,
+      "losses": 4,
+      "winPct": 60,
       "lastFive": [
         "W",
         "W",
-        "W",
-        "W",
+        "L",
+        "L",
         "W"
       ],
-      "pointsFor": 934,
-      "pointsAgainst": 824,
-      "diff": 110
+      "pointsFor": 928,
+      "pointsAgainst": 869,
+      "diff": 59
     },
     {
-      "rank": 4,
+      "rank": 5,
       "group": null,
       "teamId": "2",
       "name": "Barça",
@@ -80,7 +99,7 @@
       "diff": 26
     },
     {
-      "rank": 5,
+      "rank": 6,
       "group": null,
       "teamId": "25",
       "name": "Río Breogán",
@@ -99,7 +118,7 @@
       "diff": 25
     },
     {
-      "rank": 6,
+      "rank": 7,
       "group": null,
       "teamId": "16",
       "name": "Casademont Zaragoza",
@@ -118,7 +137,7 @@
       "diff": 25
     },
     {
-      "rank": 7,
+      "rank": 8,
       "group": null,
       "teamId": "4",
       "name": "Surne Bilbao",
@@ -137,42 +156,23 @@
       "diff": 6
     },
     {
-      "rank": 8,
-      "group": null,
-      "teamId": "3",
-      "name": "Kosner Baskonia",
-      "wins": 5,
-      "losses": 4,
-      "winPct": 55.55555555555556,
-      "lastFive": [
-        "L",
-        "W",
-        "W",
-        "L",
-        "L"
-      ],
-      "pointsFor": 829,
-      "pointsAgainst": 772,
-      "diff": 57
-    },
-    {
       "rank": 9,
       "group": null,
       "teamId": "14",
       "name": "Unicaja",
       "wins": 5,
-      "losses": 4,
-      "winPct": 55.55555555555556,
+      "losses": 5,
+      "winPct": 50,
       "lastFive": [
-        "W",
         "L",
         "L",
         "W",
-        "W"
+        "W",
+        "L"
       ],
-      "pointsFor": 797,
-      "pointsAgainst": 744,
-      "diff": 53
+      "pointsFor": 884,
+      "pointsAgainst": 845,
+      "diff": 39
     },
     {
       "rank": 10,
@@ -199,18 +199,18 @@
       "teamId": "12",
       "name": "UCAM Murcia",
       "wins": 4,
-      "losses": 5,
-      "winPct": 44.44444444444444,
+      "losses": 6,
+      "winPct": 40,
       "lastFive": [
-        "W",
         "W",
         "L",
         "W",
+        "L",
         "L"
       ],
-      "pointsFor": 787,
-      "pointsAgainst": 803,
-      "diff": -16
+      "pointsFor": 884,
+      "pointsAgainst": 902,
+      "diff": -18
     },
     {
       "rank": 12,
@@ -275,37 +275,37 @@
       "teamId": "8",
       "name": "Asisa Joventut",
       "wins": 3,
-      "losses": 6,
-      "winPct": 33.333333333333336,
+      "losses": 7,
+      "winPct": 30,
       "lastFive": [
         "L",
         "L",
-        "L",
         "W",
+        "L",
         "L"
       ],
-      "pointsFor": 812,
-      "pointsAgainst": 814,
-      "diff": -2
+      "pointsFor": 890,
+      "pointsAgainst": 900,
+      "diff": -10
     },
     {
       "rank": 16,
       "group": null,
       "teamId": "549",
       "name": "Recoletas Salud San Pablo Burgos",
-      "wins": 2,
+      "wins": 3,
       "losses": 7,
-      "winPct": 22.22222222222222,
+      "winPct": 30,
       "lastFive": [
-        "W",
         "L",
         "L",
         "L",
-        "L"
+        "L",
+        "W"
       ],
-      "pointsFor": 802,
-      "pointsAgainst": 838,
-      "diff": -36
+      "pointsFor": 888,
+      "pointsAgainst": 916,
+      "diff": -28
     },
     {
       "rank": 17,

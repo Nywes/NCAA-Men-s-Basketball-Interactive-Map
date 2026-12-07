@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "season": "2026-27",
   "source": "api-live.euroleague.net",
   "rosters": {
@@ -2125,6 +2125,36 @@
       }
     ],
     "LJU": [
+      {
+        "code": "014604",
+        "firstName": "Besir",
+        "lastName": "Briant",
+        "photo": null,
+        "height": 206,
+        "nationality": "TUR",
+        "position": "Center",
+        "number": "17",
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
+      {
+        "code": "014149",
+        "firstName": "Roman",
+        "lastName": "Kolka",
+        "photo": null,
+        "height": 201,
+        "nationality": "SLO",
+        "position": "Forward",
+        "number": "18",
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
       {
         "code": "015395",
         "firstName": "Uros",
@@ -5558,6 +5588,21 @@
     ],
     "MRO": [
       {
+        "code": "013943",
+        "firstName": "Daron",
+        "lastName": "Russell",
+        "photo": null,
+        "height": 180,
+        "nationality": "ROU",
+        "position": "Guard",
+        "number": "1",
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
+      {
         "code": "015235",
         "firstName": "Hunter",
         "lastName": "Tyson",
@@ -6925,6 +6970,21 @@
     ],
     "PAO": [
       {
+        "code": "012795",
+        "firstName": "Justin",
+        "lastName": "Anderson",
+        "photo": null,
+        "height": 198,
+        "nationality": "USA",
+        "position": "Forward",
+        "number": "11",
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
+      {
         "code": "LCZ",
         "firstName": "Donatas",
         "lastName": "Motiejunas",
@@ -8157,6 +8217,36 @@
       }
     ],
     "RIG": [
+      {
+        "code": "010268",
+        "firstName": "Oleksandr",
+        "lastName": "Kobzystyi",
+        "photo": null,
+        "height": 201,
+        "nationality": "UKR",
+        "position": "Forward",
+        "number": "66",
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
+      {
+        "code": "015562",
+        "firstName": "Jordan",
+        "lastName": "Tillmon",
+        "photo": null,
+        "height": 188,
+        "nationality": "USA",
+        "position": "Guard",
+        "number": "23",
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
       {
         "code": "015399",
         "firstName": "Ody",
@@ -10024,6 +10114,21 @@
       }
     ],
     "WRO": [
+      {
+        "code": "012777",
+        "firstName": "Jakub",
+        "lastName": "Urbaniak",
+        "photo": null,
+        "height": 206,
+        "nationality": "POL",
+        "position": "Forward",
+        "number": "7",
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
       {
         "code": "013925",
         "firstName": "Jared",

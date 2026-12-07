@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-07",
   "season": "2026-27",
   "source": "easycredit-bbl.de",
   "standings": [
@@ -8,136 +8,155 @@
       "group": null,
       "teamId": "486",
       "name": "FC Bayern München Basketball",
-      "wins": 9,
+      "wins": 10,
       "losses": 1,
-      "winPct": 90,
+      "winPct": 90.91,
       "lastFive": [
-        "L",
+        "W",
         "W",
         "W",
         "W",
         "W"
       ],
-      "pointsFor": 949,
-      "pointsAgainst": 701,
-      "diff": 248
+      "pointsFor": 1027,
+      "pointsAgainst": 773,
+      "diff": 254
     },
     {
       "rank": 2,
       "group": null,
       "teamId": "414",
       "name": "VET-CONCEPT Gladiators Trier",
-      "wins": 7,
+      "wins": 8,
       "losses": 2,
-      "winPct": 77.78,
+      "winPct": 80,
       "lastFive": [
         "W",
         "W",
         "W",
-        "W",
-        "L"
+        "L",
+        "W"
       ],
-      "pointsFor": 868,
-      "pointsAgainst": 781,
-      "diff": 87
+      "pointsFor": 969,
+      "pointsAgainst": 858,
+      "diff": 111
     },
     {
       "rank": 3,
       "group": null,
       "teamId": "551",
       "name": "ROSTOCK SEAWOLVES",
-      "wins": 7,
+      "wins": 8,
       "losses": 3,
-      "winPct": 70,
+      "winPct": 72.73,
       "lastFive": [
-        "L",
+        "W",
         "W",
         "W",
         "W",
         "W"
       ],
-      "pointsFor": 890,
-      "pointsAgainst": 801,
-      "diff": 89
+      "pointsFor": 978,
+      "pointsAgainst": 888,
+      "diff": 90
     },
     {
       "rank": 4,
       "group": null,
-      "teamId": "415",
-      "name": "Telekom Baskets Bonn",
+      "teamId": "426",
+      "name": "SKYLINERS",
       "wins": 7,
       "losses": 3,
       "winPct": 70,
       "lastFive": [
         "L",
-        "W",
+        "L",
         "W",
         "W",
         "W"
       ],
-      "pointsFor": 878,
-      "pointsAgainst": 803,
-      "diff": 75
+      "pointsFor": 885,
+      "pointsAgainst": 844,
+      "diff": 41
     },
     {
       "rank": 5,
       "group": null,
       "teamId": "433",
       "name": "MHP RIESEN Ludwigsburg",
-      "wins": 6,
+      "wins": 7,
       "losses": 4,
-      "winPct": 60,
+      "winPct": 63.64,
       "lastFive": [
+        "L",
+        "L",
         "W",
-        "L",
-        "L",
         "W",
         "W"
       ],
-      "pointsFor": 871,
-      "pointsAgainst": 854,
-      "diff": 17
+      "pointsFor": 959,
+      "pointsAgainst": 935,
+      "diff": 24
     },
     {
       "rank": 6,
       "group": null,
-      "teamId": "428",
-      "name": "SYNTAINICS MBC",
-      "wins": 6,
+      "teamId": "415",
+      "name": "Telekom Baskets Bonn",
+      "wins": 7,
       "losses": 4,
-      "winPct": 60,
+      "winPct": 63.64,
       "lastFive": [
         "W",
         "W",
         "W",
-        "L",
+        "W",
         "L"
       ],
-      "pointsFor": 841,
-      "pointsAgainst": 828,
-      "diff": 13
+      "pointsFor": 950,
+      "pointsAgainst": 881,
+      "diff": 69
     },
     {
       "rank": 7,
       "group": null,
-      "teamId": "426",
-      "name": "SKYLINERS",
-      "wins": 5,
-      "losses": 3,
-      "winPct": 62.5,
+      "teamId": "413",
+      "name": "ALBA BERLIN",
+      "wins": 6,
+      "losses": 5,
+      "winPct": 54.55,
+      "lastFive": [
+        "L",
+        "W",
+        "W",
+        "L",
+        "W"
+      ],
+      "pointsFor": 943,
+      "pointsAgainst": 940,
+      "diff": 3
+    },
+    {
+      "rank": 8,
+      "group": null,
+      "teamId": "428",
+      "name": "SYNTAINICS MBC",
+      "wins": 6,
+      "losses": 5,
+      "winPct": 54.55,
       "lastFive": [
         "W",
         "W",
         "L",
         "L",
-        "W"
+        "L"
       ],
-      "pointsFor": 695,
-      "pointsAgainst": 673,
-      "diff": 22
+      "pointsFor": 912,
+      "pointsAgainst": 907,
+      "diff": 5
     },
     {
-      "rank": 8,
+      "rank": 9,
       "group": null,
       "teamId": "420",
       "name": "BMA365 Bamberg Baskets",
@@ -156,64 +175,26 @@
       "diff": 2
     },
     {
-      "rank": 9,
-      "group": null,
-      "teamId": "413",
-      "name": "ALBA BERLIN",
-      "wins": 5,
-      "losses": 5,
-      "winPct": 50,
-      "lastFive": [
-        "W",
-        "L",
-        "W",
-        "W",
-        "L"
-      ],
-      "pointsFor": 864,
-      "pointsAgainst": 869,
-      "diff": -5
-    },
-    {
       "rank": 10,
-      "group": null,
-      "teamId": "540",
-      "name": "Fitness First Würzburg Baskets",
-      "wins": 4,
-      "losses": 5,
-      "winPct": 44.44,
-      "lastFive": [
-        "W",
-        "W",
-        "L",
-        "L",
-        "L"
-      ],
-      "pointsFor": 745,
-      "pointsAgainst": 763,
-      "diff": -18
-    },
-    {
-      "rank": 11,
       "group": null,
       "teamId": "541",
       "name": "RASTA Vechta",
-      "wins": 4,
+      "wins": 5,
       "losses": 6,
-      "winPct": 40,
+      "winPct": 45.45,
       "lastFive": [
-        "L",
         "W",
         "W",
         "L",
+        "W",
         "W"
       ],
-      "pointsFor": 862,
-      "pointsAgainst": 903,
-      "diff": -41
+      "pointsFor": 972,
+      "pointsAgainst": 1005,
+      "diff": -33
     },
     {
-      "rank": 12,
+      "rank": 11,
       "group": null,
       "teamId": "418",
       "name": "ratiopharm ulm",
@@ -232,42 +213,61 @@
       "diff": -29
     },
     {
-      "rank": 13,
+      "rank": 12,
       "group": null,
       "teamId": "430",
       "name": "EWE Baskets Oldenburg",
       "wins": 4,
-      "losses": 6,
-      "winPct": 40,
+      "losses": 7,
+      "winPct": 36.36,
       "lastFive": [
-        "L",
         "L",
         "W",
         "L",
+        "L",
         "L"
       ],
-      "pointsFor": 746,
-      "pointsAgainst": 837,
-      "diff": -91
+      "pointsFor": 823,
+      "pointsAgainst": 938,
+      "diff": -115
     },
     {
-      "rank": 14,
+      "rank": 13,
       "group": null,
       "teamId": "554",
       "name": "Veolia Towers Hamburg",
       "wins": 4,
-      "losses": 6,
-      "winPct": 40,
+      "losses": 7,
+      "winPct": 36.36,
+      "lastFive": [
+        "L",
+        "W",
+        "W",
+        "W",
+        "L"
+      ],
+      "pointsFor": 949,
+      "pointsAgainst": 1021,
+      "diff": -72
+    },
+    {
+      "rank": 14,
+      "group": null,
+      "teamId": "540",
+      "name": "Fitness First Würzburg Baskets",
+      "wins": 4,
+      "losses": 7,
+      "winPct": 36.36,
       "lastFive": [
         "L",
         "L",
-        "W",
-        "W",
-        "W"
+        "L",
+        "L",
+        "L"
       ],
-      "pointsFor": 847,
-      "pointsAgainst": 911,
-      "diff": -64
+      "pointsFor": 910,
+      "pointsAgainst": 941,
+      "diff": -31
     },
     {
       "rank": 15,
@@ -275,27 +275,65 @@
       "teamId": "485",
       "name": "NINERS Chemnitz",
       "wins": 4,
-      "losses": 6,
-      "winPct": 40,
+      "losses": 7,
+      "winPct": 36.36,
       "lastFive": [
-        "L",
         "W",
         "L",
         "W",
-        "W"
+        "W",
+        "L"
       ],
-      "pointsFor": 901,
-      "pointsAgainst": 879,
-      "diff": 22
+      "pointsFor": 988,
+      "pointsAgainst": 967,
+      "diff": 21
     },
     {
       "rank": 16,
       "group": null,
+      "teamId": "473",
+      "name": "Phoenix Hagen",
+      "wins": 3,
+      "losses": 8,
+      "winPct": 27.27,
+      "lastFive": [
+        "L",
+        "L",
+        "L",
+        "L",
+        "W"
+      ],
+      "pointsFor": 921,
+      "pointsAgainst": 999,
+      "diff": -78
+    },
+    {
+      "rank": 17,
+      "group": null,
       "teamId": "422",
       "name": "Basketball Löwen Braunschweig",
       "wins": 3,
-      "losses": 7,
-      "winPct": 30,
+      "losses": 8,
+      "winPct": 27.27,
+      "lastFive": [
+        "L",
+        "L",
+        "L",
+        "L",
+        "L"
+      ],
+      "pointsFor": 929,
+      "pointsAgainst": 1065,
+      "diff": -136
+    },
+    {
+      "rank": 18,
+      "group": null,
+      "teamId": "483",
+      "name": "Science City Jena",
+      "wins": 2,
+      "losses": 9,
+      "winPct": 18.18,
       "lastFive": [
         "L",
         "L",
@@ -304,46 +342,8 @@
         "L"
       ],
       "pointsFor": 842,
-      "pointsAgainst": 965,
-      "diff": -123
-    },
-    {
-      "rank": 17,
-      "group": null,
-      "teamId": "473",
-      "name": "Phoenix Hagen",
-      "wins": 2,
-      "losses": 8,
-      "winPct": 20,
-      "lastFive": [
-        "W",
-        "L",
-        "L",
-        "L",
-        "L"
-      ],
-      "pointsFor": 845,
-      "pointsAgainst": 925,
-      "diff": -80
-    },
-    {
-      "rank": 18,
-      "group": null,
-      "teamId": "483",
-      "name": "Science City Jena",
-      "wins": 2,
-      "losses": 8,
-      "winPct": 20,
-      "lastFive": [
-        "L",
-        "L",
-        "L",
-        "L",
-        "L"
-      ],
-      "pointsFor": 768,
-      "pointsAgainst": 892,
-      "diff": -124
+      "pointsAgainst": 968,
+      "diff": -126
     }
   ]
 }
