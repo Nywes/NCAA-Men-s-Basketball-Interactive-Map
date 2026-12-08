@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "season": "2026-27",
   "source": "legabasket.it",
   "standings": [
@@ -8,19 +8,19 @@
       "group": null,
       "teamId": "6",
       "name": "Virtus Costa Bologna",
-      "wins": 8,
+      "wins": 9,
       "losses": 1,
-      "winPct": 88.9,
+      "winPct": 90,
       "lastFive": [
-        "W",
         "L",
+        "W",
         "W",
         "W",
         "W"
       ],
-      "pointsFor": 880,
-      "pointsAgainst": 787,
-      "diff": 93
+      "pointsFor": 980,
+      "pointsAgainst": 867,
+      "diff": 113
     },
     {
       "rank": 2,
@@ -104,18 +104,18 @@
       "teamId": "107",
       "name": "Nutribullet Treviso Basket",
       "wins": 6,
-      "losses": 3,
-      "winPct": 66.7,
+      "losses": 4,
+      "winPct": 60,
       "lastFive": [
-        "W",
         "W",
         "L",
         "W",
+        "L",
         "L"
       ],
-      "pointsFor": 817,
-      "pointsAgainst": 809,
-      "diff": 8
+      "pointsFor": 897,
+      "pointsAgainst": 909,
+      "diff": -12
     },
     {
       "rank": 7,

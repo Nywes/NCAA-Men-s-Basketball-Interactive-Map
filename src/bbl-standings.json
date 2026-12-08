@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "season": "2026-27",
   "source": "easycredit-bbl.de",
   "standings": [
@@ -7,7 +7,7 @@
       "rank": 1,
       "group": null,
       "teamId": "486",
-      "name": "FC Bayern München Basketball",
+      "name": "FC Bayern Basketball",
       "wins": 10,
       "losses": 1,
       "winPct": 90.91,
@@ -120,21 +120,21 @@
     {
       "rank": 7,
       "group": null,
-      "teamId": "413",
-      "name": "ALBA BERLIN",
+      "teamId": "420",
+      "name": "BMA365 Bamberg Baskets",
       "wins": 6,
       "losses": 5,
       "winPct": 54.55,
       "lastFive": [
-        "L",
-        "W",
         "W",
         "L",
+        "L",
+        "W",
         "W"
       ],
-      "pointsFor": 943,
-      "pointsAgainst": 940,
-      "diff": 3
+      "pointsFor": 953,
+      "pointsAgainst": 930,
+      "diff": 23
     },
     {
       "rank": 8,
@@ -158,21 +158,21 @@
     {
       "rank": 9,
       "group": null,
-      "teamId": "420",
-      "name": "BMA365 Bamberg Baskets",
-      "wins": 5,
+      "teamId": "413",
+      "name": "ALBA BERLIN",
+      "wins": 6,
       "losses": 5,
-      "winPct": 50,
+      "winPct": 54.55,
       "lastFive": [
-        "W",
-        "W",
         "L",
+        "W",
+        "W",
         "L",
         "W"
       ],
-      "pointsFor": 848,
-      "pointsAgainst": 846,
-      "diff": 2
+      "pointsFor": 943,
+      "pointsAgainst": 940,
+      "diff": 3
     },
     {
       "rank": 10,
@@ -196,25 +196,6 @@
     {
       "rank": 11,
       "group": null,
-      "teamId": "418",
-      "name": "ratiopharm ulm",
-      "wins": 4,
-      "losses": 6,
-      "winPct": 40,
-      "lastFive": [
-        "L",
-        "W",
-        "L",
-        "W",
-        "L"
-      ],
-      "pointsFor": 829,
-      "pointsAgainst": 858,
-      "diff": -29
-    },
-    {
-      "rank": 12,
-      "group": null,
       "teamId": "430",
       "name": "EWE Baskets Oldenburg",
       "wins": 4,
@@ -232,7 +213,7 @@
       "diff": -115
     },
     {
-      "rank": 13,
+      "rank": 12,
       "group": null,
       "teamId": "554",
       "name": "Veolia Towers Hamburg",
@@ -251,7 +232,7 @@
       "diff": -72
     },
     {
-      "rank": 14,
+      "rank": 13,
       "group": null,
       "teamId": "540",
       "name": "Fitness First Würzburg Baskets",
@@ -268,6 +249,25 @@
       "pointsFor": 910,
       "pointsAgainst": 941,
       "diff": -31
+    },
+    {
+      "rank": 14,
+      "group": null,
+      "teamId": "418",
+      "name": "ratiopharm ulm",
+      "wins": 4,
+      "losses": 7,
+      "winPct": 36.36,
+      "lastFive": [
+        "W",
+        "L",
+        "W",
+        "L",
+        "L"
+      ],
+      "pointsFor": 913,
+      "pointsAgainst": 963,
+      "diff": -50
     },
     {
       "rank": 15,

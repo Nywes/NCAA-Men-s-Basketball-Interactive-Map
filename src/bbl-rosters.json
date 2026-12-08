@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "season": "2026-27",
   "source": "easycredit-bbl.de",
   "rosters": {
@@ -113,7 +113,7 @@
         "leagueRank": {
           "pts": null,
           "reb": null,
-          "ast": 6
+          "ast": 7
         }
       },
       {
@@ -731,7 +731,7 @@
         "leagueRank": {
           "pts": 9,
           "reb": null,
-          "ast": 3
+          "ast": 4
         }
       },
       {
@@ -787,7 +787,7 @@
         "leagueRank": {
           "pts": null,
           "reb": 12,
-          "ast": 16
+          "ast": 18
         }
       },
       {
@@ -1050,7 +1050,7 @@
         "lastName": "Garrett Jr.",
         "photo": "https://api.basketball-bundesliga.de/images/player/portrait/2026/2001685",
         "height": 201,
-        "age": 31,
+        "age": 32,
         "nationality": "US",
         "position": "Forward",
         "number": "4",
@@ -1181,7 +1181,7 @@
         "leagueRank": {
           "pts": null,
           "reb": null,
-          "ast": 5
+          "ast": 6
         }
       },
       {
@@ -1274,7 +1274,7 @@
         "lastName": "Ilic",
         "photo": "https://api.basketball-bundesliga.de/images/player/portrait/2026/2002010",
         "height": 188,
-        "age": 17,
+        "age": 18,
         "nationality": "DE",
         "position": "Guard",
         "number": "3",
@@ -1728,18 +1728,18 @@
         "nationality": "FR",
         "position": "Forward",
         "number": "11",
-        "gp": 10,
-        "min": 20.3,
-        "ppg": 8.5,
-        "rpg": 3,
-        "apg": 1.5,
-        "spg": 1.2,
+        "gp": 11,
+        "min": 20.4,
+        "ppg": 9.1,
+        "rpg": 3.1,
+        "apg": 1.4,
+        "spg": 1.1,
         "bpg": 0.3,
-        "tov": 1.2,
-        "p2": 61,
-        "p3": 25,
+        "tov": 1.5,
+        "p2": 62.2,
+        "p3": 30.8,
         "ft": 66.7,
-        "pir": 9.2,
+        "pir": 9.4,
         "leagueRank": {
           "pts": null,
           "reb": null,
@@ -1756,22 +1756,22 @@
         "nationality": "DE",
         "position": "Guard",
         "number": "4",
-        "gp": 0,
-        "min": null,
-        "ppg": null,
-        "rpg": null,
-        "apg": null,
-        "spg": null,
-        "bpg": null,
-        "tov": null,
-        "p2": null,
+        "gp": 1,
+        "min": 18.6,
+        "ppg": 5,
+        "rpg": 1,
+        "apg": 7,
+        "spg": 4,
+        "bpg": 0,
+        "tov": 6,
+        "p2": 25,
         "p3": null,
-        "ft": null,
-        "pir": null,
+        "ft": 33.3,
+        "pir": 3,
         "leagueRank": {
           "pts": null,
           "reb": null,
-          "ast": null
+          "ast": 1
         }
       },
       {
@@ -1784,20 +1784,20 @@
         "nationality": "DE",
         "position": "Forward",
         "number": "12",
-        "gp": 10,
-        "min": 30.6,
-        "ppg": 15.7,
-        "rpg": 4.9,
+        "gp": 11,
+        "min": 29.5,
+        "ppg": 14.8,
+        "rpg": 4.5,
         "apg": 2.2,
-        "spg": 1.5,
-        "bpg": 0.7,
-        "tov": 1.4,
-        "p2": 56.4,
+        "spg": 1.4,
+        "bpg": 0.6,
+        "tov": 1.5,
+        "p2": 56.6,
         "p3": 46.4,
-        "ft": 68.2,
-        "pir": 17.3,
+        "ft": 65.2,
+        "pir": 16,
         "leagueRank": {
-          "pts": 12,
+          "pts": 15,
           "reb": null,
           "ast": null
         }
@@ -1812,18 +1812,18 @@
         "nationality": "DE",
         "position": "Guard",
         "number": "8",
-        "gp": 10,
-        "min": 13.7,
-        "ppg": 5.6,
-        "rpg": 1.2,
-        "apg": 1.2,
-        "spg": 0.6,
+        "gp": 11,
+        "min": 13.3,
+        "ppg": 5.4,
+        "rpg": 1.1,
+        "apg": 1.1,
+        "spg": 0.5,
         "bpg": 0,
-        "tov": 1.6,
+        "tov": 1.5,
         "p2": 46.2,
-        "p3": 36.4,
+        "p3": 37.1,
         "ft": 100,
-        "pir": 4.2,
+        "pir": 4,
         "leagueRank": {
           "pts": null,
           "reb": null,
@@ -1840,18 +1840,18 @@
         "nationality": "FR",
         "position": "Guard",
         "number": "0",
-        "gp": 10,
-        "min": 18.9,
-        "ppg": 6.9,
-        "rpg": 2.9,
-        "apg": 2.7,
-        "spg": 0.7,
+        "gp": 11,
+        "min": 19,
+        "ppg": 6.7,
+        "rpg": 3.1,
+        "apg": 2.8,
+        "spg": 0.6,
         "bpg": 0.3,
-        "tov": 1.1,
-        "p2": 42.1,
-        "p3": 25,
-        "ft": 71.4,
-        "pir": 7.1,
+        "tov": 1.6,
+        "p2": 42.9,
+        "p3": 24.3,
+        "ft": 73.3,
+        "pir": 6.8,
         "leagueRank": {
           "pts": null,
           "reb": null,
@@ -1868,18 +1868,18 @@
         "nationality": "US",
         "position": "Forward",
         "number": "2",
-        "gp": 10,
-        "min": 30.7,
-        "ppg": 11.8,
-        "rpg": 2.1,
-        "apg": 2.8,
-        "spg": 1,
-        "bpg": 0.1,
-        "tov": 2.1,
-        "p2": 58.6,
-        "p3": 26.2,
+        "gp": 11,
+        "min": 30.5,
+        "ppg": 11.9,
+        "rpg": 2.2,
+        "apg": 2.5,
+        "spg": 0.9,
+        "bpg": 0.2,
+        "tov": 2.5,
+        "p2": 58.1,
+        "p3": 28.6,
         "ft": 89.5,
-        "pir": 10,
+        "pir": 9.5,
         "leagueRank": {
           "pts": null,
           "reb": null,
@@ -1896,18 +1896,18 @@
         "nationality": "US",
         "position": "Guard",
         "number": "30",
-        "gp": 9,
-        "min": 27.5,
-        "ppg": 13.4,
+        "gp": 10,
+        "min": 27.3,
+        "ppg": 13.7,
         "rpg": 3.7,
-        "apg": 2.6,
-        "spg": 0.7,
+        "apg": 2.3,
+        "spg": 0.9,
         "bpg": 0.1,
         "tov": 1.1,
-        "p2": 51.9,
-        "p3": 35.9,
-        "ft": 71.4,
-        "pir": 12.7,
+        "p2": 54.2,
+        "p3": 31.8,
+        "ft": 73.8,
+        "pir": 12.8,
         "leagueRank": {
           "pts": null,
           "reb": null,
@@ -1924,17 +1924,17 @@
         "nationality": "FR",
         "position": "Center",
         "number": "94",
-        "gp": 10,
-        "min": 22.3,
-        "ppg": 10.8,
-        "rpg": 5.9,
+        "gp": 11,
+        "min": 22.1,
+        "ppg": 10.7,
+        "rpg": 5.8,
         "apg": 1.3,
         "spg": 1.2,
-        "bpg": 1.4,
-        "tov": 1.5,
-        "p2": 66,
-        "p3": 27.6,
-        "ft": 73.7,
+        "bpg": 1.5,
+        "tov": 1.4,
+        "p2": 66.7,
+        "p3": 28.1,
+        "ft": 71.4,
         "pir": 14.7,
         "leagueRank": {
           "pts": null,
@@ -1980,15 +1980,15 @@
         "nationality": "DE",
         "position": "Forward",
         "number": "3",
-        "gp": 8,
-        "min": 5.3,
-        "ppg": 0.6,
+        "gp": 9,
+        "min": 5.5,
+        "ppg": 0.8,
         "rpg": 1,
         "apg": 0.1,
         "spg": 0.1,
         "bpg": 0,
-        "tov": 0.1,
-        "p2": 33.3,
+        "tov": 0.3,
+        "p2": 50,
         "p3": null,
         "ft": 50,
         "pir": 1.1,
@@ -2120,18 +2120,18 @@
         "nationality": "FR",
         "position": "Guard",
         "number": "43",
-        "gp": 2,
-        "min": 14.7,
-        "ppg": 5.5,
-        "rpg": 3.5,
-        "apg": 0,
-        "spg": 1.5,
-        "bpg": 0,
-        "tov": 0.5,
-        "p2": 60,
+        "gp": 3,
+        "min": 16.4,
+        "ppg": 6,
+        "rpg": 3.7,
+        "apg": 0.3,
+        "spg": 1.7,
+        "bpg": 0.3,
+        "tov": 0.7,
+        "p2": 75,
         "p3": null,
-        "ft": 62.5,
-        "pir": 7.5,
+        "ft": 60,
+        "pir": 9.3,
         "leagueRank": {
           "pts": null,
           "reb": null,
@@ -2232,18 +2232,18 @@
         "nationality": "DE",
         "position": "Center",
         "number": "65",
-        "gp": 2,
-        "min": 11.8,
+        "gp": 3,
+        "min": 11.5,
         "ppg": 2,
-        "rpg": 2,
-        "apg": 1.5,
-        "spg": 0.5,
+        "rpg": 3,
+        "apg": 1,
+        "spg": 0.3,
         "bpg": 0,
         "tov": 1,
-        "p2": 100,
+        "p2": 75,
         "p3": null,
         "ft": 0,
-        "pir": 4,
+        "pir": 4.3,
         "leagueRank": {
           "pts": null,
           "reb": null,
@@ -2262,18 +2262,18 @@
         "nationality": "DE",
         "position": "Center",
         "number": "31",
-        "gp": 10,
-        "min": 15,
-        "ppg": 5.6,
-        "rpg": 2.6,
-        "apg": 0.6,
+        "gp": 11,
+        "min": 15.7,
+        "ppg": 5.1,
+        "rpg": 2.9,
+        "apg": 0.7,
         "spg": 0.3,
-        "bpg": 0.6,
+        "bpg": 0.7,
         "tov": 0.4,
-        "p2": 62.5,
+        "p2": 60.6,
         "p3": 0,
         "ft": 94.1,
-        "pir": 7.7,
+        "pir": 7.6,
         "leagueRank": {
           "pts": null,
           "reb": null,
@@ -2290,18 +2290,18 @@
         "nationality": "CZ",
         "position": "Guard",
         "number": "11",
-        "gp": 10,
-        "min": 22.5,
-        "ppg": 12.4,
+        "gp": 11,
+        "min": 22.6,
+        "ppg": 12,
         "rpg": 1.9,
-        "apg": 2,
+        "apg": 1.9,
         "spg": 1.5,
         "bpg": 0.1,
-        "tov": 2,
-        "p2": 46.5,
-        "p3": 52.1,
+        "tov": 1.9,
+        "p2": 42.9,
+        "p3": 51.9,
         "ft": 100,
-        "pir": 11.3,
+        "pir": 10.7,
         "leagueRank": {
           "pts": null,
           "reb": null,
@@ -2318,18 +2318,18 @@
         "nationality": "DE",
         "position": "Forward",
         "number": "1",
-        "gp": 10,
-        "min": 13.1,
-        "ppg": 2.7,
-        "rpg": 2.2,
-        "apg": 0.6,
-        "spg": 0.1,
+        "gp": 11,
+        "min": 12.9,
+        "ppg": 3.2,
+        "rpg": 2,
+        "apg": 0.5,
+        "spg": 0.2,
         "bpg": 0.3,
         "tov": 0.5,
-        "p2": 76.9,
-        "p3": 11.1,
+        "p2": 78.6,
+        "p3": 27.3,
         "ft": 66.7,
-        "pir": 4.1,
+        "pir": 4.5,
         "leagueRank": {
           "pts": null,
           "reb": null,
@@ -2346,16 +2346,16 @@
         "nationality": "DE",
         "position": "Guard",
         "number": "77",
-        "gp": 9,
+        "gp": 10,
         "min": 18.1,
-        "ppg": 8.6,
-        "rpg": 4.4,
-        "apg": 1.9,
-        "spg": 0.6,
-        "bpg": 0.4,
-        "tov": 1.3,
-        "p2": 50,
-        "p3": 36.7,
+        "ppg": 8.1,
+        "rpg": 4.6,
+        "apg": 1.8,
+        "spg": 0.8,
+        "bpg": 0.5,
+        "tov": 1.5,
+        "p2": 51.6,
+        "p3": 35.5,
         "ft": 69.6,
         "pir": 10.1,
         "leagueRank": {
@@ -2374,18 +2374,18 @@
         "nationality": "DE",
         "position": "Forward",
         "number": "66",
-        "gp": 10,
-        "min": 18.4,
-        "ppg": 5.2,
-        "rpg": 3.1,
-        "apg": 0.8,
-        "spg": 0.7,
+        "gp": 11,
+        "min": 18.1,
+        "ppg": 5.3,
+        "rpg": 2.9,
+        "apg": 0.7,
+        "spg": 0.6,
         "bpg": 0.1,
-        "tov": 0.9,
-        "p2": 34.3,
-        "p3": 28.6,
+        "tov": 0.8,
+        "p2": 37.5,
+        "p3": 26.1,
         "ft": 58.8,
-        "pir": 4.5,
+        "pir": 4.4,
         "leagueRank": {
           "pts": null,
           "reb": null,
@@ -2430,22 +2430,22 @@
         "nationality": "US",
         "position": "Guard",
         "number": "10",
-        "gp": 10,
-        "min": 21.5,
-        "ppg": 7.1,
+        "gp": 11,
+        "min": 21.8,
+        "ppg": 8,
         "rpg": 3.3,
-        "apg": 3.5,
-        "spg": 2.2,
+        "apg": 4.3,
+        "spg": 2.5,
         "bpg": 0.7,
-        "tov": 2.1,
-        "p2": 53.3,
-        "p3": 11.4,
-        "ft": 64.7,
-        "pir": 8.9,
+        "tov": 2.5,
+        "p2": 57.7,
+        "p3": 13.5,
+        "ft": 68.4,
+        "pir": 10.8,
         "leagueRank": {
           "pts": null,
           "reb": null,
-          "ast": null
+          "ast": 16
         }
       },
       {
@@ -2514,20 +2514,20 @@
         "nationality": "US",
         "position": "Guard",
         "number": "3",
-        "gp": 10,
+        "gp": 11,
         "min": 21.3,
-        "ppg": 14.6,
+        "ppg": 15.7,
         "rpg": 4.5,
-        "apg": 1.7,
-        "spg": 1.9,
+        "apg": 2.1,
+        "spg": 2,
         "bpg": 0.2,
         "tov": 2.6,
-        "p2": 61,
-        "p3": 39,
-        "ft": 59.1,
-        "pir": 13.7,
+        "p2": 64.1,
+        "p3": 44.7,
+        "ft": 60.9,
+        "pir": 15.7,
         "leagueRank": {
-          "pts": 16,
+          "pts": 12,
           "reb": null,
           "ast": null
         }
@@ -2542,18 +2542,18 @@
         "nationality": "US",
         "position": "Forward",
         "number": "13",
-        "gp": 10,
-        "min": 25.5,
-        "ppg": 12.6,
-        "rpg": 5.2,
-        "apg": 1.6,
-        "spg": 1.2,
+        "gp": 11,
+        "min": 25.6,
+        "ppg": 13.4,
+        "rpg": 5.1,
+        "apg": 1.5,
+        "spg": 1.5,
         "bpg": 0.2,
         "tov": 1.3,
-        "p2": 56.9,
-        "p3": 42.2,
+        "p2": 58.3,
+        "p3": 44,
         "ft": 84.6,
-        "pir": 14.5,
+        "pir": 15.4,
         "leagueRank": {
           "pts": null,
           "reb": null,
@@ -2570,18 +2570,18 @@
         "nationality": "US",
         "position": "Guard",
         "number": "4",
-        "gp": 10,
-        "min": 20.9,
-        "ppg": 8.4,
-        "rpg": 1.1,
-        "apg": 4.7,
+        "gp": 11,
+        "min": 20.4,
+        "ppg": 7.9,
+        "rpg": 1.5,
+        "apg": 4.9,
         "spg": 1.4,
         "bpg": 0,
-        "tov": 1.7,
-        "p2": 48.1,
-        "p3": 25,
-        "ft": 58.3,
-        "pir": 8,
+        "tov": 2,
+        "p2": 47.3,
+        "p3": 23.7,
+        "ft": 57.1,
+        "pir": 7.9,
         "leagueRank": {
           "pts": null,
           "reb": null,
@@ -2654,18 +2654,18 @@
         "nationality": "US",
         "position": "Forward",
         "number": "8",
-        "gp": 0,
-        "min": null,
-        "ppg": null,
-        "rpg": null,
-        "apg": null,
-        "spg": null,
-        "bpg": null,
-        "tov": null,
-        "p2": null,
-        "p3": null,
+        "gp": 1,
+        "min": 24.3,
+        "ppg": 11,
+        "rpg": 3,
+        "apg": 3,
+        "spg": 1,
+        "bpg": 0,
+        "tov": 2,
+        "p2": 66.7,
+        "p3": 25,
         "ft": null,
-        "pir": null,
+        "pir": 11,
         "leagueRank": {
           "pts": null,
           "reb": null,
@@ -3438,7 +3438,7 @@
         "lastName": "Christmas",
         "photo": "https://api.basketball-bundesliga.de/images/player/portrait/2026/2001862",
         "height": 196,
-        "age": 29,
+        "age": 30,
         "nationality": "US",
         "position": "Guard",
         "number": "8",
@@ -4187,7 +4187,7 @@
         "leagueRank": {
           "pts": null,
           "reb": null,
-          "ast": 9
+          "ast": 10
         }
       },
       {
@@ -4665,7 +4665,7 @@
         "leagueRank": {
           "pts": null,
           "reb": null,
-          "ast": 18
+          "ast": 20
         }
       },
       {
@@ -5143,7 +5143,7 @@
         "leagueRank": {
           "pts": null,
           "reb": null,
-          "ast": 17
+          "ast": 19
         }
       },
       {
@@ -5453,7 +5453,7 @@
         "leagueRank": {
           "pts": null,
           "reb": null,
-          "ast": 8
+          "ast": 9
         }
       },
       {
@@ -5649,7 +5649,7 @@
         "leagueRank": {
           "pts": null,
           "reb": 19,
-          "ast": 14
+          "ast": 15
         }
       },
       {
@@ -6104,7 +6104,7 @@
       },
       {
         "code": "2003917",
-        "firstName": "Jemarl Lemuel",
+        "firstName": "Jemarl",
         "lastName": "Baker Jr.",
         "photo": "https://api.basketball-bundesliga.de/images/player/portrait/2026/2003917",
         "height": 195,
@@ -6295,7 +6295,7 @@
         "leagueRank": {
           "pts": 14,
           "reb": null,
-          "ast": 2
+          "ast": 3
         }
       }
     ],
@@ -6409,7 +6409,7 @@
         "leagueRank": {
           "pts": 10,
           "reb": null,
-          "ast": 10
+          "ast": 12
         }
       },
       {
@@ -6437,7 +6437,7 @@
         "leagueRank": {
           "pts": null,
           "reb": null,
-          "ast": 19
+          "ast": null
         }
       },
       {
@@ -6465,7 +6465,7 @@
         "leagueRank": {
           "pts": 8,
           "reb": null,
-          "ast": 4
+          "ast": 5
         }
       },
       {
@@ -7617,7 +7617,7 @@
         "leagueRank": {
           "pts": null,
           "reb": null,
-          "ast": 20
+          "ast": null
         }
       },
       {
@@ -7701,7 +7701,7 @@
         "leagueRank": {
           "pts": null,
           "reb": null,
-          "ast": 13
+          "ast": 14
         }
       },
       {
@@ -7927,7 +7927,7 @@
         "leagueRank": {
           "pts": 1,
           "reb": null,
-          "ast": 1
+          "ast": 2
         }
       },
       {
@@ -8685,7 +8685,7 @@
         "leagueRank": {
           "pts": null,
           "reb": null,
-          "ast": 12
+          "ast": 13
         }
       },
       {
@@ -9387,7 +9387,7 @@
         "leagueRank": {
           "pts": null,
           "reb": null,
-          "ast": 7
+          "ast": 8
         }
       },
       {
@@ -9609,9 +9609,9 @@
         "ft": 72.2,
         "pir": 10.3,
         "leagueRank": {
-          "pts": 15,
+          "pts": 16,
           "reb": null,
-          "ast": 15
+          "ast": 17
         }
       },
       {
