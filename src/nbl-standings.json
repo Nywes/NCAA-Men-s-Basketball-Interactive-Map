@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "season": "2026-27",
   "seasonName": "NBL27",
   "source": "nbl.com.au",
@@ -47,19 +47,19 @@
       "group": null,
       "teamId": "6bf2a6e3-2626-491d-962b-48805205c06e",
       "name": "Cairns Taipans",
-      "wins": 10,
+      "wins": 11,
       "losses": 7,
-      "winPct": 58.8,
+      "winPct": 61.1,
       "lastFive": [
         "W",
         "W",
         "W",
-        "W",
-        "L"
+        "L",
+        "W"
       ],
-      "pointsFor": 1589,
-      "pointsAgainst": 1637,
-      "diff": -48
+      "pointsFor": 1694,
+      "pointsAgainst": 1731,
+      "diff": -37
     },
     {
       "rank": 4,
@@ -105,18 +105,18 @@
       "teamId": "3164912c-7e74-463b-8fc3-5f7d45edfcc6",
       "name": "Adelaide 36ers",
       "wins": 8,
-      "losses": 8,
-      "winPct": 50,
+      "losses": 9,
+      "winPct": 47.1,
       "lastFive": [
-        "W",
         "W",
         "L",
         "W",
+        "L",
         "L"
       ],
-      "pointsFor": 1481,
-      "pointsAgainst": 1479,
-      "diff": 2
+      "pointsFor": 1575,
+      "pointsAgainst": 1584,
+      "diff": -9
     },
     {
       "rank": 7,

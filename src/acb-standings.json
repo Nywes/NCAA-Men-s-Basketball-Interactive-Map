@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "season": "2026-27",
   "source": "api2.acb.com",
   "standings": [
@@ -8,7 +8,7 @@
       "group": null,
       "teamId": "9",
       "name": "Real Madrid",
-      "wins": 10,
+      "wins": 11,
       "losses": 0,
       "winPct": 100,
       "lastFive": [
@@ -18,31 +18,12 @@
         "W",
         "W"
       ],
-      "pointsFor": 1049,
-      "pointsAgainst": 847,
-      "diff": 202
+      "pointsFor": 1153,
+      "pointsAgainst": 930,
+      "diff": 223
     },
     {
       "rank": 2,
-      "group": null,
-      "teamId": "13",
-      "name": "Valencia Basket",
-      "wins": 8,
-      "losses": 2,
-      "winPct": 80,
-      "lastFive": [
-        "W",
-        "W",
-        "W",
-        "W",
-        "W"
-      ],
-      "pointsFor": 1035,
-      "pointsAgainst": 911,
-      "diff": 124
-    },
-    {
-      "rank": 3,
       "group": null,
       "teamId": "28",
       "name": "La Laguna Tenerife",
@@ -59,6 +40,25 @@
       "pointsFor": 883,
       "pointsAgainst": 797,
       "diff": 86
+    },
+    {
+      "rank": 3,
+      "group": null,
+      "teamId": "13",
+      "name": "Valencia Basket",
+      "wins": 8,
+      "losses": 3,
+      "winPct": 72.72727272727273,
+      "lastFive": [
+        "W",
+        "W",
+        "W",
+        "W",
+        "L"
+      ],
+      "pointsFor": 1119,
+      "pointsAgainst": 1003,
+      "diff": 116
     },
     {
       "rank": 4,
@@ -215,25 +215,6 @@
     {
       "rank": 12,
       "group": null,
-      "teamId": "657",
-      "name": "Leyma Coruña",
-      "wins": 4,
-      "losses": 6,
-      "winPct": 40,
-      "lastFive": [
-        "W",
-        "W",
-        "L",
-        "W",
-        "L"
-      ],
-      "pointsFor": 936,
-      "pointsAgainst": 1014,
-      "diff": -78
-    },
-    {
-      "rank": 13,
-      "group": null,
       "teamId": "10",
       "name": "Kids&Us Manresa",
       "wins": 4,
@@ -249,6 +230,25 @@
       "pointsFor": 898,
       "pointsAgainst": 977,
       "diff": -79
+    },
+    {
+      "rank": 13,
+      "group": null,
+      "teamId": "8",
+      "name": "Asisa Joventut",
+      "wins": 4,
+      "losses": 7,
+      "winPct": 36.36363636363637,
+      "lastFive": [
+        "L",
+        "W",
+        "L",
+        "L",
+        "W"
+      ],
+      "pointsFor": 982,
+      "pointsAgainst": 984,
+      "diff": -2
     },
     {
       "rank": 14,
@@ -272,21 +272,21 @@
     {
       "rank": 15,
       "group": null,
-      "teamId": "8",
-      "name": "Asisa Joventut",
-      "wins": 3,
+      "teamId": "657",
+      "name": "Leyma Coruña",
+      "wins": 4,
       "losses": 7,
-      "winPct": 30,
+      "winPct": 36.36363636363637,
       "lastFive": [
-        "L",
+        "W",
         "L",
         "W",
         "L",
         "L"
       ],
-      "pointsFor": 890,
-      "pointsAgainst": 900,
-      "diff": -10
+      "pointsFor": 1019,
+      "pointsAgainst": 1118,
+      "diff": -99
     },
     {
       "rank": 16,
