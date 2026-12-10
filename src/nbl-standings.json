@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "season": "2026-27",
   "seasonName": "NBL27",
   "source": "nbl.com.au",
@@ -10,18 +10,18 @@
       "teamId": "0602b1bc-8dfb-488c-ac11-7895de1a7556",
       "name": "Tasmania JackJumpers",
       "wins": 11,
-      "losses": 4,
-      "winPct": 73.3,
+      "losses": 5,
+      "winPct": 68.8,
       "lastFive": [
-        "W",
         "L",
         "W",
         "W",
-        "W"
+        "W",
+        "L"
       ],
-      "pointsFor": 1425,
-      "pointsAgainst": 1347,
-      "diff": 78
+      "pointsFor": 1512,
+      "pointsAgainst": 1439,
+      "diff": 73
     },
     {
       "rank": 2,
@@ -121,6 +121,25 @@
     {
       "rank": 7,
       "group": null,
+      "teamId": "105249a3-251d-4a9d-94f4-f57b8e0854b3",
+      "name": "Illawarra Hawks",
+      "wins": 8,
+      "losses": 11,
+      "winPct": 42.1,
+      "lastFive": [
+        "L",
+        "W",
+        "L",
+        "W",
+        "W"
+      ],
+      "pointsFor": 1839,
+      "pointsAgainst": 1937,
+      "diff": -98
+    },
+    {
+      "rank": 8,
+      "group": null,
       "teamId": "f8185bc5-2674-4293-a2a7-aeb8c7549b30",
       "name": "Brisbane Bullets",
       "wins": 7,
@@ -136,25 +155,6 @@
       "pointsFor": 1602,
       "pointsAgainst": 1695,
       "diff": -93
-    },
-    {
-      "rank": 8,
-      "group": null,
-      "teamId": "105249a3-251d-4a9d-94f4-f57b8e0854b3",
-      "name": "Illawarra Hawks",
-      "wins": 7,
-      "losses": 11,
-      "winPct": 38.9,
-      "lastFive": [
-        "W",
-        "L",
-        "W",
-        "L",
-        "W"
-      ],
-      "pointsFor": 1747,
-      "pointsAgainst": 1850,
-      "diff": -103
     },
     {
       "rank": 9,

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "season": "2026-27",
   "source": "api-live.euroleague.net",
   "standings": [
@@ -65,19 +65,19 @@
       "group": "Regular Season",
       "teamId": "ULK",
       "name": "Fenerbahce Beko Istanbul",
-      "wins": 10,
+      "wins": 11,
       "losses": 5,
-      "winPct": 66.7,
+      "winPct": 68.8,
       "lastFive": [
-        "L",
         "W",
         "L",
+        "W",
         "W",
         "W"
       ],
-      "pointsFor": 1258,
-      "pointsAgainst": 1167,
-      "diff": 91
+      "pointsFor": 1344,
+      "pointsAgainst": 1246,
+      "diff": 98
     },
     {
       "rank": 5,
@@ -196,62 +196,43 @@
     {
       "rank": 11,
       "group": "Regular Season",
-      "teamId": "ZAL",
-      "name": "Zalgiris Kaunas",
+      "teamId": "HTA",
+      "name": "Hapoel IBI Tel Aviv",
       "wins": 8,
-      "losses": 7,
-      "winPct": 53.3,
+      "losses": 8,
+      "winPct": 50,
       "lastFive": [
-        "W",
+        "L",
         "W",
         "L",
         "L",
         "L"
       ],
-      "pointsFor": 1298,
-      "pointsAgainst": 1311,
-      "diff": -13
+      "pointsFor": 1438,
+      "pointsAgainst": 1406,
+      "diff": 32
     },
     {
       "rank": 12,
       "group": "Regular Season",
-      "teamId": "HTA",
-      "name": "Hapoel IBI Tel Aviv",
-      "wins": 7,
+      "teamId": "ZAL",
+      "name": "Zalgiris Kaunas",
+      "wins": 8,
       "losses": 8,
-      "winPct": 46.7,
+      "winPct": 50,
       "lastFive": [
-        "L",
         "W",
+        "L",
         "L",
         "L",
         "L"
       ],
-      "pointsFor": 1328,
-      "pointsAgainst": 1325,
-      "diff": 3
+      "pointsFor": 1391,
+      "pointsAgainst": 1418,
+      "diff": -27
     },
     {
       "rank": 13,
-      "group": "Regular Season",
-      "teamId": "IST",
-      "name": "Anadolu Efes Istanbul",
-      "wins": 6,
-      "losses": 9,
-      "winPct": 40,
-      "lastFive": [
-        "W",
-        "L",
-        "W",
-        "L",
-        "L"
-      ],
-      "pointsFor": 1286,
-      "pointsAgainst": 1288,
-      "diff": -2
-    },
-    {
-      "rank": 14,
       "group": "Regular Season",
       "teamId": "VIR",
       "name": "Virtus Bologna",
@@ -270,7 +251,7 @@
       "diff": -33
     },
     {
-      "rank": 15,
+      "rank": 14,
       "group": "Regular Season",
       "teamId": "BES",
       "name": "Besiktas",
@@ -287,6 +268,25 @@
       "pointsFor": 1280,
       "pointsAgainst": 1328,
       "diff": -48
+    },
+    {
+      "rank": 15,
+      "group": "Regular Season",
+      "teamId": "IST",
+      "name": "Anadolu Efes Istanbul",
+      "wins": 6,
+      "losses": 10,
+      "winPct": 37.5,
+      "lastFive": [
+        "L",
+        "W",
+        "L",
+        "L",
+        "L"
+      ],
+      "pointsFor": 1365,
+      "pointsAgainst": 1374,
+      "diff": -9
     },
     {
       "rank": 16,
@@ -348,11 +348,30 @@
     {
       "rank": 19,
       "group": "Regular Season",
+      "teamId": "BAS",
+      "name": "Kosner Baskonia Vitoria-Gasteiz",
+      "wins": 4,
+      "losses": 12,
+      "winPct": 25,
+      "lastFive": [
+        "L",
+        "L",
+        "W",
+        "W",
+        "W"
+      ],
+      "pointsFor": 1324,
+      "pointsAgainst": 1434,
+      "diff": -110
+    },
+    {
+      "rank": 20,
+      "group": "Regular Season",
       "teamId": "ASV",
       "name": "LDLC ASVEL Villeurbanne",
       "wins": 4,
-      "losses": 11,
-      "winPct": 26.7,
+      "losses": 12,
+      "winPct": 25,
       "lastFive": [
         "L",
         "L",
@@ -360,28 +379,9 @@
         "L",
         "L"
       ],
-      "pointsFor": 1308,
-      "pointsAgainst": 1439,
-      "diff": -131
-    },
-    {
-      "rank": 20,
-      "group": "Regular Season",
-      "teamId": "BAS",
-      "name": "Kosner Baskonia Vitoria-Gasteiz",
-      "wins": 3,
-      "losses": 12,
-      "winPct": 20,
-      "lastFive": [
-        "L",
-        "L",
-        "L",
-        "W",
-        "W"
-      ],
-      "pointsFor": 1217,
-      "pointsAgainst": 1341,
-      "diff": -124
+      "pointsFor": 1389,
+      "pointsAgainst": 1549,
+      "diff": -160
     }
   ]
 }

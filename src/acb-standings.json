@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "season": "2026-27",
   "source": "api2.acb.com",
   "standings": [
@@ -101,6 +101,25 @@
     {
       "rank": 6,
       "group": null,
+      "teamId": "16",
+      "name": "Casademont Zaragoza",
+      "wins": 7,
+      "losses": 4,
+      "winPct": 63.63636363636363,
+      "lastFive": [
+        "W",
+        "L",
+        "W",
+        "L",
+        "W"
+      ],
+      "pointsFor": 1024,
+      "pointsAgainst": 991,
+      "diff": 33
+    },
+    {
+      "rank": 7,
+      "group": null,
       "teamId": "25",
       "name": "Río Breogán",
       "wins": 6,
@@ -115,25 +134,6 @@
       ],
       "pointsFor": 1049,
       "pointsAgainst": 1024,
-      "diff": 25
-    },
-    {
-      "rank": 7,
-      "group": null,
-      "teamId": "16",
-      "name": "Casademont Zaragoza",
-      "wins": 6,
-      "losses": 4,
-      "winPct": 60,
-      "lastFive": [
-        "W",
-        "W",
-        "L",
-        "W",
-        "L"
-      ],
-      "pointsFor": 910,
-      "pointsAgainst": 885,
       "diff": 25
     },
     {
@@ -313,8 +313,8 @@
       "teamId": "22",
       "name": "MoraBanc Andorra",
       "wins": 1,
-      "losses": 9,
-      "winPct": 10,
+      "losses": 10,
+      "winPct": 9.090909090909092,
       "lastFive": [
         "L",
         "L",
@@ -322,9 +322,9 @@
         "L",
         "L"
       ],
-      "pointsFor": 855,
-      "pointsAgainst": 978,
-      "diff": -123
+      "pointsFor": 961,
+      "pointsAgainst": 1092,
+      "diff": -131
     },
     {
       "rank": 18,
