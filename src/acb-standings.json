@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "season": "2026-27",
   "source": "api2.acb.com",
   "standings": [
@@ -120,97 +120,97 @@
     {
       "rank": 7,
       "group": null,
-      "teamId": "25",
-      "name": "Río Breogán",
-      "wins": 6,
+      "teamId": "4",
+      "name": "Surne Bilbao",
+      "wins": 7,
       "losses": 4,
-      "winPct": 60,
+      "winPct": 63.63636363636363,
       "lastFive": [
-        "W",
+        "L",
         "L",
         "W",
-        "L",
+        "W",
         "W"
       ],
-      "pointsFor": 1049,
-      "pointsAgainst": 1024,
-      "diff": 25
+      "pointsFor": 1020,
+      "pointsAgainst": 1009,
+      "diff": 11
     },
     {
       "rank": 8,
       "group": null,
-      "teamId": "4",
-      "name": "Surne Bilbao",
+      "teamId": "25",
+      "name": "Río Breogán",
       "wins": 6,
-      "losses": 4,
-      "winPct": 60,
+      "losses": 5,
+      "winPct": 54.54545454545455,
       "lastFive": [
-        "W",
-        "L",
         "L",
         "W",
-        "W"
+        "L",
+        "W",
+        "L"
       ],
-      "pointsFor": 920,
-      "pointsAgainst": 914,
-      "diff": 6
+      "pointsFor": 1144,
+      "pointsAgainst": 1124,
+      "diff": 20
     },
     {
       "rank": 9,
       "group": null,
-      "teamId": "14",
-      "name": "Unicaja",
-      "wins": 5,
+      "teamId": "591",
+      "name": "FIATC Girona",
+      "wins": 6,
       "losses": 5,
-      "winPct": 50,
+      "winPct": 54.54545454545455,
       "lastFive": [
+        "W",
         "L",
         "L",
         "W",
-        "W",
-        "L"
+        "W"
       ],
-      "pointsFor": 884,
-      "pointsAgainst": 845,
-      "diff": 39
+      "pointsFor": 978,
+      "pointsAgainst": 1037,
+      "diff": -59
     },
     {
       "rank": 10,
       "group": null,
-      "teamId": "591",
-      "name": "FIATC Girona",
+      "teamId": "14",
+      "name": "Unicaja",
       "wins": 5,
-      "losses": 5,
-      "winPct": 50,
+      "losses": 6,
+      "winPct": 45.45454545454545,
       "lastFive": [
         "L",
         "W",
+        "W",
         "L",
-        "L",
-        "W"
+        "L"
       ],
-      "pointsFor": 877,
-      "pointsAgainst": 938,
-      "diff": -61
+      "pointsFor": 961,
+      "pointsAgainst": 930,
+      "diff": 31
     },
     {
       "rank": 11,
       "group": null,
       "teamId": "12",
       "name": "UCAM Murcia",
-      "wins": 4,
+      "wins": 5,
       "losses": 6,
-      "winPct": 40,
+      "winPct": 45.45454545454545,
       "lastFive": [
-        "W",
         "L",
         "W",
         "L",
-        "L"
+        "L",
+        "W"
       ],
-      "pointsFor": 884,
-      "pointsAgainst": 902,
-      "diff": -18
+      "pointsFor": 969,
+      "pointsAgainst": 979,
+      "diff": -10
     },
     {
       "rank": 12,
@@ -294,18 +294,18 @@
       "teamId": "549",
       "name": "Recoletas Salud San Pablo Burgos",
       "wins": 3,
-      "losses": 7,
-      "winPct": 30,
+      "losses": 8,
+      "winPct": 27.272727272727273,
       "lastFive": [
         "L",
         "L",
         "L",
-        "L",
-        "W"
+        "W",
+        "L"
       ],
-      "pointsFor": 888,
-      "pointsAgainst": 916,
-      "diff": -28
+      "pointsFor": 987,
+      "pointsAgainst": 1017,
+      "diff": -30
     },
     {
       "rank": 17,

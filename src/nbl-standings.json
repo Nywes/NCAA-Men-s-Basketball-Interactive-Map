@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "season": "2026-27",
   "seasonName": "NBL27",
   "source": "nbl.com.au",
@@ -66,19 +66,19 @@
       "group": null,
       "teamId": "39fc4268-0cdf-455f-9ca1-12e344064000",
       "name": "Sydney Kings",
-      "wins": 9,
+      "wins": 10,
       "losses": 7,
-      "winPct": 56.3,
+      "winPct": 58.8,
       "lastFive": [
-        "L",
         "W",
         "L",
         "L",
-        "L"
+        "L",
+        "W"
       ],
-      "pointsFor": 1562,
-      "pointsAgainst": 1471,
-      "diff": 91
+      "pointsFor": 1649,
+      "pointsAgainst": 1552,
+      "diff": 97
     },
     {
       "rank": 5,
@@ -181,18 +181,18 @@
       "teamId": "bbae77db-317d-4c17-aa04-75d53d20ad15",
       "name": "NZ Breakers",
       "wins": 5,
-      "losses": 12,
-      "winPct": 29.4,
+      "losses": 13,
+      "winPct": 27.8,
       "lastFive": [
-        "W",
+        "L",
         "L",
         "L",
         "L",
         "L"
       ],
-      "pointsFor": 1555,
-      "pointsAgainst": 1582,
-      "diff": -27
+      "pointsFor": 1636,
+      "pointsAgainst": 1669,
+      "diff": -33
     }
   ]
 }

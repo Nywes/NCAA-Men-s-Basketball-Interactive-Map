@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "seasonsRange": "E2019–E2026",
   "source": "api-live.euroleague.net (résultats agrégés localement)",
   "byClub": {
@@ -11,16 +11,16 @@
         "logo": "https://media-cdn.incrowdsports.com/e3dff28a-9ec6-4faf-9d96-ecbc68f75780.png"
       },
       "wins": 13,
-      "losses": 2,
-      "totalMeetings": 15,
+      "losses": 3,
+      "totalMeetings": 16,
       "lastMeeting": {
-        "date": "2026-03-06T20:15:00",
-        "season": "E2025",
+        "date": "2026-12-11T20:15:00",
+        "season": "E2026",
         "phase": "RS",
-        "homeCode": "OLY",
-        "homeScore": 86,
-        "awayCode": "PAN",
-        "awayScore": 80
+        "homeCode": "PAN",
+        "homeScore": 83,
+        "awayCode": "OLY",
+        "awayScore": 76
       }
     },
     "PAN": {
@@ -30,17 +30,17 @@
         "name": "Olympiacos Piraeus",
         "logo": "https://media-cdn.incrowdsports.com/789423ac-3cdf-4b89-b11c-b458aa5f59a6.png"
       },
-      "wins": 2,
+      "wins": 3,
       "losses": 13,
-      "totalMeetings": 15,
+      "totalMeetings": 16,
       "lastMeeting": {
-        "date": "2026-03-06T20:15:00",
-        "season": "E2025",
+        "date": "2026-12-11T20:15:00",
+        "season": "E2026",
         "phase": "RS",
-        "homeCode": "OLY",
-        "homeScore": 86,
-        "awayCode": "PAN",
-        "awayScore": 80
+        "homeCode": "PAN",
+        "homeScore": 83,
+        "awayCode": "OLY",
+        "awayScore": 76
       }
     },
     "MAD": {
