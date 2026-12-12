@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "season": "2026-27",
   "source": "api-live.euroleague.net",
   "standings": [
@@ -107,8 +107,8 @@
       "losses": 6,
       "winPct": 62.5,
       "lastFive": [
-        "W",
         "L",
+        "W",
         "W",
         "W",
         "W"
@@ -202,7 +202,7 @@
       "losses": 8,
       "winPct": 50,
       "lastFive": [
-        "W",
+        "L",
         "L",
         "L",
         "L",

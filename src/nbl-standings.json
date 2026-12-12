@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "season": "2026-27",
   "seasonName": "NBL27",
   "source": "nbl.com.au",
@@ -7,62 +7,43 @@
     {
       "rank": 1,
       "group": null,
-      "teamId": "0602b1bc-8dfb-488c-ac11-7895de1a7556",
-      "name": "Tasmania JackJumpers",
-      "wins": 11,
-      "losses": 5,
-      "winPct": 68.8,
+      "teamId": "41c8f340-4d0a-4d68-a3c7-1b31f643f803",
+      "name": "Melbourne United",
+      "wins": 12,
+      "losses": 6,
+      "winPct": 66.7,
       "lastFive": [
-        "L",
         "W",
         "W",
         "W",
-        "L"
+        "W",
+        "W"
       ],
-      "pointsFor": 1512,
-      "pointsAgainst": 1439,
-      "diff": 73
+      "pointsFor": 1787,
+      "pointsAgainst": 1644,
+      "diff": 143
     },
     {
       "rank": 2,
       "group": null,
-      "teamId": "41c8f340-4d0a-4d68-a3c7-1b31f643f803",
-      "name": "Melbourne United",
+      "teamId": "0602b1bc-8dfb-488c-ac11-7895de1a7556",
+      "name": "Tasmania JackJumpers",
       "wins": 11,
       "losses": 6,
       "winPct": 64.7,
       "lastFive": [
+        "W",
+        "W",
+        "W",
         "L",
-        "W",
-        "W",
-        "W",
-        "W"
+        "L"
       ],
-      "pointsFor": 1678,
-      "pointsAgainst": 1558,
-      "diff": 120
+      "pointsFor": 1598,
+      "pointsAgainst": 1548,
+      "diff": 50
     },
     {
       "rank": 3,
-      "group": null,
-      "teamId": "6bf2a6e3-2626-491d-962b-48805205c06e",
-      "name": "Cairns Taipans",
-      "wins": 11,
-      "losses": 7,
-      "winPct": 61.1,
-      "lastFive": [
-        "W",
-        "W",
-        "W",
-        "L",
-        "W"
-      ],
-      "pointsFor": 1694,
-      "pointsAgainst": 1731,
-      "diff": -37
-    },
-    {
-      "rank": 4,
       "group": null,
       "teamId": "39fc4268-0cdf-455f-9ca1-12e344064000",
       "name": "Sydney Kings",
@@ -79,6 +60,25 @@
       "pointsFor": 1649,
       "pointsAgainst": 1552,
       "diff": 97
+    },
+    {
+      "rank": 4,
+      "group": null,
+      "teamId": "6bf2a6e3-2626-491d-962b-48805205c06e",
+      "name": "Cairns Taipans",
+      "wins": 11,
+      "losses": 8,
+      "winPct": 57.9,
+      "lastFive": [
+        "W",
+        "W",
+        "L",
+        "W",
+        "L"
+      ],
+      "pointsFor": 1798,
+      "pointsAgainst": 1838,
+      "diff": -40
     },
     {
       "rank": 5,
@@ -121,6 +121,25 @@
     {
       "rank": 7,
       "group": null,
+      "teamId": "f8185bc5-2674-4293-a2a7-aeb8c7549b30",
+      "name": "Brisbane Bullets",
+      "wins": 8,
+      "losses": 10,
+      "winPct": 44.4,
+      "lastFive": [
+        "L",
+        "W",
+        "L",
+        "L",
+        "W"
+      ],
+      "pointsFor": 1709,
+      "pointsAgainst": 1799,
+      "diff": -90
+    },
+    {
+      "rank": 8,
+      "group": null,
       "teamId": "105249a3-251d-4a9d-94f4-f57b8e0854b3",
       "name": "Illawarra Hawks",
       "wins": 8,
@@ -136,25 +155,6 @@
       "pointsFor": 1839,
       "pointsAgainst": 1937,
       "diff": -98
-    },
-    {
-      "rank": 8,
-      "group": null,
-      "teamId": "f8185bc5-2674-4293-a2a7-aeb8c7549b30",
-      "name": "Brisbane Bullets",
-      "wins": 7,
-      "losses": 10,
-      "winPct": 41.2,
-      "lastFive": [
-        "L",
-        "L",
-        "W",
-        "L",
-        "L"
-      ],
-      "pointsFor": 1602,
-      "pointsAgainst": 1695,
-      "diff": -93
     },
     {
       "rank": 9,

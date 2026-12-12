@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "season": "2026-27",
   "source": "api2.acb.com",
   "standings": [
@@ -25,25 +25,6 @@
     {
       "rank": 2,
       "group": null,
-      "teamId": "28",
-      "name": "La Laguna Tenerife",
-      "wins": 8,
-      "losses": 2,
-      "winPct": 80,
-      "lastFive": [
-        "L",
-        "W",
-        "W",
-        "W",
-        "W"
-      ],
-      "pointsFor": 883,
-      "pointsAgainst": 797,
-      "diff": 86
-    },
-    {
-      "rank": 3,
-      "group": null,
       "teamId": "13",
       "name": "Valencia Basket",
       "wins": 8,
@@ -59,6 +40,25 @@
       "pointsFor": 1119,
       "pointsAgainst": 1003,
       "diff": 116
+    },
+    {
+      "rank": 3,
+      "group": null,
+      "teamId": "28",
+      "name": "La Laguna Tenerife",
+      "wins": 8,
+      "losses": 3,
+      "winPct": 72.72727272727273,
+      "lastFive": [
+        "W",
+        "W",
+        "W",
+        "W",
+        "L"
+      ],
+      "pointsFor": 974,
+      "pointsAgainst": 894,
+      "diff": 80
     },
     {
       "rank": 4,
@@ -217,19 +217,19 @@
       "group": null,
       "teamId": "10",
       "name": "Kids&Us Manresa",
-      "wins": 4,
+      "wins": 5,
       "losses": 6,
-      "winPct": 40,
+      "winPct": 45.45454545454545,
       "lastFive": [
-        "L",
+        "W",
         "W",
         "W",
         "W",
         "W"
       ],
-      "pointsFor": 898,
-      "pointsAgainst": 977,
-      "diff": -79
+      "pointsFor": 995,
+      "pointsAgainst": 1068,
+      "diff": -73
     },
     {
       "rank": 13,
