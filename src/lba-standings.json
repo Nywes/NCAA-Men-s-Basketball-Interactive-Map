@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-13",
   "season": "2026-27",
   "source": "legabasket.it",
   "standings": [
@@ -8,76 +8,76 @@
       "group": null,
       "teamId": "6",
       "name": "Virtus Costa Bologna",
-      "wins": 9,
+      "wins": 10,
       "losses": 1,
-      "winPct": 90,
+      "winPct": 90.9,
       "lastFive": [
-        "L",
+        "W",
         "W",
         "W",
         "W",
         "W"
       ],
-      "pointsFor": 980,
-      "pointsAgainst": 867,
-      "diff": 113
+      "pointsFor": 1070,
+      "pointsAgainst": 945,
+      "diff": 125
     },
     {
       "rank": 2,
       "group": null,
       "teamId": "42",
       "name": "Napoli Basketball",
-      "wins": 8,
+      "wins": 9,
       "losses": 2,
-      "winPct": 80,
+      "winPct": 81.8,
       "lastFive": [
         "W",
         "W",
-        "W",
         "L",
+        "W",
         "W"
       ],
-      "pointsFor": 925,
-      "pointsAgainst": 885,
-      "diff": 40
+      "pointsFor": 1004,
+      "pointsAgainst": 954,
+      "diff": 50
     },
     {
       "rank": 3,
       "group": null,
       "teamId": "28",
       "name": "Armani Olimpia Milano",
-      "wins": 7,
+      "wins": 8,
       "losses": 3,
-      "winPct": 70,
+      "winPct": 72.7,
       "lastFive": [
         "W",
         "W",
-        "W",
         "L",
+        "W",
         "W"
       ],
-      "pointsFor": 894,
-      "pointsAgainst": 809,
-      "diff": 85
+      "pointsFor": 973,
+      "pointsAgainst": 873,
+      "diff": 100
     },
     {
       "rank": 4,
       "group": null,
       "teamId": "60",
       "name": "Openjobmetis Varese",
-      "wins": 7,
+      "wins": 8,
       "losses": 3,
-      "winPct": 70,
+      "winPct": 72.7,
       "lastFive": [
-        "W",
         "L",
+        "W",
         "W",
         "W",
         "W"
       ],
-      "pointsFor": 900,
-      "pointsAgainst": 854,
-      "diff": 46
+      "pointsFor": 1014,
+      "pointsAgainst": 936,
+      "diff": 78
     },
     {
       "rank": 5,
@@ -85,37 +85,37 @@
       "teamId": "247",
       "name": "Maxima Roma",
       "wins": 7,
-      "losses": 3,
-      "winPct": 70,
+      "losses": 4,
+      "winPct": 63.6,
       "lastFive": [
-        "W",
         "W",
         "L",
         "W",
-        "W"
+        "W",
+        "L"
       ],
-      "pointsFor": 896,
-      "pointsAgainst": 854,
-      "diff": 42
+      "pointsFor": 978,
+      "pointsAgainst": 968,
+      "diff": 10
     },
     {
       "rank": 6,
       "group": null,
       "teamId": "107",
       "name": "Nutribullet Treviso Basket",
-      "wins": 6,
+      "wins": 7,
       "losses": 4,
-      "winPct": 60,
+      "winPct": 63.6,
       "lastFive": [
-        "W",
         "L",
         "W",
         "L",
-        "L"
+        "L",
+        "W"
       ],
-      "pointsFor": 897,
-      "pointsAgainst": 909,
-      "diff": -12
+      "pointsFor": 1010,
+      "pointsAgainst": 1013,
+      "diff": -3
     },
     {
       "rank": 7,
@@ -123,94 +123,94 @@
       "teamId": "61",
       "name": "Umana Reyer Venezia",
       "wins": 6,
-      "losses": 4,
-      "winPct": 60,
+      "losses": 5,
+      "winPct": 54.5,
       "lastFive": [
-        "L",
         "W",
         "W",
         "L",
-        "W"
+        "W",
+        "L"
       ],
-      "pointsFor": 866,
-      "pointsAgainst": 870,
-      "diff": -4
+      "pointsFor": 960,
+      "pointsAgainst": 967,
+      "diff": -7
     },
     {
       "rank": 8,
       "group": null,
       "teamId": "63",
       "name": "Tezenis Verona",
-      "wins": 5,
+      "wins": 6,
       "losses": 5,
-      "winPct": 50,
+      "winPct": 54.5,
       "lastFive": [
         "L",
+        "W",
+        "W",
         "L",
-        "W",
-        "W",
-        "L"
+        "W"
       ],
-      "pointsFor": 895,
-      "pointsAgainst": 908,
-      "diff": -13
+      "pointsFor": 976,
+      "pointsAgainst": 984,
+      "diff": -8
     },
     {
       "rank": 9,
       "group": null,
-      "teamId": "57",
-      "name": "APU Old Wild West Udine",
+      "teamId": "104",
+      "name": "Dolomiti Energia Trentino",
       "wins": 5,
-      "losses": 5,
-      "winPct": 50,
+      "losses": 6,
+      "winPct": 45.5,
       "lastFive": [
-        "W",
-        "W",
         "L",
+        "L",
+        "W",
         "L",
         "W"
       ],
-      "pointsFor": 809,
-      "pointsAgainst": 812,
-      "diff": -3
+      "pointsFor": 929,
+      "pointsAgainst": 951,
+      "diff": -22
     },
     {
       "rank": 10,
       "group": null,
-      "teamId": "106",
-      "name": "Pallacanestro Trieste",
-      "wins": 4,
+      "teamId": "57",
+      "name": "APU Old Wild West Udine",
+      "wins": 5,
       "losses": 6,
-      "winPct": 40,
+      "winPct": 45.5,
       "lastFive": [
         "W",
+        "L",
+        "L",
         "W",
-        "L",
-        "L",
         "L"
       ],
-      "pointsFor": 909,
-      "pointsAgainst": 884,
-      "diff": 25
+      "pointsFor": 887,
+      "pointsAgainst": 902,
+      "diff": -15
     },
     {
       "rank": 11,
       "group": null,
-      "teamId": "104",
-      "name": "Dolomiti Energia Trentino",
+      "teamId": "106",
+      "name": "Pallacanestro Trieste",
       "wins": 4,
-      "losses": 6,
-      "winPct": 40,
+      "losses": 7,
+      "winPct": 36.4,
       "lastFive": [
-        "L",
-        "L",
-        "L",
         "W",
+        "L",
+        "L",
+        "L",
         "L"
       ],
-      "pointsFor": 840,
-      "pointsAgainst": 865,
-      "diff": -25
+      "pointsFor": 1013,
+      "pointsAgainst": 997,
+      "diff": 16
     },
     {
       "rank": 12,
@@ -218,18 +218,18 @@
       "teamId": "111",
       "name": "Bertram Derthona Tortona",
       "wins": 4,
-      "losses": 6,
-      "winPct": 40,
+      "losses": 7,
+      "winPct": 36.4,
       "lastFive": [
+        "W",
+        "W",
+        "W",
         "L",
-        "W",
-        "W",
-        "W",
         "L"
       ],
-      "pointsFor": 848,
-      "pointsAgainst": 901,
-      "diff": -53
+      "pointsFor": 934,
+      "pointsAgainst": 990,
+      "diff": -56
     },
     {
       "rank": 13,
@@ -237,18 +237,18 @@
       "teamId": "246",
       "name": "BC Roma",
       "wins": 3,
-      "losses": 7,
-      "winPct": 30,
+      "losses": 8,
+      "winPct": 27.3,
       "lastFive": [
+        "L",
+        "L",
+        "L",
         "W",
-        "L",
-        "L",
-        "L",
-        "W"
+        "L"
       ],
-      "pointsFor": 1005,
-      "pointsAgainst": 1003,
-      "diff": 2
+      "pointsFor": 1074,
+      "pointsAgainst": 1082,
+      "diff": -8
     },
     {
       "rank": 14,
@@ -256,37 +256,37 @@
       "teamId": "44",
       "name": "UNA Hotels Reggio Emilia",
       "wins": 3,
-      "losses": 7,
-      "winPct": 30,
+      "losses": 8,
+      "winPct": 27.3,
       "lastFive": [
         "L",
         "L",
-        "L",
         "W",
+        "L",
         "L"
       ],
-      "pointsFor": 839,
-      "pointsAgainst": 864,
-      "diff": -25
+      "pointsFor": 903,
+      "pointsAgainst": 943,
+      "diff": -40
     },
     {
       "rank": 15,
       "group": null,
       "teamId": "50",
       "name": "Longobardi Scafati Basket",
-      "wins": 2,
+      "wins": 3,
       "losses": 8,
-      "winPct": 20,
+      "winPct": 27.3,
       "lastFive": [
         "L",
         "L",
-        "L",
         "W",
-        "L"
+        "L",
+        "W"
       ],
-      "pointsFor": 812,
-      "pointsAgainst": 897,
-      "diff": -85
+      "pointsFor": 909,
+      "pointsAgainst": 991,
+      "diff": -82
     },
     {
       "rank": 16,
@@ -294,7 +294,7 @@
       "teamId": "12",
       "name": "Acqua S.Bernardo Cantù",
       "wins": 0,
-      "losses": 10,
+      "losses": 11,
       "winPct": 0,
       "lastFive": [
         "L",
@@ -303,9 +303,9 @@
         "L",
         "L"
       ],
-      "pointsFor": 783,
-      "pointsAgainst": 916,
-      "diff": -133
+      "pointsFor": 859,
+      "pointsAgainst": 997,
+      "diff": -138
     }
   ]
 }

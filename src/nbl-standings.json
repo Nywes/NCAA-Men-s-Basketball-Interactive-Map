@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "season": "2026-27",
   "seasonName": "NBL27",
   "source": "nbl.com.au",
@@ -47,22 +47,41 @@
       "group": null,
       "teamId": "39fc4268-0cdf-455f-9ca1-12e344064000",
       "name": "Sydney Kings",
+      "wins": 11,
+      "losses": 7,
+      "winPct": 61.1,
+      "lastFive": [
+        "L",
+        "L",
+        "L",
+        "W",
+        "W"
+      ],
+      "pointsFor": 1732,
+      "pointsAgainst": 1614,
+      "diff": 118
+    },
+    {
+      "rank": 4,
+      "group": null,
+      "teamId": "bc5327d5-322e-4796-b103-4c3b63869edb",
+      "name": "Perth Wildcats",
       "wins": 10,
       "losses": 7,
       "winPct": 58.8,
       "lastFive": [
         "W",
         "L",
-        "L",
-        "L",
+        "W",
+        "W",
         "W"
       ],
-      "pointsFor": 1649,
-      "pointsAgainst": 1552,
-      "diff": 97
+      "pointsFor": 1622,
+      "pointsAgainst": 1631,
+      "diff": -9
     },
     {
-      "rank": 4,
+      "rank": 5,
       "group": null,
       "teamId": "6bf2a6e3-2626-491d-962b-48805205c06e",
       "name": "Cairns Taipans",
@@ -81,42 +100,23 @@
       "diff": -40
     },
     {
-      "rank": 5,
-      "group": null,
-      "teamId": "bc5327d5-322e-4796-b103-4c3b63869edb",
-      "name": "Perth Wildcats",
-      "wins": 9,
-      "losses": 7,
-      "winPct": 56.3,
-      "lastFive": [
-        "W",
-        "W",
-        "L",
-        "W",
-        "W"
-      ],
-      "pointsFor": 1525,
-      "pointsAgainst": 1543,
-      "diff": -18
-    },
-    {
       "rank": 6,
       "group": null,
       "teamId": "3164912c-7e74-463b-8fc3-5f7d45edfcc6",
       "name": "Adelaide 36ers",
       "wins": 8,
-      "losses": 9,
-      "winPct": 47.1,
+      "losses": 10,
+      "winPct": 44.4,
       "lastFive": [
-        "W",
         "L",
         "W",
+        "L",
         "L",
         "L"
       ],
-      "pointsFor": 1575,
-      "pointsAgainst": 1584,
-      "diff": -9
+      "pointsFor": 1637,
+      "pointsAgainst": 1667,
+      "diff": -30
     },
     {
       "rank": 7,
@@ -162,18 +162,18 @@
       "teamId": "3bdb8ad6-7cf0-464d-b62c-eaca9145d06e",
       "name": "South East Melbourne Phoenix",
       "wins": 6,
-      "losses": 11,
-      "winPct": 35.3,
+      "losses": 12,
+      "winPct": 33.3,
       "lastFive": [
-        "L",
         "W",
         "L",
         "L",
-        "W"
+        "W",
+        "L"
       ],
-      "pointsFor": 1653,
-      "pointsAgainst": 1655,
-      "diff": -2
+      "pointsFor": 1741,
+      "pointsAgainst": 1752,
+      "diff": -11
     },
     {
       "rank": 10,
