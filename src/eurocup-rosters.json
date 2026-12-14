@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "season": "2026-27",
   "source": "api-live.euroleague.net",
   "rosters": {
@@ -1096,6 +1096,21 @@
       }
     ],
     "BLK": [
+      {
+        "code": "003306",
+        "firstName": "Stefan",
+        "lastName": "Pot",
+        "photo": null,
+        "height": 196,
+        "nationality": "SRB",
+        "position": "Guard",
+        "number": "11",
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
       {
         "code": "015254",
         "firstName": "Sukhmail",
@@ -2200,6 +2215,96 @@
       }
     ],
     "LJU": [
+      {
+        "code": "014150",
+        "firstName": "Tim",
+        "lastName": "Hegic",
+        "photo": null,
+        "height": 207,
+        "nationality": "SLO",
+        "position": "Center",
+        "number": "31",
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
+      {
+        "code": "015571",
+        "firstName": "Benjamin",
+        "lastName": "Kuranovic",
+        "photo": null,
+        "height": 202,
+        "nationality": "AUT",
+        "position": "Forward",
+        "number": "30",
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
+      {
+        "code": "015570",
+        "firstName": "Dan Matondo",
+        "lastName": "Lukanu",
+        "photo": null,
+        "height": 196,
+        "nationality": "COD",
+        "position": "Forward",
+        "number": "29",
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
+      {
+        "code": "015569",
+        "firstName": "Lamin",
+        "lastName": "Keita",
+        "photo": null,
+        "height": 202,
+        "nationality": "SLO",
+        "position": "Forward",
+        "number": "28",
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
+      {
+        "code": "014258",
+        "firstName": "Nejc",
+        "lastName": "Roznik",
+        "photo": null,
+        "height": 202,
+        "nationality": "SLO",
+        "position": "Center",
+        "number": "19",
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
+      {
+        "code": "014251",
+        "firstName": "Jaka",
+        "lastName": "Jagodnik",
+        "photo": null,
+        "height": 190,
+        "nationality": "SLO",
+        "position": "Guard",
+        "number": "15",
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
       {
         "code": "014604",
         "firstName": "Besir",
@@ -7982,6 +8087,21 @@
     ],
     "BGS": [
       {
+        "code": "015568",
+        "firstName": "Nouhou Mahamane",
+        "lastName": "Maiga",
+        "photo": null,
+        "height": 203,
+        "nationality": "MLI",
+        "position": "Forward",
+        "number": "6",
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
+      {
         "code": "010677",
         "firstName": "Shannon",
         "lastName": "Evans",
@@ -10292,6 +10412,21 @@
     ],
     "WRO": [
       {
+        "code": "003637",
+        "firstName": "Aj",
+        "lastName": "Slaughter",
+        "photo": null,
+        "height": 191,
+        "nationality": "POL",
+        "position": "Guard",
+        "number": "6",
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
+      {
         "code": "012777",
         "firstName": "Jakub",
         "lastName": "Urbaniak",
@@ -11401,6 +11536,21 @@
       }
     ],
     "CLU": [
+      {
+        "code": "003540",
+        "firstName": "Ilimane",
+        "lastName": "Diop",
+        "photo": null,
+        "height": 211,
+        "nationality": "ESP",
+        "position": "Center",
+        "number": "12",
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
       {
         "code": "015407",
         "firstName": "Leland",

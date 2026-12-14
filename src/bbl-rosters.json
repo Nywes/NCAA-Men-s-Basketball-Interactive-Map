@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "season": "2026-27",
   "source": "easycredit-bbl.de",
   "rosters": {
@@ -4296,6 +4296,34 @@
         "p3": 27.8,
         "ft": 76.9,
         "pir": 5.7,
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
+      {
+        "code": "2005536",
+        "firstName": "Petar",
+        "lastName": "Popovic",
+        "photo": "https://api.basketball-bundesliga.de/images/player/portrait/2026/2005536",
+        "height": 194,
+        "age": 30,
+        "nationality": "ME",
+        "position": "Guard",
+        "number": "30",
+        "gp": 0,
+        "min": null,
+        "ppg": null,
+        "rpg": null,
+        "apg": null,
+        "spg": null,
+        "bpg": null,
+        "tov": null,
+        "p2": null,
+        "p3": null,
+        "ft": null,
+        "pir": null,
         "leagueRank": {
           "pts": null,
           "reb": null,

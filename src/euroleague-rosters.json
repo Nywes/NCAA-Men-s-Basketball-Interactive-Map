@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "season": "2026-27",
   "source": "api-live.euroleague.net",
   "rosters": {
@@ -2041,7 +2041,7 @@
         "height": 197,
         "nationality": "SLO",
         "position": "Guard",
-        "number": "42",
+        "number": "45",
         "leagueRank": {
           "pts": null,
           "reb": null,
