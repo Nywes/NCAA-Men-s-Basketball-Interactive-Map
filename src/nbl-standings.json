@@ -9,9 +9,9 @@
       "group": null,
       "teamId": "41c8f340-4d0a-4d68-a3c7-1b31f643f803",
       "name": "Melbourne United",
-      "wins": 12,
+      "wins": 13,
       "losses": 6,
-      "winPct": 66.7,
+      "winPct": 68.4,
       "lastFive": [
         "W",
         "W",
@@ -19,9 +19,9 @@
         "W",
         "W"
       ],
-      "pointsFor": 1787,
-      "pointsAgainst": 1644,
-      "diff": 143
+      "pointsFor": 1910,
+      "pointsAgainst": 1757,
+      "diff": 153
     },
     {
       "rank": 2,
@@ -64,25 +64,6 @@
     {
       "rank": 4,
       "group": null,
-      "teamId": "bc5327d5-322e-4796-b103-4c3b63869edb",
-      "name": "Perth Wildcats",
-      "wins": 10,
-      "losses": 7,
-      "winPct": 58.8,
-      "lastFive": [
-        "W",
-        "L",
-        "W",
-        "W",
-        "W"
-      ],
-      "pointsFor": 1622,
-      "pointsAgainst": 1631,
-      "diff": -9
-    },
-    {
-      "rank": 5,
-      "group": null,
       "teamId": "6bf2a6e3-2626-491d-962b-48805205c06e",
       "name": "Cairns Taipans",
       "wins": 11,
@@ -98,6 +79,25 @@
       "pointsFor": 1798,
       "pointsAgainst": 1838,
       "diff": -40
+    },
+    {
+      "rank": 5,
+      "group": null,
+      "teamId": "bc5327d5-322e-4796-b103-4c3b63869edb",
+      "name": "Perth Wildcats",
+      "wins": 10,
+      "losses": 8,
+      "winPct": 55.6,
+      "lastFive": [
+        "L",
+        "W",
+        "W",
+        "W",
+        "L"
+      ],
+      "pointsFor": 1735,
+      "pointsAgainst": 1754,
+      "diff": -19
     },
     {
       "rank": 6,
