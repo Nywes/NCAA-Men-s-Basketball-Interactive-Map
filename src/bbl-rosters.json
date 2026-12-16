@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "season": "2026-27",
   "source": "easycredit-bbl.de",
   "rosters": {
@@ -4028,7 +4028,7 @@
         "lastName": "Welp",
         "photo": "https://api.basketball-bundesliga.de/images/player/portrait/2026/2001737",
         "height": 206,
-        "age": 27,
+        "age": 28,
         "nationality": "DE",
         "position": "Forward",
         "number": "40",
@@ -5602,7 +5602,7 @@
         "lastName": "Razdevsek",
         "photo": "https://api.basketball-bundesliga.de/images/player/portrait/2026/2001859",
         "height": 185,
-        "age": 25,
+        "age": 26,
         "nationality": "SI",
         "position": "Guard",
         "number": "44",

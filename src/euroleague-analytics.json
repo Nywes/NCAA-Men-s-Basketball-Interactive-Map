@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "season": "E2026",
   "source": "api-live.euroleague.net (Off/Def Rating et Pace calculés localement, formules standard)",
   "byClub": {
     "BES": {
       "offRating": {
         "value": 112.28602837250693,
-        "rank": 15
+        "rank": 16
       },
       "defRating": {
         "value": 118.17515573470136,
@@ -26,7 +26,7 @@
       },
       "efgPct": {
         "value": 53.9,
-        "rank": 13
+        "rank": 12
       },
       "tsPct": {
         "value": 57.3,
@@ -38,7 +38,7 @@
       },
       "tovRatio": {
         "value": 11.8,
-        "rank": 7
+        "rank": 6
       },
       "orebPct": {
         "value": 30,
@@ -46,7 +46,7 @@
       },
       "drebPct": {
         "value": 68.2,
-        "rank": 7
+        "rank": 8
       },
       "threePtRate": {
         "value": 44.3,
@@ -57,41 +57,95 @@
         "rank": 18
       }
     },
+    "TEL": {
+      "offRating": {
+        "value": 110.72572038420492,
+        "rank": 18
+      },
+      "defRating": {
+        "value": 121.6648879402348,
+        "rank": 18
+      },
+      "pace": {
+        "value": 74.96,
+        "rank": 15
+      },
+      "ppg": {
+        "value": 83,
+        "rank": 17
+      },
+      "oppPpg": {
+        "value": 91.2,
+        "rank": 18
+      },
+      "efgPct": {
+        "value": 53.7,
+        "rank": 14
+      },
+      "tsPct": {
+        "value": 57.2,
+        "rank": 14
+      },
+      "astRatio": {
+        "value": 17.2,
+        "rank": 15
+      },
+      "tovRatio": {
+        "value": 13.1,
+        "rank": 16
+      },
+      "orebPct": {
+        "value": 32.3,
+        "rank": 14
+      },
+      "drebPct": {
+        "value": 66,
+        "rank": 16
+      },
+      "threePtRate": {
+        "value": 41.3,
+        "rank": 11
+      },
+      "ftRate": {
+        "value": 25.3,
+        "rank": 19
+      }
+    },
     "PAR": {
       "offRating": {
-        "value": 109.86755691768826,
+        "value": 109.89463286137635,
         "rank": 19
       },
       "defRating": {
-        "value": 106.72066549912434,
-        "rank": 3
+        "value": 107.83668093513334,
+        "rank": 4
       },
       "pace": {
-        "value": 73.08800000000001,
+        "value": 72.888,
         "rank": 19
       },
       "ppg": {
-        "value": 80.3,
+        "value": 80.1,
         "rank": 20
       },
       "oppPpg": {
-        "value": 78,
-        "rank": 1
+        "value": 78.6,
+        "rank": 2
       },
       "efgPct": {
-        "value": 51.4,
+        "value": 51.1,
         "rank": 20
       },
       "tsPct": {
-        "value": 55.1,
+        "value": 55,
         "rank": 20
       },
       "astRatio": {
-        "value": 18.9,
+        "value": 18.8,
         "rank": 4
       },
       "tovRatio": {
-        "value": 10.3,
+        "value": 10.2,
         "rank": 2
       },
       "orebPct": {
@@ -99,15 +153,15 @@
         "rank": 18
       },
       "drebPct": {
-        "value": 68.1,
-        "rank": 10
+        "value": 68.3,
+        "rank": 6
       },
       "threePtRate": {
-        "value": 37.7,
-        "rank": 19
+        "value": 37.9,
+        "rank": 18
       },
       "ftRate": {
-        "value": 31.5,
+        "value": 31.6,
         "rank": 6
       }
     },
@@ -165,60 +219,6 @@
         "rank": 7
       }
     },
-    "TEL": {
-      "offRating": {
-        "value": 111.04601619088199,
-        "rank": 18
-      },
-      "defRating": {
-        "value": 121.2984661269706,
-        "rank": 18
-      },
-      "pace": {
-        "value": 75.104,
-        "rank": 15
-      },
-      "ppg": {
-        "value": 83.4,
-        "rank": 17
-      },
-      "oppPpg": {
-        "value": 91.1,
-        "rank": 18
-      },
-      "efgPct": {
-        "value": 54,
-        "rank": 12
-      },
-      "tsPct": {
-        "value": 57.5,
-        "rank": 12
-      },
-      "astRatio": {
-        "value": 17.3,
-        "rank": 14
-      },
-      "tovRatio": {
-        "value": 13.2,
-        "rank": 17
-      },
-      "orebPct": {
-        "value": 32.5,
-        "rank": 14
-      },
-      "drebPct": {
-        "value": 66.6,
-        "rank": 15
-      },
-      "threePtRate": {
-        "value": 41.5,
-        "rank": 11
-      },
-      "ftRate": {
-        "value": 25.5,
-        "rank": 19
-      }
-    },
     "ASV": {
       "offRating": {
         "value": 112.83277870216307,
@@ -250,7 +250,7 @@
       },
       "astRatio": {
         "value": 19.4,
-        "rank": 2
+        "rank": 3
       },
       "tovRatio": {
         "value": 13.3,
@@ -324,7 +324,7 @@
       },
       "ftRate": {
         "value": 30.2,
-        "rank": 11
+        "rank": 12
       }
     },
     "MUN": {
@@ -370,7 +370,7 @@
       },
       "drebPct": {
         "value": 66.1,
-        "rank": 16
+        "rank": 15
       },
       "threePtRate": {
         "value": 39.7,
@@ -378,7 +378,7 @@
       },
       "ftRate": {
         "value": 30,
-        "rank": 12
+        "rank": 13
       }
     },
     "BAR": {
@@ -416,7 +416,7 @@
       },
       "tovRatio": {
         "value": 13.1,
-        "rank": 16
+        "rank": 17
       },
       "orebPct": {
         "value": 34.1,
@@ -424,7 +424,7 @@
       },
       "drebPct": {
         "value": 68.3,
-        "rank": 6
+        "rank": 7
       },
       "threePtRate": {
         "value": 43.1,
@@ -462,7 +462,7 @@
       },
       "tsPct": {
         "value": 58.1,
-        "rank": 10
+        "rank": 11
       },
       "astRatio": {
         "value": 18.6,
@@ -470,7 +470,7 @@
       },
       "tovRatio": {
         "value": 12.2,
-        "rank": 11
+        "rank": 12
       },
       "orebPct": {
         "value": 32.6,
@@ -532,7 +532,7 @@
       },
       "drebPct": {
         "value": 68.2,
-        "rank": 8
+        "rank": 9
       },
       "threePtRate": {
         "value": 44.6,
@@ -540,7 +540,7 @@
       },
       "ftRate": {
         "value": 30.6,
-        "rank": 9
+        "rank": 10
       }
     },
     "PRS": {
@@ -574,7 +574,7 @@
       },
       "astRatio": {
         "value": 17.3,
-        "rank": 15
+        "rank": 14
       },
       "tovRatio": {
         "value": 12,
@@ -604,7 +604,7 @@
       },
       "defRating": {
         "value": 117.12397041078641,
-        "rank": 14
+        "rank": 15
       },
       "pace": {
         "value": 76.244,
@@ -612,11 +612,11 @@
       },
       "ppg": {
         "value": 88.1,
-        "rank": 6
+        "rank": 7
       },
       "oppPpg": {
         "value": 89.3,
-        "rank": 13
+        "rank": 14
       },
       "efgPct": {
         "value": 52.1,
@@ -632,7 +632,7 @@
       },
       "tovRatio": {
         "value": 11.6,
-        "rank": 6
+        "rank": 5
       },
       "orebPct": {
         "value": 36.9,
@@ -653,56 +653,56 @@
     },
     "IST": {
       "offRating": {
-        "value": 111.9246312916601,
-        "rank": 16
+        "value": 112.63041416376855,
+        "rank": 15
       },
       "defRating": {
-        "value": 112.71190888573979,
+        "value": 112.36695120666033,
         "rank": 6
       },
       "pace": {
-        "value": 76.212,
+        "value": 75.912,
         "rank": 9
       },
       "ppg": {
-        "value": 85.3,
+        "value": 85.5,
         "rank": 15
       },
       "oppPpg": {
-        "value": 85.9,
+        "value": 85.3,
         "rank": 8
       },
       "efgPct": {
-        "value": 53.4,
-        "rank": 15
+        "value": 53.8,
+        "rank": 13
       },
       "tsPct": {
-        "value": 58.1,
-        "rank": 11
+        "value": 58.4,
+        "rank": 10
       },
       "astRatio": {
-        "value": 19.3,
-        "rank": 3
+        "value": 19.5,
+        "rank": 1
       },
       "tovRatio": {
-        "value": 12.2,
-        "rank": 12
+        "value": 12.1,
+        "rank": 10
       },
       "orebPct": {
-        "value": 29.2,
+        "value": 29.1,
         "rank": 17
       },
       "drebPct": {
-        "value": 69.5,
+        "value": 69.6,
         "rank": 3
       },
       "threePtRate": {
-        "value": 39.5,
+        "value": 39.7,
         "rank": 16
       },
       "ftRate": {
-        "value": 30.5,
-        "rank": 10
+        "value": 30.6,
+        "rank": 11
       }
     },
     "PAN": {
@@ -724,7 +724,7 @@
       },
       "oppPpg": {
         "value": 78.1,
-        "rank": 2
+        "rank": 1
       },
       "efgPct": {
         "value": 55.2,
@@ -761,56 +761,56 @@
     },
     "ZAL": {
       "offRating": {
-        "value": 115.84690811323739,
+        "value": 116.2116580583957,
         "rank": 6
       },
       "defRating": {
-        "value": 117.82381780800253,
-        "rank": 15
+        "value": 116.87045430589227,
+        "rank": 13
       },
       "pace": {
-        "value": 75.876,
+        "value": 75.896,
         "rank": 10
       },
       "ppg": {
-        "value": 87.9,
-        "rank": 7
+        "value": 88.2,
+        "rank": 6
       },
       "oppPpg": {
-        "value": 89.4,
-        "rank": 14
+        "value": 88.7,
+        "rank": 13
       },
       "efgPct": {
-        "value": 52.9,
+        "value": 53.1,
         "rank": 16
       },
       "tsPct": {
-        "value": 57.2,
-        "rank": 14
+        "value": 57.7,
+        "rank": 12
       },
       "astRatio": {
         "value": 17.9,
         "rank": 11
       },
       "tovRatio": {
-        "value": 11.5,
-        "rank": 5
+        "value": 11.8,
+        "rank": 7
       },
       "orebPct": {
-        "value": 35.2,
-        "rank": 4
+        "value": 35.7,
+        "rank": 3
       },
       "drebPct": {
-        "value": 71.3,
+        "value": 71.4,
         "rank": 1
       },
       "threePtRate": {
-        "value": 37.8,
-        "rank": 18
+        "value": 37.7,
+        "rank": 19
       },
       "ftRate": {
-        "value": 30,
-        "rank": 13
+        "value": 31.1,
+        "rank": 8
       }
     },
     "DUB": {
@@ -852,7 +852,7 @@
       },
       "orebPct": {
         "value": 35.3,
-        "rank": 3
+        "rank": 4
       },
       "drebPct": {
         "value": 68.5,
@@ -890,7 +890,7 @@
       },
       "efgPct": {
         "value": 53.7,
-        "rank": 14
+        "rank": 15
       },
       "tsPct": {
         "value": 57,
@@ -910,7 +910,7 @@
       },
       "drebPct": {
         "value": 68.2,
-        "rank": 9
+        "rank": 10
       },
       "threePtRate": {
         "value": 40.2,
@@ -928,7 +928,7 @@
       },
       "defRating": {
         "value": 116.91317301553521,
-        "rank": 13
+        "rank": 14
       },
       "pace": {
         "value": 75.18400000000001,
@@ -982,7 +982,7 @@
       },
       "defRating": {
         "value": 107.83170835099621,
-        "rank": 4
+        "rank": 3
       },
       "pace": {
         "value": 75.488,
@@ -1006,7 +1006,7 @@
       },
       "astRatio": {
         "value": 19.5,
-        "rank": 1
+        "rank": 2
       },
       "tovRatio": {
         "value": 12,
@@ -1026,7 +1026,7 @@
       },
       "ftRate": {
         "value": 30.9,
-        "rank": 8
+        "rank": 9
       }
     },
     "MAD": {
@@ -1064,7 +1064,7 @@
       },
       "tovRatio": {
         "value": 12.1,
-        "rank": 10
+        "rank": 11
       },
       "orebPct": {
         "value": 34.2,

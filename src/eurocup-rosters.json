@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "season": "2026-27",
   "source": "api-live.euroleague.net",
   "rosters": {
@@ -3099,7 +3099,7 @@
         "code": "015567",
         "firstName": "Jaylin",
         "lastName": "Henderson",
-        "photo": null,
+        "photo": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHIVrwC/956ddb0e-d38e-4f77-8bd7-c52a44848bf3.png",
         "height": 191,
         "nationality": "USA",
         "position": "Guard",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "season": "2026-27",
   "source": "api2.acb.com",
   "rosters": {
@@ -1922,7 +1922,7 @@
         "lastName": "Abalde",
         "photo": "https://static.acb.com/media/PRO/00/00/93/52/66/0000935266_5-6_01.jpg",
         "height": 202,
-        "age": 30,
+        "age": 31,
         "nationality": "ESP",
         "position": "Forward",
         "number": "6",
@@ -4760,7 +4760,7 @@
         "code": "30005959",
         "firstName": "Ronaldo",
         "lastName": "Segu",
-        "photo": "https://static.acb.com/media/PRO/00/00/95/80/40/0000958040_5-6_01.png",
+        "photo": "https://static.acb.com/media/PRO/00/00/95/80/40/0000958040_5-6_01.jpg",
         "height": 183,
         "age": 27,
         "nationality": "USA",
