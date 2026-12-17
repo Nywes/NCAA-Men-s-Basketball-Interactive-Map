@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "season": "2026-27",
   "source": "easycredit-bbl.de",
   "standings": [
@@ -120,21 +120,21 @@
     {
       "rank": 7,
       "group": null,
-      "teamId": "420",
-      "name": "BMA365 Bamberg Baskets",
-      "wins": 6,
+      "teamId": "413",
+      "name": "ALBA BERLIN",
+      "wins": 7,
       "losses": 5,
-      "winPct": 54.55,
+      "winPct": 58.33,
       "lastFive": [
         "W",
-        "L",
+        "W",
         "L",
         "W",
         "W"
       ],
-      "pointsFor": 953,
-      "pointsAgainst": 930,
-      "diff": 23
+      "pointsFor": 1046,
+      "pointsAgainst": 1028,
+      "diff": 18
     },
     {
       "rank": 8,
@@ -158,21 +158,21 @@
     {
       "rank": 9,
       "group": null,
-      "teamId": "413",
-      "name": "ALBA BERLIN",
+      "teamId": "420",
+      "name": "BMA365 Bamberg Baskets",
       "wins": 6,
       "losses": 5,
       "winPct": 54.55,
       "lastFive": [
-        "L",
-        "W",
         "W",
         "L",
+        "L",
+        "W",
         "W"
       ],
-      "pointsFor": 943,
-      "pointsAgainst": 940,
-      "diff": 3
+      "pointsFor": 953,
+      "pointsAgainst": 930,
+      "diff": 23
     },
     {
       "rank": 10,
@@ -313,8 +313,8 @@
       "teamId": "422",
       "name": "Basketball Löwen Braunschweig",
       "wins": 3,
-      "losses": 8,
-      "winPct": 27.27,
+      "losses": 9,
+      "winPct": 25,
       "lastFive": [
         "L",
         "L",
@@ -322,9 +322,9 @@
         "L",
         "L"
       ],
-      "pointsFor": 929,
-      "pointsAgainst": 1065,
-      "diff": -136
+      "pointsFor": 1017,
+      "pointsAgainst": 1168,
+      "diff": -151
     },
     {
       "rank": 18,

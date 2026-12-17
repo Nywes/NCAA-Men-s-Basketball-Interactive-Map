@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "season": "2026-27",
   "source": "api2.acb.com",
   "rosters": {
@@ -1500,7 +1500,7 @@
         "lastName": "Reyes",
         "photo": "https://static.acb.com/media/PRO/00/00/92/71/19/0000927119_5-6_01.jpg",
         "height": 202,
-        "age": 32,
+        "age": 33,
         "nationality": "ESP",
         "position": "Forward",
         "number": "18",
@@ -1826,34 +1826,6 @@
         "p3": 26.67,
         "ft": 77.78,
         "pir": 6.2,
-        "leagueRank": {
-          "pts": null,
-          "reb": null,
-          "ast": null
-        }
-      },
-      {
-        "code": "30005439",
-        "firstName": "Maksym",
-        "lastName": "Shulga",
-        "photo": "https://static.acb.com/media/PRO/00/00/93/55/06/0000935506_5-6_01.jpg",
-        "height": 196,
-        "age": 24,
-        "nationality": "UKR",
-        "position": "Guard",
-        "number": "2",
-        "gp": 9,
-        "min": 9.5,
-        "ppg": 3.6,
-        "rpg": 1,
-        "apg": 0.9,
-        "spg": 0.3,
-        "bpg": 0,
-        "tov": 1.1,
-        "p2": 54.55,
-        "p3": 23.53,
-        "ft": 66.67,
-        "pir": 2,
         "leagueRank": {
           "pts": null,
           "reb": null,

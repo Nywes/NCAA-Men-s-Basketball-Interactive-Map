@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "season": "2026-27",
   "seasonName": "NBL27",
   "source": "nbl.com.au",
@@ -47,41 +47,22 @@
       "group": null,
       "teamId": "39fc4268-0cdf-455f-9ca1-12e344064000",
       "name": "Sydney Kings",
-      "wins": 11,
+      "wins": 12,
       "losses": 7,
-      "winPct": 61.1,
+      "winPct": 63.2,
       "lastFive": [
         "L",
         "L",
-        "L",
+        "W",
         "W",
         "W"
       ],
-      "pointsFor": 1732,
-      "pointsAgainst": 1614,
-      "diff": 118
+      "pointsFor": 1829,
+      "pointsAgainst": 1684,
+      "diff": 145
     },
     {
       "rank": 4,
-      "group": null,
-      "teamId": "6bf2a6e3-2626-491d-962b-48805205c06e",
-      "name": "Cairns Taipans",
-      "wins": 11,
-      "losses": 8,
-      "winPct": 57.9,
-      "lastFive": [
-        "W",
-        "W",
-        "L",
-        "W",
-        "L"
-      ],
-      "pointsFor": 1798,
-      "pointsAgainst": 1838,
-      "diff": -40
-    },
-    {
-      "rank": 5,
       "group": null,
       "teamId": "bc5327d5-322e-4796-b103-4c3b63869edb",
       "name": "Perth Wildcats",
@@ -98,6 +79,25 @@
       "pointsFor": 1735,
       "pointsAgainst": 1754,
       "diff": -19
+    },
+    {
+      "rank": 5,
+      "group": null,
+      "teamId": "6bf2a6e3-2626-491d-962b-48805205c06e",
+      "name": "Cairns Taipans",
+      "wins": 11,
+      "losses": 9,
+      "winPct": 55,
+      "lastFive": [
+        "W",
+        "L",
+        "W",
+        "L",
+        "L"
+      ],
+      "pointsFor": 1868,
+      "pointsAgainst": 1935,
+      "diff": -67
     },
     {
       "rank": 6,
