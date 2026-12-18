@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "season": "2026-27",
   "source": "legabasket.it",
   "rosters": {
@@ -5578,7 +5578,7 @@
         "lastName": "Manfredotti",
         "photo": "https://lba-media.s3.eu-south-1.amazonaws.com/variants/iVmL8fXJ5TMyc6DfCLA6NEuT/thumb",
         "height": 192,
-        "age": 17,
+        "age": 18,
         "nationality": "ITA",
         "position": "Guard",
         "number": "8",
@@ -6674,7 +6674,7 @@
         "code": "9631",
         "firstName": "Daron",
         "lastName": "Russel",
-        "photo": null,
+        "photo": "https://lba-media.s3.eu-south-1.amazonaws.com/variants/uqZTA7NCPY5ny4rtuBpqVqFo/thumb",
         "height": 180,
         "age": 38,
         "nationality": "ROU",

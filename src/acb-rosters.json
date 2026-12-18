@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "season": "2026-27",
   "source": "api2.acb.com",
   "rosters": {
@@ -418,6 +418,34 @@
         "p3": 0,
         "ft": 80,
         "pir": 6,
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
+      {
+        "code": "30005972",
+        "firstName": "Dain",
+        "lastName": "Dainja",
+        "photo": null,
+        "height": 206,
+        "age": 24,
+        "nationality": "USA",
+        "position": "Center",
+        "number": "42",
+        "gp": 0,
+        "min": null,
+        "ppg": null,
+        "rpg": null,
+        "apg": null,
+        "spg": null,
+        "bpg": null,
+        "tov": null,
+        "p2": null,
+        "p3": null,
+        "ft": null,
+        "pir": null,
         "leagueRank": {
           "pts": null,
           "reb": null,

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "season": "2026-27",
   "source": "api-live.euroleague.net",
   "rosters": {
@@ -2168,6 +2168,21 @@
     ],
     "LJU": [
       {
+        "code": "013858",
+        "firstName": "Maks",
+        "lastName": "Ciperle",
+        "photo": null,
+        "height": 200,
+        "nationality": "SLO",
+        "position": "Forward",
+        "number": "32",
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
+      {
         "code": "014150",
         "firstName": "Tim",
         "lastName": "Hegic",
@@ -4280,6 +4295,21 @@
       }
     ],
     "TNF": [
+      {
+        "code": "015102",
+        "firstName": "Maksym",
+        "lastName": "Shulga",
+        "photo": null,
+        "height": 195,
+        "nationality": "UKR",
+        "position": "Forward",
+        "number": "15",
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
       {
         "code": "012975",
         "firstName": "Emilis",
