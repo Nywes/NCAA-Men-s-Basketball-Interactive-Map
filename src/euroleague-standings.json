@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "season": "2026-27",
   "source": "api-live.euroleague.net",
   "standings": [
@@ -8,19 +8,19 @@
       "group": "Regular Season",
       "teamId": "OLY",
       "name": "Olympiacos Piraeus",
-      "wins": 13,
+      "wins": 14,
       "losses": 4,
-      "winPct": 76.5,
+      "winPct": 77.8,
       "lastFive": [
         "W",
         "W",
-        "W",
         "L",
+        "W",
         "W"
       ],
-      "pointsFor": 1470,
-      "pointsAgainst": 1338,
-      "diff": 132
+      "pointsFor": 1550,
+      "pointsAgainst": 1409,
+      "diff": 141
     },
     {
       "rank": 2,
@@ -46,19 +46,19 @@
       "group": "Regular Season",
       "teamId": "PAN",
       "name": "Panathinaikos AKTOR Athens",
-      "wins": 12,
+      "wins": 13,
       "losses": 5,
-      "winPct": 70.6,
+      "winPct": 72.2,
       "lastFive": [
         "W",
         "W",
         "W",
-        "W",
-        "L"
+        "L",
+        "W"
       ],
-      "pointsFor": 1446,
-      "pointsAgainst": 1342,
-      "diff": 104
+      "pointsFor": 1531,
+      "pointsAgainst": 1412,
+      "diff": 119
     },
     {
       "rank": 4,
@@ -103,60 +103,22 @@
       "group": "Regular Season",
       "teamId": "RED",
       "name": "Crvena Zvezda Meridianbet Belgrade",
-      "wins": 10,
+      "wins": 11,
       "losses": 7,
-      "winPct": 58.8,
+      "winPct": 61.1,
       "lastFive": [
+        "L",
+        "L",
         "W",
-        "L",
-        "L",
         "W",
         "W"
       ],
-      "pointsFor": 1460,
-      "pointsAgainst": 1419,
-      "diff": 41
+      "pointsFor": 1573,
+      "pointsAgainst": 1492,
+      "diff": 81
     },
     {
       "rank": 7,
-      "group": "Regular Season",
-      "teamId": "PAR",
-      "name": "Partizan Mozzart Bet Belgrade",
-      "wins": 10,
-      "losses": 7,
-      "winPct": 58.8,
-      "lastFive": [
-        "W",
-        "W",
-        "W",
-        "W",
-        "L"
-      ],
-      "pointsFor": 1337,
-      "pointsAgainst": 1320,
-      "diff": 17
-    },
-    {
-      "rank": 8,
-      "group": "Regular Season",
-      "teamId": "PRS",
-      "name": "Paris Basketball",
-      "wins": 10,
-      "losses": 7,
-      "winPct": 58.8,
-      "lastFive": [
-        "W",
-        "W",
-        "W",
-        "W",
-        "L"
-      ],
-      "pointsFor": 1487,
-      "pointsAgainst": 1499,
-      "diff": -12
-    },
-    {
-      "rank": 9,
       "group": "Regular Season",
       "teamId": "MAD",
       "name": "Real Madrid",
@@ -175,7 +137,26 @@
       "diff": 102
     },
     {
-      "rank": 10,
+      "rank": 8,
+      "group": "Regular Season",
+      "teamId": "PAR",
+      "name": "Partizan Mozzart Bet Belgrade",
+      "wins": 10,
+      "losses": 8,
+      "winPct": 55.6,
+      "lastFive": [
+        "W",
+        "W",
+        "W",
+        "L",
+        "L"
+      ],
+      "pointsFor": 1408,
+      "pointsAgainst": 1400,
+      "diff": 8
+    },
+    {
+      "rank": 9,
       "group": "Regular Season",
       "teamId": "ZAL",
       "name": "Zalgiris Kaunas",
@@ -194,45 +175,45 @@
       "diff": -10
     },
     {
-      "rank": 11,
+      "rank": 10,
       "group": "Regular Season",
-      "teamId": "BAR",
-      "name": "FC Barcelona",
-      "wins": 8,
-      "losses": 9,
-      "winPct": 47.1,
+      "teamId": "PRS",
+      "name": "Paris Basketball",
+      "wins": 10,
+      "losses": 8,
+      "winPct": 55.6,
       "lastFive": [
-        "L",
-        "L",
-        "L",
+        "W",
+        "W",
+        "W",
         "L",
         "L"
       ],
-      "pointsFor": 1451,
-      "pointsAgainst": 1455,
-      "diff": -4
+      "pointsFor": 1570,
+      "pointsAgainst": 1599,
+      "diff": -29
     },
     {
-      "rank": 12,
+      "rank": 11,
       "group": "Regular Season",
       "teamId": "VIR",
       "name": "Virtus Bologna",
-      "wins": 8,
+      "wins": 9,
       "losses": 9,
-      "winPct": 47.1,
+      "winPct": 50,
       "lastFive": [
-        "L",
         "W",
         "L",
+        "W",
         "W",
         "W"
       ],
-      "pointsFor": 1505,
-      "pointsAgainst": 1512,
-      "diff": -7
+      "pointsFor": 1611,
+      "pointsAgainst": 1609,
+      "diff": 2
     },
     {
-      "rank": 13,
+      "rank": 12,
       "group": "Regular Season",
       "teamId": "HTA",
       "name": "Hapoel IBI Tel Aviv",
@@ -251,51 +232,13 @@
       "diff": 21
     },
     {
-      "rank": 14,
+      "rank": 13,
       "group": "Regular Season",
-      "teamId": "IST",
-      "name": "Anadolu Efes Istanbul",
-      "wins": 7,
+      "teamId": "BAR",
+      "name": "FC Barcelona",
+      "wins": 8,
       "losses": 10,
-      "winPct": 41.2,
-      "lastFive": [
-        "W",
-        "L",
-        "L",
-        "L",
-        "W"
-      ],
-      "pointsFor": 1454,
-      "pointsAgainst": 1450,
-      "diff": 4
-    },
-    {
-      "rank": 15,
-      "group": "Regular Season",
-      "teamId": "MIL",
-      "name": "EA7 Emporio Armani Milan",
-      "wins": 7,
-      "losses": 10,
-      "winPct": 41.2,
-      "lastFive": [
-        "W",
-        "W",
-        "W",
-        "W",
-        "W"
-      ],
-      "pointsFor": 1406,
-      "pointsAgainst": 1437,
-      "diff": -31
-    },
-    {
-      "rank": 16,
-      "group": "Regular Season",
-      "teamId": "BES",
-      "name": "Besiktas",
-      "wins": 6,
-      "losses": 11,
-      "winPct": 35.3,
+      "winPct": 44.4,
       "lastFive": [
         "L",
         "L",
@@ -303,28 +246,85 @@
         "L",
         "L"
       ],
-      "pointsFor": 1439,
-      "pointsAgainst": 1515,
-      "diff": -76
+      "pointsFor": 1548,
+      "pointsAgainst": 1561,
+      "diff": -13
     },
     {
-      "rank": 17,
+      "rank": 14,
       "group": "Regular Season",
-      "teamId": "BAS",
-      "name": "Kosner Baskonia Vitoria-Gasteiz",
-      "wins": 5,
-      "losses": 12,
-      "winPct": 29.4,
+      "teamId": "MIL",
+      "name": "EA7 Emporio Armani Milan",
+      "wins": 8,
+      "losses": 10,
+      "winPct": 44.4,
       "lastFive": [
-        "L",
+        "W",
         "W",
         "W",
         "W",
         "W"
       ],
-      "pointsFor": 1402,
-      "pointsAgainst": 1506,
-      "diff": -104
+      "pointsFor": 1483,
+      "pointsAgainst": 1509,
+      "diff": -26
+    },
+    {
+      "rank": 15,
+      "group": "Regular Season",
+      "teamId": "IST",
+      "name": "Anadolu Efes Istanbul",
+      "wins": 7,
+      "losses": 11,
+      "winPct": 38.9,
+      "lastFive": [
+        "L",
+        "L",
+        "L",
+        "W",
+        "L"
+      ],
+      "pointsFor": 1526,
+      "pointsAgainst": 1527,
+      "diff": -1
+    },
+    {
+      "rank": 16,
+      "group": "Regular Season",
+      "teamId": "BAS",
+      "name": "Kosner Baskonia Vitoria-Gasteiz",
+      "wins": 6,
+      "losses": 12,
+      "winPct": 33.3,
+      "lastFive": [
+        "W",
+        "W",
+        "W",
+        "W",
+        "W"
+      ],
+      "pointsFor": 1502,
+      "pointsAgainst": 1589,
+      "diff": -87
+    },
+    {
+      "rank": 17,
+      "group": "Regular Season",
+      "teamId": "BES",
+      "name": "Besiktas",
+      "wins": 6,
+      "losses": 12,
+      "winPct": 33.3,
+      "lastFive": [
+        "L",
+        "L",
+        "L",
+        "L",
+        "L"
+      ],
+      "pointsFor": 1512,
+      "pointsAgainst": 1628,
+      "diff": -116
     },
     {
       "rank": 18,
@@ -332,18 +332,18 @@
       "teamId": "MUN",
       "name": "FC Bayern Munich",
       "wins": 5,
-      "losses": 12,
-      "winPct": 29.4,
+      "losses": 13,
+      "winPct": 27.8,
       "lastFive": [
+        "L",
+        "L",
+        "L",
         "W",
-        "L",
-        "L",
-        "L",
-        "W"
+        "L"
       ],
-      "pointsFor": 1478,
-      "pointsAgainst": 1583,
-      "diff": -105
+      "pointsFor": 1548,
+      "pointsAgainst": 1668,
+      "diff": -120
     },
     {
       "rank": 19,

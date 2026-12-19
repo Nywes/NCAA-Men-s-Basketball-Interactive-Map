@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "season": "2026-27",
   "source": "legabasket.it",
   "rosters": {
@@ -196,7 +196,7 @@
         "pir": 11.6,
         "leagueRank": {
           "pts": null,
-          "reb": 19,
+          "reb": 18,
           "ast": null
         }
       },
@@ -374,7 +374,7 @@
         "lastName": "Hackett",
         "photo": "https://lba-media.s3.eu-south-1.amazonaws.com/variants/6b3SitiBrogi3xdxv9LuuFXa/thumb",
         "height": 197,
-        "age": 38,
+        "age": 39,
         "nationality": "ITA",
         "position": "Guard",
         "number": "23",
@@ -504,7 +504,7 @@
         "pir": 11.4,
         "leagueRank": {
           "pts": null,
-          "reb": 14,
+          "reb": 13,
           "ast": null
         }
       },
@@ -618,7 +618,7 @@
         "pir": 17,
         "leagueRank": {
           "pts": null,
-          "reb": 4,
+          "reb": 3,
           "ast": null
         }
       },
@@ -1742,7 +1742,7 @@
         "pir": 16.8,
         "leagueRank": {
           "pts": null,
-          "reb": 3,
+          "reb": 2,
           "ast": null
         }
       },
@@ -2276,7 +2276,7 @@
         "pir": 9,
         "leagueRank": {
           "pts": null,
-          "reb": 18,
+          "reb": 17,
           "ast": null
         }
       },
@@ -2784,7 +2784,7 @@
         "pir": 9.7,
         "leagueRank": {
           "pts": null,
-          "reb": 5,
+          "reb": 4,
           "ast": null
         }
       },
@@ -3008,7 +3008,7 @@
         "pir": 8,
         "leagueRank": {
           "pts": null,
-          "reb": 20,
+          "reb": 19,
           "ast": null
         }
       },
@@ -3097,6 +3097,34 @@
         }
       },
       {
+        "code": "9009",
+        "firstName": "Aljami",
+        "lastName": "Durham",
+        "photo": "https://lba-media.s3.eu-south-1.amazonaws.com/variants/JHaR9g2pf17EA1pqrV4NGkY5/thumb",
+        "height": 193,
+        "age": 28,
+        "nationality": "USA",
+        "position": "Guard",
+        "number": "42",
+        "gp": 0,
+        "min": null,
+        "ppg": null,
+        "rpg": null,
+        "apg": null,
+        "spg": null,
+        "bpg": null,
+        "tov": null,
+        "p2": null,
+        "p3": null,
+        "ft": null,
+        "pir": null,
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
+      {
         "code": "7391",
         "firstName": "Denzel",
         "lastName": "Valentine",
@@ -3120,7 +3148,7 @@
         "pir": 8.8,
         "leagueRank": {
           "pts": null,
-          "reb": null,
+          "reb": 20,
           "ast": null
         }
       },
@@ -3148,7 +3176,7 @@
         "pir": 12.5,
         "leagueRank": {
           "pts": null,
-          "reb": 15,
+          "reb": 14,
           "ast": null
         }
       }
@@ -3430,7 +3458,7 @@
         "pir": 12,
         "leagueRank": {
           "pts": null,
-          "reb": 9,
+          "reb": 8,
           "ast": null
         }
       },
@@ -4020,7 +4048,7 @@
         "pir": 14.3,
         "leagueRank": {
           "pts": null,
-          "reb": 17,
+          "reb": 16,
           "ast": null
         }
       }
@@ -4111,34 +4139,6 @@
         }
       },
       {
-        "code": "9349",
-        "firstName": "Mike",
-        "lastName": "Tobey",
-        "photo": "https://lba-media.s3.eu-south-1.amazonaws.com/variants/75ojhGhHctYg1nCFdq94NCrK/thumb",
-        "height": 213,
-        "age": 32,
-        "nationality": "SVN",
-        "position": "Center",
-        "number": "10",
-        "gp": 11,
-        "min": 25.7,
-        "ppg": 14.8,
-        "rpg": 9.6,
-        "apg": 1.6,
-        "spg": 0.5,
-        "bpg": 0.8,
-        "tov": 0.9,
-        "p2": 86.6,
-        "p3": 33.3,
-        "ft": 71.4,
-        "pir": 23.3,
-        "leagueRank": {
-          "pts": null,
-          "reb": 1,
-          "ast": null
-        }
-      },
-      {
         "code": "6486",
         "firstName": "Andrea",
         "lastName": "Loro",
@@ -4162,7 +4162,7 @@
         "pir": 10.4,
         "leagueRank": {
           "pts": null,
-          "reb": 16,
+          "reb": 15,
           "ast": null
         }
       },
@@ -4892,7 +4892,7 @@
         "pir": 9.5,
         "leagueRank": {
           "pts": null,
-          "reb": 12,
+          "reb": 11,
           "ast": null
         }
       },
@@ -4976,7 +4976,7 @@
         "pir": 10,
         "leagueRank": {
           "pts": null,
-          "reb": 13,
+          "reb": 12,
           "ast": null
         }
       },
@@ -5370,7 +5370,7 @@
         "pir": 21.6,
         "leagueRank": {
           "pts": 7,
-          "reb": 2,
+          "reb": 1,
           "ast": null
         }
       },
@@ -5512,7 +5512,7 @@
         "pir": 15.5,
         "leagueRank": {
           "pts": null,
-          "reb": 7,
+          "reb": 6,
           "ast": null
         }
       },
@@ -5876,7 +5876,7 @@
         "pir": 11.5,
         "leagueRank": {
           "pts": null,
-          "reb": 11,
+          "reb": 10,
           "ast": null
         }
       }
@@ -6130,7 +6130,7 @@
         "pir": 13.7,
         "leagueRank": {
           "pts": null,
-          "reb": 8,
+          "reb": 7,
           "ast": null
         }
       },
@@ -6212,34 +6212,6 @@
         "p3": 33.3,
         "ft": 82.1,
         "pir": 9.3,
-        "leagueRank": {
-          "pts": null,
-          "reb": null,
-          "ast": null
-        }
-      },
-      {
-        "code": "9009",
-        "firstName": "Aljami",
-        "lastName": "Durham",
-        "photo": "https://lba-media.s3.eu-south-1.amazonaws.com/variants/A1UBeAsvmVU6VFYS3yJyotBw/thumb",
-        "height": 193,
-        "age": 28,
-        "nationality": "USA",
-        "position": "Guard",
-        "number": "42",
-        "gp": 9,
-        "min": 16.1,
-        "ppg": 6.3,
-        "rpg": 1.4,
-        "apg": 1.8,
-        "spg": 0.2,
-        "bpg": 0.2,
-        "tov": 0.8,
-        "p2": 72.2,
-        "p3": 28.6,
-        "ft": 76.5,
-        "pir": 5.7,
         "leagueRank": {
           "pts": null,
           "reb": null,
@@ -6580,7 +6552,7 @@
         "pir": 6,
         "leagueRank": {
           "pts": null,
-          "reb": 10,
+          "reb": 9,
           "ast": null
         }
       },
@@ -6673,7 +6645,7 @@
       {
         "code": "9631",
         "firstName": "Daron",
-        "lastName": "Russel",
+        "lastName": "Russell",
         "photo": "https://lba-media.s3.eu-south-1.amazonaws.com/variants/uqZTA7NCPY5ny4rtuBpqVqFo/thumb",
         "height": 180,
         "age": 38,
@@ -6722,7 +6694,7 @@
         "pir": 18,
         "leagueRank": {
           "pts": 19,
-          "reb": 6,
+          "reb": 5,
           "ast": null
         }
       },

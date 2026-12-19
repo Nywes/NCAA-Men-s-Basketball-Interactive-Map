@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "season": "2026-27",
   "source": "api2.acb.com",
   "rosters": {
@@ -3941,6 +3941,34 @@
         }
       },
       {
+        "code": "20212399",
+        "firstName": "Michael",
+        "lastName": "Tobey",
+        "photo": null,
+        "height": 213,
+        "age": 32,
+        "nationality": "SLO",
+        "position": "Center",
+        "number": "18",
+        "gp": 0,
+        "min": null,
+        "ppg": null,
+        "rpg": null,
+        "apg": null,
+        "spg": null,
+        "bpg": null,
+        "tov": null,
+        "p2": null,
+        "p3": null,
+        "ft": null,
+        "pir": null,
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
+      {
         "code": "20212357",
         "firstName": "Jan",
         "lastName": "Pantzar",
@@ -4841,6 +4869,34 @@
         }
       },
       {
+        "code": "30001214",
+        "firstName": "Elias",
+        "lastName": "Valtonen",
+        "photo": null,
+        "height": 200,
+        "age": 27,
+        "nationality": "FIN",
+        "position": "Forward",
+        "number": "19",
+        "gp": 0,
+        "min": null,
+        "ppg": null,
+        "rpg": null,
+        "apg": null,
+        "spg": null,
+        "bpg": null,
+        "tov": null,
+        "p2": null,
+        "p3": null,
+        "ft": null,
+        "pir": null,
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
+      {
         "code": "20210232",
         "firstName": "Kyle",
         "lastName": "Kuric",
@@ -5622,6 +5678,34 @@
         "p3": 0,
         "ft": 0,
         "pir": 0,
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
+      {
+        "code": "30005439",
+        "firstName": "Maksym",
+        "lastName": "Shulga",
+        "photo": null,
+        "height": 196,
+        "age": 24,
+        "nationality": "UKR",
+        "position": "Guard",
+        "number": "15",
+        "gp": 0,
+        "min": null,
+        "ppg": null,
+        "rpg": null,
+        "apg": null,
+        "spg": null,
+        "bpg": null,
+        "tov": null,
+        "p2": null,
+        "p3": null,
+        "ft": null,
+        "pir": null,
         "leagueRank": {
           "pts": null,
           "reb": null,
