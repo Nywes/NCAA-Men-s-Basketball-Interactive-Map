@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "season": "2026-27",
   "seasonName": "NBL27",
   "source": "nbl.com.au",
@@ -7,24 +7,43 @@
     {
       "rank": 1,
       "group": null,
-      "teamId": "41c8f340-4d0a-4d68-a3c7-1b31f643f803",
-      "name": "Melbourne United",
+      "teamId": "39fc4268-0cdf-455f-9ca1-12e344064000",
+      "name": "Sydney Kings",
       "wins": 13,
-      "losses": 6,
-      "winPct": 68.4,
+      "losses": 7,
+      "winPct": 65,
       "lastFive": [
-        "W",
+        "L",
         "W",
         "W",
         "W",
         "W"
       ],
-      "pointsFor": 1910,
-      "pointsAgainst": 1757,
-      "diff": 153
+      "pointsFor": 1915,
+      "pointsAgainst": 1756,
+      "diff": 159
     },
     {
       "rank": 2,
+      "group": null,
+      "teamId": "41c8f340-4d0a-4d68-a3c7-1b31f643f803",
+      "name": "Melbourne United",
+      "wins": 13,
+      "losses": 7,
+      "winPct": 65,
+      "lastFive": [
+        "W",
+        "W",
+        "W",
+        "W",
+        "L"
+      ],
+      "pointsFor": 2007,
+      "pointsAgainst": 1869,
+      "diff": 138
+    },
+    {
+      "rank": 3,
       "group": null,
       "teamId": "0602b1bc-8dfb-488c-ac11-7895de1a7556",
       "name": "Tasmania JackJumpers",
@@ -43,61 +62,42 @@
       "diff": 50
     },
     {
-      "rank": 3,
-      "group": null,
-      "teamId": "39fc4268-0cdf-455f-9ca1-12e344064000",
-      "name": "Sydney Kings",
-      "wins": 12,
-      "losses": 7,
-      "winPct": 63.2,
-      "lastFive": [
-        "L",
-        "L",
-        "W",
-        "W",
-        "W"
-      ],
-      "pointsFor": 1829,
-      "pointsAgainst": 1684,
-      "diff": 145
-    },
-    {
       "rank": 4,
       "group": null,
-      "teamId": "bc5327d5-322e-4796-b103-4c3b63869edb",
-      "name": "Perth Wildcats",
-      "wins": 10,
-      "losses": 8,
-      "winPct": 55.6,
+      "teamId": "6bf2a6e3-2626-491d-962b-48805205c06e",
+      "name": "Cairns Taipans",
+      "wins": 12,
+      "losses": 9,
+      "winPct": 57.1,
       "lastFive": [
         "L",
         "W",
-        "W",
-        "W",
-        "L"
+        "L",
+        "L",
+        "W"
       ],
-      "pointsFor": 1735,
-      "pointsAgainst": 1754,
-      "diff": -19
+      "pointsFor": 1981,
+      "pointsAgainst": 2043,
+      "diff": -62
     },
     {
       "rank": 5,
       "group": null,
-      "teamId": "6bf2a6e3-2626-491d-962b-48805205c06e",
-      "name": "Cairns Taipans",
-      "wins": 11,
+      "teamId": "bc5327d5-322e-4796-b103-4c3b63869edb",
+      "name": "Perth Wildcats",
+      "wins": 10,
       "losses": 9,
-      "winPct": 55,
+      "winPct": 52.6,
       "lastFive": [
         "W",
-        "L",
+        "W",
         "W",
         "L",
         "L"
       ],
-      "pointsFor": 1868,
-      "pointsAgainst": 1935,
-      "diff": -67
+      "pointsFor": 1843,
+      "pointsAgainst": 1867,
+      "diff": -24
     },
     {
       "rank": 6,
@@ -123,19 +123,19 @@
       "group": null,
       "teamId": "105249a3-251d-4a9d-94f4-f57b8e0854b3",
       "name": "Illawarra Hawks",
-      "wins": 8,
+      "wins": 9,
       "losses": 11,
-      "winPct": 42.1,
+      "winPct": 45,
       "lastFive": [
-        "L",
         "W",
         "L",
+        "W",
         "W",
         "W"
       ],
-      "pointsFor": 1839,
-      "pointsAgainst": 1937,
-      "diff": -98
+      "pointsFor": 1951,
+      "pointsAgainst": 2034,
+      "diff": -83
     },
     {
       "rank": 8,
@@ -162,18 +162,18 @@
       "teamId": "3bdb8ad6-7cf0-464d-b62c-eaca9145d06e",
       "name": "South East Melbourne Phoenix",
       "wins": 6,
-      "losses": 12,
-      "winPct": 33.3,
+      "losses": 13,
+      "winPct": 31.6,
       "lastFive": [
-        "W",
         "L",
         "L",
         "W",
+        "L",
         "L"
       ],
-      "pointsFor": 1741,
-      "pointsAgainst": 1752,
-      "diff": -11
+      "pointsFor": 1813,
+      "pointsAgainst": 1838,
+      "diff": -25
     },
     {
       "rank": 10,

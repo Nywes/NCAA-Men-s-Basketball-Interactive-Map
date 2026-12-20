@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "season": "2026-27",
   "source": "api2.acb.com",
   "standings": [
@@ -160,57 +160,57 @@
       "group": null,
       "teamId": "12",
       "name": "UCAM Murcia",
-      "wins": 6,
+      "wins": 7,
       "losses": 6,
-      "winPct": 50,
+      "winPct": 53.84615384615385,
       "lastFive": [
+        "L",
+        "L",
         "W",
-        "L",
-        "L",
         "W",
         "W"
       ],
-      "pointsFor": 1080,
-      "pointsAgainst": 1069,
-      "diff": 11
+      "pointsFor": 1184,
+      "pointsAgainst": 1149,
+      "diff": 35
     },
     {
       "rank": 10,
       "group": null,
-      "teamId": "25",
-      "name": "Río Breogán",
+      "teamId": "14",
+      "name": "Unicaja",
       "wins": 6,
-      "losses": 6,
-      "winPct": 50,
+      "losses": 7,
+      "winPct": 46.15384615384615,
       "lastFive": [
         "W",
         "L",
-        "W",
         "L",
-        "L"
+        "L",
+        "W"
       ],
-      "pointsFor": 1248,
-      "pointsAgainst": 1250,
-      "diff": -2
+      "pointsFor": 1160,
+      "pointsAgainst": 1118,
+      "diff": 42
     },
     {
       "rank": 11,
       "group": null,
-      "teamId": "14",
-      "name": "Unicaja",
-      "wins": 5,
+      "teamId": "25",
+      "name": "Río Breogán",
+      "wins": 6,
       "losses": 7,
-      "winPct": 41.666666666666664,
+      "winPct": 46.15384615384615,
       "lastFive": [
-        "W",
+        "L",
         "W",
         "L",
         "L",
         "L"
       ],
-      "pointsFor": 1045,
-      "pointsAgainst": 1020,
-      "diff": 25
+      "pointsFor": 1339,
+      "pointsAgainst": 1345,
+      "diff": -6
     },
     {
       "rank": 12,
@@ -253,25 +253,6 @@
     {
       "rank": 14,
       "group": null,
-      "teamId": "8",
-      "name": "Asisa Joventut",
-      "wins": 4,
-      "losses": 8,
-      "winPct": 33.333333333333336,
-      "lastFive": [
-        "W",
-        "L",
-        "L",
-        "W",
-        "L"
-      ],
-      "pointsFor": 1056,
-      "pointsAgainst": 1061,
-      "diff": -5
-    },
-    {
-      "rank": 15,
-      "group": null,
       "teamId": "657",
       "name": "Leyma Coruña",
       "wins": 4,
@@ -289,13 +270,13 @@
       "diff": -107
     },
     {
-      "rank": 16,
+      "rank": 15,
       "group": null,
-      "teamId": "549",
-      "name": "Recoletas Salud San Pablo Burgos",
-      "wins": 3,
+      "teamId": "8",
+      "name": "Asisa Joventut",
+      "wins": 4,
       "losses": 9,
-      "winPct": 25,
+      "winPct": 30.76923076923077,
       "lastFive": [
         "L",
         "L",
@@ -303,28 +284,47 @@
         "L",
         "L"
       ],
-      "pointsFor": 1069,
-      "pointsAgainst": 1129,
-      "diff": -60
+      "pointsFor": 1154,
+      "pointsAgainst": 1176,
+      "diff": -22
+    },
+    {
+      "rank": 16,
+      "group": null,
+      "teamId": "549",
+      "name": "Recoletas Salud San Pablo Burgos",
+      "wins": 3,
+      "losses": 10,
+      "winPct": 23.076923076923077,
+      "lastFive": [
+        "L",
+        "W",
+        "L",
+        "L",
+        "L"
+      ],
+      "pointsFor": 1149,
+      "pointsAgainst": 1233,
+      "diff": -84
     },
     {
       "rank": 17,
       "group": null,
       "teamId": "658",
       "name": "iLERNA Lleida",
-      "wins": 2,
+      "wins": 3,
       "losses": 10,
-      "winPct": 16.666666666666668,
+      "winPct": 23.076923076923077,
       "lastFive": [
         "L",
         "L",
         "L",
-        "L",
+        "W",
         "W"
       ],
-      "pointsFor": 1085,
-      "pointsAgainst": 1231,
-      "diff": -146
+      "pointsFor": 1180,
+      "pointsAgainst": 1322,
+      "diff": -142
     },
     {
       "rank": 18,

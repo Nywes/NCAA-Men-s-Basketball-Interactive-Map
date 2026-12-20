@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "season": "2026-27",
   "source": "easycredit-bbl.de",
   "standings": [
@@ -120,6 +120,44 @@
     {
       "rank": 7,
       "group": null,
+      "teamId": "420",
+      "name": "BMA365 Bamberg Baskets",
+      "wins": 7,
+      "losses": 5,
+      "winPct": 58.33,
+      "lastFive": [
+        "L",
+        "L",
+        "W",
+        "W",
+        "W"
+      ],
+      "pointsFor": 1051,
+      "pointsAgainst": 1014,
+      "diff": 37
+    },
+    {
+      "rank": 8,
+      "group": null,
+      "teamId": "428",
+      "name": "SYNTAINICS MBC",
+      "wins": 7,
+      "losses": 5,
+      "winPct": 58.33,
+      "lastFive": [
+        "W",
+        "L",
+        "L",
+        "L",
+        "W"
+      ],
+      "pointsFor": 1010,
+      "pointsAgainst": 1002,
+      "diff": 8
+    },
+    {
+      "rank": 9,
+      "group": null,
       "teamId": "413",
       "name": "ALBA BERLIN",
       "wins": 7,
@@ -135,44 +173,6 @@
       "pointsFor": 1046,
       "pointsAgainst": 1028,
       "diff": 18
-    },
-    {
-      "rank": 8,
-      "group": null,
-      "teamId": "428",
-      "name": "SYNTAINICS MBC",
-      "wins": 6,
-      "losses": 5,
-      "winPct": 54.55,
-      "lastFive": [
-        "W",
-        "W",
-        "L",
-        "L",
-        "L"
-      ],
-      "pointsFor": 912,
-      "pointsAgainst": 907,
-      "diff": 5
-    },
-    {
-      "rank": 9,
-      "group": null,
-      "teamId": "420",
-      "name": "BMA365 Bamberg Baskets",
-      "wins": 6,
-      "losses": 5,
-      "winPct": 54.55,
-      "lastFive": [
-        "W",
-        "L",
-        "L",
-        "W",
-        "W"
-      ],
-      "pointsFor": 953,
-      "pointsAgainst": 930,
-      "diff": 23
     },
     {
       "rank": 10,
@@ -196,21 +196,21 @@
     {
       "rank": 11,
       "group": null,
-      "teamId": "540",
-      "name": "Fitness First Würzburg Baskets",
-      "wins": 4,
+      "teamId": "485",
+      "name": "NINERS Chemnitz",
+      "wins": 5,
       "losses": 7,
-      "winPct": 36.36,
+      "winPct": 41.67,
       "lastFive": [
         "L",
+        "W",
+        "W",
         "L",
-        "L",
-        "L",
-        "L"
+        "W"
       ],
-      "pointsFor": 910,
-      "pointsAgainst": 941,
-      "diff": -31
+      "pointsFor": 1080,
+      "pointsAgainst": 1040,
+      "diff": 40
     },
     {
       "rank": 12,
@@ -237,40 +237,21 @@
       "teamId": "430",
       "name": "EWE Baskets Oldenburg",
       "wins": 4,
-      "losses": 7,
-      "winPct": 36.36,
+      "losses": 8,
+      "winPct": 33.33,
       "lastFive": [
-        "L",
         "W",
+        "L",
         "L",
         "L",
         "L"
       ],
-      "pointsFor": 823,
-      "pointsAgainst": 938,
-      "diff": -115
+      "pointsFor": 896,
+      "pointsAgainst": 1030,
+      "diff": -134
     },
     {
       "rank": 14,
-      "group": null,
-      "teamId": "485",
-      "name": "NINERS Chemnitz",
-      "wins": 4,
-      "losses": 7,
-      "winPct": 36.36,
-      "lastFive": [
-        "W",
-        "L",
-        "W",
-        "W",
-        "L"
-      ],
-      "pointsFor": 988,
-      "pointsAgainst": 967,
-      "diff": 21
-    },
-    {
-      "rank": 15,
       "group": null,
       "teamId": "554",
       "name": "Veolia Towers Hamburg",
@@ -289,23 +270,42 @@
       "diff": -87
     },
     {
-      "rank": 16,
+      "rank": 15,
       "group": null,
-      "teamId": "473",
-      "name": "Phoenix Hagen",
-      "wins": 3,
+      "teamId": "540",
+      "name": "Fitness First Würzburg Baskets",
+      "wins": 4,
       "losses": 8,
-      "winPct": 27.27,
+      "winPct": 33.33,
       "lastFive": [
         "L",
         "L",
         "L",
         "L",
-        "W"
+        "L"
       ],
-      "pointsFor": 921,
-      "pointsAgainst": 999,
-      "diff": -78
+      "pointsFor": 1005,
+      "pointsAgainst": 1039,
+      "diff": -34
+    },
+    {
+      "rank": 16,
+      "group": null,
+      "teamId": "473",
+      "name": "Phoenix Hagen",
+      "wins": 3,
+      "losses": 9,
+      "winPct": 25,
+      "lastFive": [
+        "L",
+        "L",
+        "L",
+        "W",
+        "L"
+      ],
+      "pointsFor": 1005,
+      "pointsAgainst": 1097,
+      "diff": -92
     },
     {
       "rank": 17,
