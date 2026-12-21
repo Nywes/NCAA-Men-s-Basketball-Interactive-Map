@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "season": "2026-27",
   "source": "api-live.euroleague.net",
   "rosters": {
@@ -2689,6 +2689,21 @@
     ],
     "BOU": [
       {
+        "code": "002534",
+        "firstName": "William",
+        "lastName": "Howard",
+        "photo": null,
+        "height": 203,
+        "nationality": "FRA",
+        "position": "Forward",
+        "number": "42",
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
+      {
         "code": "010464",
         "firstName": "Johnny",
         "lastName": "Berhanemeskel",
@@ -3822,6 +3837,21 @@
       }
     ],
     "MAN": [
+      {
+        "code": "015574",
+        "firstName": "Ryan",
+        "lastName": "Vincent",
+        "photo": null,
+        "height": 212,
+        "nationality": "ESP",
+        "position": "Center",
+        "number": "22",
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
       {
         "code": "014237",
         "firstName": "Alex",
@@ -11051,6 +11081,21 @@
       }
     ],
     "TTK": [
+      {
+        "code": "015576",
+        "firstName": "Akwasi",
+        "lastName": "Yeboah",
+        "photo": null,
+        "height": 198,
+        "nationality": "UK ",
+        "position": "Forward",
+        "number": "15",
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
       {
         "code": "013788",
         "firstName": "Anil",

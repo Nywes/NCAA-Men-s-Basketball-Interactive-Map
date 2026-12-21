@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "season": "2026-27",
   "source": "legabasket.it",
   "standings": [
@@ -8,9 +8,9 @@
       "group": null,
       "teamId": "6",
       "name": "Virtus Costa Bologna",
-      "wins": 10,
+      "wins": 11,
       "losses": 1,
-      "winPct": 90.9,
+      "winPct": 91.7,
       "lastFive": [
         "W",
         "W",
@@ -18,9 +18,9 @@
         "W",
         "W"
       ],
-      "pointsFor": 1070,
-      "pointsAgainst": 945,
-      "diff": 125
+      "pointsFor": 1177,
+      "pointsAgainst": 1023,
+      "diff": 154
     },
     {
       "rank": 2,
@@ -66,75 +66,75 @@
       "teamId": "28",
       "name": "Armani Olimpia Milano",
       "wins": 8,
-      "losses": 3,
-      "winPct": 72.7,
+      "losses": 4,
+      "winPct": 66.7,
       "lastFive": [
-        "W",
         "W",
         "L",
         "W",
-        "W"
+        "W",
+        "L"
       ],
-      "pointsFor": 973,
-      "pointsAgainst": 873,
-      "diff": 100
+      "pointsFor": 1058,
+      "pointsAgainst": 963,
+      "diff": 95
     },
     {
       "rank": 5,
       "group": null,
       "teamId": "247",
       "name": "Maxima Roma",
-      "wins": 7,
+      "wins": 8,
       "losses": 4,
-      "winPct": 63.6,
+      "winPct": 66.7,
       "lastFive": [
-        "W",
         "L",
         "W",
         "W",
-        "L"
+        "L",
+        "W"
       ],
-      "pointsFor": 978,
-      "pointsAgainst": 968,
-      "diff": 10
+      "pointsFor": 1085,
+      "pointsAgainst": 1071,
+      "diff": 14
     },
     {
       "rank": 6,
       "group": null,
       "teamId": "107",
       "name": "Nutribullet Treviso Basket",
-      "wins": 7,
+      "wins": 8,
       "losses": 4,
-      "winPct": 63.6,
+      "winPct": 66.7,
       "lastFive": [
-        "L",
         "W",
         "L",
         "L",
+        "W",
         "W"
       ],
-      "pointsFor": 1010,
-      "pointsAgainst": 1013,
-      "diff": -3
+      "pointsFor": 1111,
+      "pointsAgainst": 1107,
+      "diff": 4
     },
     {
       "rank": 7,
       "group": null,
       "teamId": "61",
       "name": "Umana Reyer Venezia",
-      "wins": 6,
+      "wins": 7,
       "losses": 5,
-      "winPct": 54.5,
+      "winPct": 58.3,
       "lastFive": [
-        "W",
         "W",
         "L",
         "W",
-        "L"
+        "L",
+        "W"
       ],
-      "pointsFor": 960,
-      "pointsAgainst": 967,
-      "diff": -7
+      "pointsFor": 1050,
+      "pointsAgainst": 1052,
+      "diff": -2
     },
     {
       "rank": 8,
@@ -142,18 +142,18 @@
       "teamId": "63",
       "name": "Tezenis Verona",
       "wins": 6,
-      "losses": 5,
-      "winPct": 54.5,
+      "losses": 6,
+      "winPct": 50,
       "lastFive": [
-        "L",
         "W",
         "W",
         "L",
-        "W"
+        "W",
+        "L"
       ],
-      "pointsFor": 976,
-      "pointsAgainst": 984,
-      "diff": -8
+      "pointsFor": 1070,
+      "pointsAgainst": 1085,
+      "diff": -15
     },
     {
       "rank": 9,
@@ -218,40 +218,21 @@
       "teamId": "106",
       "name": "Pallacanestro Trieste",
       "wins": 4,
-      "losses": 7,
-      "winPct": 36.4,
+      "losses": 8,
+      "winPct": 33.3,
       "lastFive": [
-        "W",
+        "L",
         "L",
         "L",
         "L",
         "L"
       ],
-      "pointsFor": 1013,
-      "pointsAgainst": 997,
-      "diff": 16
+      "pointsFor": 1116,
+      "pointsAgainst": 1104,
+      "diff": 12
     },
     {
       "rank": 13,
-      "group": null,
-      "teamId": "44",
-      "name": "UNA Hotels Reggio Emilia",
-      "wins": 3,
-      "losses": 8,
-      "winPct": 27.3,
-      "lastFive": [
-        "L",
-        "L",
-        "W",
-        "L",
-        "L"
-      ],
-      "pointsFor": 903,
-      "pointsAgainst": 943,
-      "diff": -40
-    },
-    {
-      "rank": 14,
       "group": null,
       "teamId": "246",
       "name": "BC Roma",
@@ -268,6 +249,25 @@
       "pointsFor": 1144,
       "pointsAgainst": 1166,
       "diff": -22
+    },
+    {
+      "rank": 14,
+      "group": null,
+      "teamId": "44",
+      "name": "UNA Hotels Reggio Emilia",
+      "wins": 3,
+      "losses": 9,
+      "winPct": 25,
+      "lastFive": [
+        "L",
+        "W",
+        "L",
+        "L",
+        "L"
+      ],
+      "pointsFor": 981,
+      "pointsAgainst": 1050,
+      "diff": -69
     },
     {
       "rank": 15,

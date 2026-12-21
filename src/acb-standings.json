@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "season": "2026-27",
   "source": "api2.acb.com",
   "standings": [
@@ -8,7 +8,7 @@
       "group": null,
       "teamId": "9",
       "name": "Real Madrid",
-      "wins": 12,
+      "wins": 13,
       "losses": 0,
       "winPct": 100,
       "lastFive": [
@@ -18,9 +18,9 @@
         "W",
         "W"
       ],
-      "pointsFor": 1279,
-      "pointsAgainst": 1034,
-      "diff": 245
+      "pointsFor": 1369,
+      "pointsAgainst": 1118,
+      "diff": 251
     },
     {
       "rank": 2,
@@ -28,135 +28,116 @@
       "teamId": "13",
       "name": "Valencia Basket",
       "wins": 9,
-      "losses": 3,
-      "winPct": 75,
+      "losses": 4,
+      "winPct": 69.23076923076923,
       "lastFive": [
         "W",
         "W",
-        "W",
         "L",
-        "W"
+        "W",
+        "L"
       ],
-      "pointsFor": 1225,
-      "pointsAgainst": 1079,
-      "diff": 146
+      "pointsFor": 1316,
+      "pointsAgainst": 1176,
+      "diff": 140
     },
     {
       "rank": 3,
       "group": null,
-      "teamId": "2",
-      "name": "Barça",
-      "wins": 8,
+      "teamId": "3",
+      "name": "Kosner Baskonia",
+      "wins": 9,
       "losses": 4,
-      "winPct": 66.66666666666667,
+      "winPct": 69.23076923076923,
       "lastFive": [
+        "L",
         "W",
-        "L",
-        "L",
+        "W",
         "W",
         "W"
       ],
-      "pointsFor": 1172,
-      "pointsAgainst": 1086,
-      "diff": 86
+      "pointsFor": 1213,
+      "pointsAgainst": 1118,
+      "diff": 95
     },
     {
       "rank": 4,
       "group": null,
-      "teamId": "3",
-      "name": "Kosner Baskonia",
-      "wins": 8,
+      "teamId": "28",
+      "name": "La Laguna Tenerife",
+      "wins": 9,
       "losses": 4,
-      "winPct": 66.66666666666667,
+      "winPct": 69.23076923076923,
       "lastFive": [
-        "L",
-        "L",
         "W",
         "W",
+        "L",
+        "L",
         "W"
       ],
-      "pointsFor": 1113,
-      "pointsAgainst": 1037,
-      "diff": 76
+      "pointsFor": 1148,
+      "pointsAgainst": 1080,
+      "diff": 68
     },
     {
       "rank": 5,
       "group": null,
-      "teamId": "28",
-      "name": "La Laguna Tenerife",
-      "wins": 8,
+      "teamId": "4",
+      "name": "Surne Bilbao",
+      "wins": 9,
       "losses": 4,
-      "winPct": 66.66666666666667,
+      "winPct": 69.23076923076923,
       "lastFive": [
         "W",
         "W",
         "W",
-        "L",
-        "L"
+        "W",
+        "W"
       ],
-      "pointsFor": 1051,
-      "pointsAgainst": 989,
-      "diff": 62
+      "pointsFor": 1199,
+      "pointsAgainst": 1184,
+      "diff": 15
     },
     {
       "rank": 6,
       "group": null,
-      "teamId": "4",
-      "name": "Surne Bilbao",
+      "teamId": "2",
+      "name": "Barça",
       "wins": 8,
-      "losses": 4,
-      "winPct": 66.66666666666667,
+      "losses": 5,
+      "winPct": 61.53846153846154,
       "lastFive": [
+        "L",
         "L",
         "W",
         "W",
-        "W",
-        "W"
+        "L"
       ],
-      "pointsFor": 1107,
-      "pointsAgainst": 1093,
-      "diff": 14
+      "pointsFor": 1263,
+      "pointsAgainst": 1178,
+      "diff": 85
     },
     {
       "rank": 7,
       "group": null,
-      "teamId": "16",
-      "name": "Casademont Zaragoza",
-      "wins": 7,
-      "losses": 5,
-      "winPct": 58.333333333333336,
-      "lastFive": [
-        "L",
-        "W",
-        "L",
-        "W",
-        "L"
-      ],
-      "pointsFor": 1108,
-      "pointsAgainst": 1078,
-      "diff": 30
-    },
-    {
-      "rank": 8,
-      "group": null,
       "teamId": "591",
       "name": "FIATC Girona",
-      "wins": 7,
+      "wins": 8,
       "losses": 5,
-      "winPct": 58.333333333333336,
+      "winPct": 61.53846153846154,
       "lastFive": [
         "L",
-        "L",
+        "W",
         "W",
         "W",
         "W"
       ],
-      "pointsFor": 1073,
-      "pointsAgainst": 1114,
-      "diff": -41
+      "pointsFor": 1165,
+      "pointsAgainst": 1205,
+      "diff": -40
     },
     {
-      "rank": 9,
+      "rank": 8,
       "group": null,
       "teamId": "12",
       "name": "UCAM Murcia",
@@ -173,6 +154,25 @@
       "pointsFor": 1184,
       "pointsAgainst": 1149,
       "diff": 35
+    },
+    {
+      "rank": 9,
+      "group": null,
+      "teamId": "16",
+      "name": "Casademont Zaragoza",
+      "wins": 7,
+      "losses": 6,
+      "winPct": 53.84615384615385,
+      "lastFive": [
+        "W",
+        "L",
+        "W",
+        "L",
+        "L"
+      ],
+      "pointsFor": 1192,
+      "pointsAgainst": 1168,
+      "diff": 24
     },
     {
       "rank": 10,
@@ -217,19 +217,19 @@
       "group": null,
       "teamId": "57",
       "name": "Monbus Obradoiro",
-      "wins": 5,
+      "wins": 6,
       "losses": 7,
-      "winPct": 41.666666666666664,
+      "winPct": 46.15384615384615,
       "lastFive": [
-        "L",
         "W",
         "L",
         "L",
+        "W",
         "W"
       ],
-      "pointsFor": 1062,
-      "pointsAgainst": 1141,
-      "diff": -79
+      "pointsFor": 1153,
+      "pointsAgainst": 1220,
+      "diff": -67
     },
     {
       "rank": 13,
@@ -237,40 +237,21 @@
       "teamId": "10",
       "name": "Kids&Us Manresa",
       "wins": 5,
-      "losses": 7,
-      "winPct": 41.666666666666664,
+      "losses": 8,
+      "winPct": 38.46153846153846,
       "lastFive": [
         "W",
         "W",
         "W",
-        "W",
+        "L",
         "L"
       ],
-      "pointsFor": 1071,
-      "pointsAgainst": 1174,
-      "diff": -103
+      "pointsFor": 1162,
+      "pointsAgainst": 1266,
+      "diff": -104
     },
     {
       "rank": 14,
-      "group": null,
-      "teamId": "657",
-      "name": "Leyma Coruña",
-      "wins": 4,
-      "losses": 8,
-      "winPct": 33.333333333333336,
-      "lastFive": [
-        "L",
-        "W",
-        "L",
-        "L",
-        "L"
-      ],
-      "pointsFor": 1110,
-      "pointsAgainst": 1217,
-      "diff": -107
-    },
-    {
-      "rank": 15,
       "group": null,
       "teamId": "8",
       "name": "Asisa Joventut",
@@ -287,6 +268,25 @@
       "pointsFor": 1154,
       "pointsAgainst": 1176,
       "diff": -22
+    },
+    {
+      "rank": 15,
+      "group": null,
+      "teamId": "657",
+      "name": "Leyma Coruña",
+      "wins": 4,
+      "losses": 9,
+      "winPct": 30.76923076923077,
+      "lastFive": [
+        "W",
+        "L",
+        "L",
+        "L",
+        "L"
+      ],
+      "pointsFor": 1189,
+      "pointsAgainst": 1308,
+      "diff": -119
     },
     {
       "rank": 16,
@@ -332,8 +332,8 @@
       "teamId": "22",
       "name": "MoraBanc Andorra",
       "wins": 1,
-      "losses": 11,
-      "winPct": 8.333333333333334,
+      "losses": 12,
+      "winPct": 7.6923076923076925,
       "lastFive": [
         "L",
         "L",
@@ -341,9 +341,9 @@
         "L",
         "L"
       ],
-      "pointsFor": 1051,
-      "pointsAgainst": 1203,
-      "diff": -152
+      "pointsFor": 1132,
+      "pointsAgainst": 1303,
+      "diff": -171
     }
   ]
 }
