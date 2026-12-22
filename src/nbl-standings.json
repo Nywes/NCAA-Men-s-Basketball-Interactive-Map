@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "season": "2026-27",
   "seasonName": "NBL27",
   "source": "nbl.com.au",
@@ -143,21 +143,40 @@
       "teamId": "f8185bc5-2674-4293-a2a7-aeb8c7549b30",
       "name": "Brisbane Bullets",
       "wins": 8,
-      "losses": 11,
-      "winPct": 42.1,
+      "losses": 12,
+      "winPct": 40,
       "lastFive": [
-        "W",
         "L",
         "L",
         "W",
+        "L",
         "L"
       ],
-      "pointsFor": 1803,
-      "pointsAgainst": 1900,
-      "diff": -97
+      "pointsFor": 1889,
+      "pointsAgainst": 1998,
+      "diff": -109
     },
     {
       "rank": 9,
+      "group": null,
+      "teamId": "bbae77db-317d-4c17-aa04-75d53d20ad15",
+      "name": "NZ Breakers",
+      "wins": 6,
+      "losses": 13,
+      "winPct": 31.6,
+      "lastFive": [
+        "L",
+        "L",
+        "L",
+        "L",
+        "W"
+      ],
+      "pointsFor": 1734,
+      "pointsAgainst": 1755,
+      "diff": -21
+    },
+    {
+      "rank": 10,
       "group": null,
       "teamId": "3bdb8ad6-7cf0-464d-b62c-eaca9145d06e",
       "name": "South East Melbourne Phoenix",
@@ -174,25 +193,6 @@
       "pointsFor": 1813,
       "pointsAgainst": 1838,
       "diff": -25
-    },
-    {
-      "rank": 10,
-      "group": null,
-      "teamId": "bbae77db-317d-4c17-aa04-75d53d20ad15",
-      "name": "NZ Breakers",
-      "wins": 5,
-      "losses": 13,
-      "winPct": 27.8,
-      "lastFive": [
-        "L",
-        "L",
-        "L",
-        "L",
-        "L"
-      ],
-      "pointsFor": 1636,
-      "pointsAgainst": 1669,
-      "diff": -33
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "season": "2026-27",
   "source": "api-live.euroleague.net",
   "rosters": {
@@ -782,6 +782,21 @@
       }
     ],
     "BES": [
+      {
+        "code": "015181",
+        "firstName": "Reginald",
+        "lastName": "Perry",
+        "photo": null,
+        "height": 205,
+        "nationality": "USA",
+        "position": "Center",
+        "number": "3",
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
       {
         "code": "015550",
         "firstName": "Mady",
