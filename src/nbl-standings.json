@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "season": "2026-27",
   "seasonName": "NBL27",
   "source": "nbl.com.au",
@@ -29,18 +29,18 @@
       "teamId": "41c8f340-4d0a-4d68-a3c7-1b31f643f803",
       "name": "Melbourne United",
       "wins": 13,
-      "losses": 7,
-      "winPct": 65,
+      "losses": 8,
+      "winPct": 61.9,
       "lastFive": [
         "W",
         "W",
         "W",
-        "W",
+        "L",
         "L"
       ],
-      "pointsFor": 2007,
-      "pointsAgainst": 1869,
-      "diff": 138
+      "pointsFor": 2098,
+      "pointsAgainst": 1968,
+      "diff": 130
     },
     {
       "rank": 3,
@@ -66,19 +66,19 @@
       "group": null,
       "teamId": "6bf2a6e3-2626-491d-962b-48805205c06e",
       "name": "Cairns Taipans",
-      "wins": 12,
+      "wins": 13,
       "losses": 9,
-      "winPct": 57.1,
+      "winPct": 59.1,
       "lastFive": [
-        "L",
         "W",
         "L",
         "L",
+        "W",
         "W"
       ],
-      "pointsFor": 1981,
-      "pointsAgainst": 2043,
-      "diff": -62
+      "pointsFor": 2080,
+      "pointsAgainst": 2134,
+      "diff": -54
     },
     {
       "rank": 5,

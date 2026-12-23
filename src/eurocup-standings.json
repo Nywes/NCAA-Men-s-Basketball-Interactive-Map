@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "season": "2026-27",
   "source": "api-live.euroleague.net",
   "standings": [
@@ -27,19 +27,19 @@
       "group": "A",
       "teamId": "ARI",
       "name": "Aris",
-      "wins": 8,
+      "wins": 9,
       "losses": 2,
-      "winPct": 80,
+      "winPct": 81.8,
       "lastFive": [
-        "L",
         "W",
         "W",
         "L",
+        "W",
         "W"
       ],
-      "pointsFor": 907,
-      "pointsAgainst": 811,
-      "diff": 96
+      "pointsFor": 1002,
+      "pointsAgainst": 904,
+      "diff": 98
     },
     {
       "rank": 3,
@@ -82,44 +82,6 @@
     {
       "rank": 5,
       "group": "A",
-      "teamId": "TRT",
-      "name": "Derthona",
-      "wins": 4,
-      "losses": 6,
-      "winPct": 40,
-      "lastFive": [
-        "L",
-        "L",
-        "L",
-        "W",
-        "L"
-      ],
-      "pointsFor": 831,
-      "pointsAgainst": 856,
-      "diff": -25
-    },
-    {
-      "rank": 6,
-      "group": "A",
-      "teamId": "RTK",
-      "name": "Rostock",
-      "wins": 4,
-      "losses": 6,
-      "winPct": 40,
-      "lastFive": [
-        "W",
-        "L",
-        "L",
-        "W",
-        "W"
-      ],
-      "pointsFor": 821,
-      "pointsAgainst": 874,
-      "diff": -53
-    },
-    {
-      "rank": 7,
-      "group": "A",
       "teamId": "RIG",
       "name": "Riga Zelli",
       "wins": 4,
@@ -137,23 +99,61 @@
       "diff": -83
     },
     {
+      "rank": 6,
+      "group": "A",
+      "teamId": "TRT",
+      "name": "Derthona",
+      "wins": 4,
+      "losses": 7,
+      "winPct": 36.4,
+      "lastFive": [
+        "L",
+        "L",
+        "W",
+        "L",
+        "L"
+      ],
+      "pointsFor": 910,
+      "pointsAgainst": 937,
+      "diff": -27
+    },
+    {
+      "rank": 7,
+      "group": "A",
+      "teamId": "RTK",
+      "name": "Rostock",
+      "wins": 4,
+      "losses": 7,
+      "winPct": 36.4,
+      "lastFive": [
+        "L",
+        "L",
+        "W",
+        "W",
+        "L"
+      ],
+      "pointsFor": 914,
+      "pointsAgainst": 969,
+      "diff": -55
+    },
+    {
       "rank": 8,
       "group": "A",
       "teamId": "BGS",
       "name": "Burgos",
-      "wins": 2,
+      "wins": 3,
       "losses": 8,
-      "winPct": 20,
+      "winPct": 27.3,
       "lastFive": [
         "L",
         "L",
-        "L",
         "W",
-        "L"
+        "L",
+        "W"
       ],
-      "pointsFor": 779,
-      "pointsAgainst": 846,
-      "diff": -67
+      "pointsFor": 860,
+      "pointsAgainst": 925,
+      "diff": -65
     },
     {
       "rank": 1,
@@ -350,76 +350,76 @@
       "group": "C",
       "teamId": "BUD",
       "name": "Buducnost",
-      "wins": 6,
+      "wins": 7,
       "losses": 4,
-      "winPct": 60,
+      "winPct": 63.6,
       "lastFive": [
         "W",
         "W",
-        "W",
         "L",
+        "W",
         "W"
       ],
-      "pointsFor": 901,
-      "pointsAgainst": 872,
-      "diff": 29
+      "pointsFor": 997,
+      "pointsAgainst": 947,
+      "diff": 50
     },
     {
       "rank": 4,
       "group": "C",
       "teamId": "NIN",
       "name": "Chemnitz",
-      "wins": 5,
+      "wins": 6,
       "losses": 5,
-      "winPct": 50,
+      "winPct": 54.5,
       "lastFive": [
         "L",
         "L",
-        "L",
         "W",
-        "L"
+        "L",
+        "W"
       ],
-      "pointsFor": 870,
-      "pointsAgainst": 858,
-      "diff": 12
+      "pointsFor": 960,
+      "pointsAgainst": 939,
+      "diff": 21
     },
     {
       "rank": 5,
       "group": "C",
-      "teamId": "BOU",
-      "name": "Bourg",
-      "wins": 5,
+      "teamId": "TRN",
+      "name": "Trento",
+      "wins": 6,
       "losses": 5,
-      "winPct": 50,
+      "winPct": 54.5,
       "lastFive": [
-        "W",
         "L",
+        "W",
         "W",
         "W",
         "W"
       ],
-      "pointsFor": 827,
-      "pointsAgainst": 828,
-      "diff": -1
+      "pointsFor": 948,
+      "pointsAgainst": 958,
+      "diff": -10
     },
     {
       "rank": 6,
       "group": "C",
-      "teamId": "TRN",
-      "name": "Trento",
+      "teamId": "BOU",
+      "name": "Bourg",
       "wins": 5,
-      "losses": 5,
-      "winPct": 50,
+      "losses": 6,
+      "winPct": 45.5,
       "lastFive": [
         "L",
-        "L",
         "W",
         "W",
-        "W"
+        "W",
+        "L"
       ],
-      "pointsFor": 848,
-      "pointsAgainst": 871,
-      "diff": -23
+      "pointsFor": 914,
+      "pointsAgainst": 928,
+      "diff": -14
     },
     {
       "rank": 7,
@@ -427,18 +427,18 @@
       "teamId": "KLA",
       "name": "Neptunas",
       "wins": 2,
-      "losses": 8,
-      "winPct": 20,
+      "losses": 9,
+      "winPct": 18.2,
       "lastFive": [
-        "L",
         "W",
+        "L",
         "L",
         "L",
         "L"
       ],
-      "pointsFor": 838,
-      "pointsAgainst": 901,
-      "diff": -63
+      "pointsFor": 913,
+      "pointsAgainst": 997,
+      "diff": -84
     },
     {
       "rank": 8,
@@ -446,8 +446,8 @@
       "teamId": "WRO",
       "name": "Slask",
       "wins": 1,
-      "losses": 9,
-      "winPct": 10,
+      "losses": 10,
+      "winPct": 9.1,
       "lastFive": [
         "L",
         "L",
@@ -455,9 +455,9 @@
         "L",
         "L"
       ],
-      "pointsFor": 798,
-      "pointsAgainst": 889,
-      "diff": -91
+      "pointsFor": 879,
+      "pointsAgainst": 979,
+      "diff": -100
     },
     {
       "rank": 1,
@@ -465,18 +465,18 @@
       "teamId": "BAH",
       "name": "Bahcesehir",
       "wins": 9,
-      "losses": 1,
-      "winPct": 90,
+      "losses": 2,
+      "winPct": 81.8,
       "lastFive": [
         "W",
         "W",
         "W",
         "W",
-        "W"
+        "L"
       ],
-      "pointsFor": 924,
-      "pointsAgainst": 740,
-      "diff": 184
+      "pointsFor": 1017,
+      "pointsAgainst": 835,
+      "diff": 182
     },
     {
       "rank": 2,
@@ -522,46 +522,65 @@
       "teamId": "MAN",
       "name": "Manresa",
       "wins": 5,
-      "losses": 5,
-      "winPct": 50,
+      "losses": 6,
+      "winPct": 45.5,
       "lastFive": [
         "W",
-        "W",
+        "L",
         "L",
         "L",
         "L"
       ],
-      "pointsFor": 835,
-      "pointsAgainst": 839,
-      "diff": -4
+      "pointsFor": 903,
+      "pointsAgainst": 924,
+      "diff": -21
     },
     {
       "rank": 5,
       "group": "D",
-      "teamId": "LKB",
-      "name": "Lietkabelis",
-      "wins": 4,
+      "teamId": "BCR",
+      "name": "Roma",
+      "wins": 5,
       "losses": 6,
-      "winPct": 40,
+      "winPct": 45.5,
       "lastFive": [
-        "L",
+        "W",
         "L",
         "L",
         "W",
-        "L"
+        "W"
       ],
-      "pointsFor": 773,
-      "pointsAgainst": 837,
-      "diff": -64
+      "pointsFor": 921,
+      "pointsAgainst": 943,
+      "diff": -22
     },
     {
       "rank": 6,
       "group": "D",
-      "teamId": "BCR",
-      "name": "Roma",
-      "wins": 4,
+      "teamId": "LKB",
+      "name": "Lietkabelis",
+      "wins": 5,
       "losses": 6,
-      "winPct": 40,
+      "winPct": 45.5,
+      "lastFive": [
+        "L",
+        "L",
+        "W",
+        "L",
+        "W"
+      ],
+      "pointsFor": 865,
+      "pointsAgainst": 927,
+      "diff": -62
+    },
+    {
+      "rank": 7,
+      "group": "D",
+      "teamId": "BOS",
+      "name": "BOSNA",
+      "wins": 4,
+      "losses": 7,
+      "winPct": 36.4,
       "lastFive": [
         "L",
         "W",
@@ -569,28 +588,9 @@
         "L",
         "W"
       ],
-      "pointsFor": 836,
-      "pointsAgainst": 875,
-      "diff": -39
-    },
-    {
-      "rank": 7,
-      "group": "D",
-      "teamId": "BOS",
-      "name": "BOSNA",
-      "wins": 3,
-      "losses": 7,
-      "winPct": 30,
-      "lastFive": [
-        "L",
-        "L",
-        "W",
-        "L",
-        "L"
-      ],
-      "pointsFor": 805,
-      "pointsAgainst": 840,
-      "diff": -35
+      "pointsFor": 900,
+      "pointsAgainst": 933,
+      "diff": -33
     },
     {
       "rank": 8,
@@ -598,18 +598,18 @@
       "teamId": "BLK",
       "name": "Balkan",
       "wins": 2,
-      "losses": 8,
-      "winPct": 20,
+      "losses": 9,
+      "winPct": 18.2,
       "lastFive": [
-        "W",
         "L",
         "W",
+        "L",
         "L",
         "L"
       ],
-      "pointsFor": 681,
-      "pointsAgainst": 820,
-      "diff": -139
+      "pointsFor": 771,
+      "pointsAgainst": 912,
+      "diff": -141
     }
   ]
 }

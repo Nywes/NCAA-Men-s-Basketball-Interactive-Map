@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "season": "2026-27",
   "source": "api2.acb.com",
   "rosters": {
@@ -428,7 +428,7 @@
         "code": "30005972",
         "firstName": "Dain",
         "lastName": "Dainja",
-        "photo": null,
+        "photo": "https://static.acb.com/media/PRO/00/00/96/39/05/0000963905_5-6_01.jpg",
         "height": 206,
         "age": 24,
         "nationality": "USA",
@@ -3913,6 +3913,34 @@
         }
       },
       {
+        "code": "20211540",
+        "firstName": "Nemanja",
+        "lastName": "Nedovic",
+        "photo": null,
+        "height": 191,
+        "age": 35,
+        "nationality": "SRB",
+        "position": "Guard",
+        "number": "16",
+        "gp": 0,
+        "min": null,
+        "ppg": null,
+        "rpg": null,
+        "apg": null,
+        "spg": null,
+        "bpg": null,
+        "tov": null,
+        "p2": null,
+        "p3": null,
+        "ft": null,
+        "pir": null,
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
+      {
         "code": "30001137",
         "firstName": "Amine",
         "lastName": "Noua",
@@ -4086,7 +4114,7 @@
         "lastName": "Perry",
         "photo": "https://static.acb.com/media/PRO/00/00/93/34/86/0000933486_5-6_01.jpg",
         "height": 183,
-        "age": 33,
+        "age": 34,
         "nationality": "MNE",
         "position": "Guard",
         "number": "55",
@@ -6758,7 +6786,7 @@
         "lastName": "Doumbouya",
         "photo": "https://static.acb.com/media/PRO/00/00/93/90/35/0000939035_5-6_01.jpg",
         "height": 206,
-        "age": 25,
+        "age": 26,
         "nationality": "FRA",
         "position": "Forward",
         "number": "45",
