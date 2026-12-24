@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "season": "2026-27",
   "seasonName": "NBL27",
   "source": "nbl.com.au",
@@ -83,40 +83,40 @@
     {
       "rank": 5,
       "group": null,
-      "teamId": "bc5327d5-322e-4796-b103-4c3b63869edb",
-      "name": "Perth Wildcats",
-      "wins": 10,
-      "losses": 9,
-      "winPct": 52.6,
+      "teamId": "3164912c-7e74-463b-8fc3-5f7d45edfcc6",
+      "name": "Adelaide 36ers",
+      "wins": 11,
+      "losses": 10,
+      "winPct": 52.4,
       "lastFive": [
-        "W",
-        "W",
-        "W",
         "L",
-        "L"
+        "L",
+        "W",
+        "W",
+        "W"
       ],
-      "pointsFor": 1843,
-      "pointsAgainst": 1867,
-      "diff": -24
+      "pointsFor": 1935,
+      "pointsAgainst": 1940,
+      "diff": -5
     },
     {
       "rank": 6,
       "group": null,
-      "teamId": "3164912c-7e74-463b-8fc3-5f7d45edfcc6",
-      "name": "Adelaide 36ers",
+      "teamId": "bc5327d5-322e-4796-b103-4c3b63869edb",
+      "name": "Perth Wildcats",
       "wins": 10,
       "losses": 10,
       "winPct": 50,
       "lastFive": [
-        "L",
-        "L",
-        "L",
         "W",
-        "W"
+        "W",
+        "L",
+        "L",
+        "L"
       ],
-      "pointsFor": 1832,
-      "pointsAgainst": 1844,
-      "diff": -12
+      "pointsFor": 1939,
+      "pointsAgainst": 1970,
+      "diff": -31
     },
     {
       "rank": 7,
