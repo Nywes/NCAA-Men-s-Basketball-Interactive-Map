@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "season": "2026-27",
   "seasonName": "NBL27",
   "source": "nbl.com.au",
@@ -10,18 +10,18 @@
       "teamId": "39fc4268-0cdf-455f-9ca1-12e344064000",
       "name": "Sydney Kings",
       "wins": 13,
-      "losses": 7,
-      "winPct": 65,
+      "losses": 8,
+      "winPct": 61.9,
       "lastFive": [
-        "L",
         "W",
         "W",
         "W",
-        "W"
+        "W",
+        "L"
       ],
-      "pointsFor": 1915,
-      "pointsAgainst": 1756,
-      "diff": 159
+      "pointsFor": 2012,
+      "pointsAgainst": 1854,
+      "diff": 158
     },
     {
       "rank": 2,
@@ -123,19 +123,19 @@
       "group": null,
       "teamId": "105249a3-251d-4a9d-94f4-f57b8e0854b3",
       "name": "Illawarra Hawks",
-      "wins": 9,
+      "wins": 10,
       "losses": 11,
-      "winPct": 45,
+      "winPct": 47.6,
       "lastFive": [
-        "W",
         "L",
+        "W",
         "W",
         "W",
         "W"
       ],
-      "pointsFor": 1951,
-      "pointsAgainst": 2034,
-      "diff": -83
+      "pointsFor": 2049,
+      "pointsAgainst": 2131,
+      "diff": -82
     },
     {
       "rank": 8,
