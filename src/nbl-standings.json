@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "season": "2026-27",
   "seasonName": "NBL27",
   "source": "nbl.com.au",
@@ -45,25 +45,6 @@
     {
       "rank": 3,
       "group": null,
-      "teamId": "0602b1bc-8dfb-488c-ac11-7895de1a7556",
-      "name": "Tasmania JackJumpers",
-      "wins": 11,
-      "losses": 7,
-      "winPct": 61.1,
-      "lastFive": [
-        "W",
-        "W",
-        "L",
-        "L",
-        "L"
-      ],
-      "pointsFor": 1681,
-      "pointsAgainst": 1642,
-      "diff": 39
-    },
-    {
-      "rank": 4,
-      "group": null,
       "teamId": "6bf2a6e3-2626-491d-962b-48805205c06e",
       "name": "Cairns Taipans",
       "wins": 13,
@@ -79,6 +60,25 @@
       "pointsFor": 2080,
       "pointsAgainst": 2134,
       "diff": -54
+    },
+    {
+      "rank": 4,
+      "group": null,
+      "teamId": "0602b1bc-8dfb-488c-ac11-7895de1a7556",
+      "name": "Tasmania JackJumpers",
+      "wins": 11,
+      "losses": 8,
+      "winPct": 57.9,
+      "lastFive": [
+        "W",
+        "L",
+        "L",
+        "L",
+        "L"
+      ],
+      "pointsFor": 1773,
+      "pointsAgainst": 1740,
+      "diff": 33
     },
     {
       "rank": 5,
@@ -159,6 +159,25 @@
     {
       "rank": 9,
       "group": null,
+      "teamId": "3bdb8ad6-7cf0-464d-b62c-eaca9145d06e",
+      "name": "South East Melbourne Phoenix",
+      "wins": 7,
+      "losses": 13,
+      "winPct": 35,
+      "lastFive": [
+        "L",
+        "W",
+        "L",
+        "L",
+        "W"
+      ],
+      "pointsFor": 1911,
+      "pointsAgainst": 1930,
+      "diff": -19
+    },
+    {
+      "rank": 10,
+      "group": null,
       "teamId": "bbae77db-317d-4c17-aa04-75d53d20ad15",
       "name": "NZ Breakers",
       "wins": 6,
@@ -174,25 +193,6 @@
       "pointsFor": 1734,
       "pointsAgainst": 1755,
       "diff": -21
-    },
-    {
-      "rank": 10,
-      "group": null,
-      "teamId": "3bdb8ad6-7cf0-464d-b62c-eaca9145d06e",
-      "name": "South East Melbourne Phoenix",
-      "wins": 6,
-      "losses": 13,
-      "winPct": 31.6,
-      "lastFive": [
-        "L",
-        "L",
-        "W",
-        "L",
-        "L"
-      ],
-      "pointsFor": 1813,
-      "pointsAgainst": 1838,
-      "diff": -25
     }
   ]
 }

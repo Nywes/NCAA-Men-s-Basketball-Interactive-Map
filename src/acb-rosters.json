@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "season": "2026-27",
   "source": "api2.acb.com",
   "rosters": {
@@ -5716,7 +5716,7 @@
         "code": "30005439",
         "firstName": "Maksym",
         "lastName": "Shulga",
-        "photo": null,
+        "photo": "https://static.acb.com/media/PRO/00/00/96/63/63/0000966363_5-6_01.jpg",
         "height": 196,
         "age": 24,
         "nationality": "UKR",

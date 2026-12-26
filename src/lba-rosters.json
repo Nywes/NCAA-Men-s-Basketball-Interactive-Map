@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "season": "2026-27",
   "source": "legabasket.it",
   "rosters": {
@@ -262,7 +262,7 @@
         "lastName": "Berlingeri",
         "photo": null,
         "height": null,
-        "age": 17,
+        "age": 18,
         "nationality": "ITA",
         "position": "",
         "number": "14",
@@ -4538,7 +4538,7 @@
         "lastName": "Bertini",
         "photo": "https://lba-media.s3.eu-south-1.amazonaws.com/variants/5Nah8ve2kQC8mmHS3cJBmKJ4/thumb",
         "height": 194,
-        "age": 23,
+        "age": 24,
         "nationality": "ITA",
         "position": "Guard-Forward",
         "number": "5",
