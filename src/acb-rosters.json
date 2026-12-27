@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "season": "2026-27",
   "source": "api2.acb.com",
   "rosters": {
@@ -2696,6 +2696,34 @@
         "p3": 0,
         "ft": 0,
         "pir": 0,
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
+      {
+        "code": "30005532",
+        "firstName": "Ryan",
+        "lastName": "Vincent",
+        "photo": null,
+        "height": null,
+        "age": 16,
+        "nationality": "ESP",
+        "position": "Center",
+        "number": "22",
+        "gp": 0,
+        "min": null,
+        "ppg": null,
+        "rpg": null,
+        "apg": null,
+        "spg": null,
+        "bpg": null,
+        "tov": null,
+        "p2": null,
+        "p3": null,
+        "ft": null,
+        "pir": null,
         "leagueRank": {
           "pts": null,
           "reb": null,
@@ -6159,6 +6187,34 @@
         "leagueRank": {
           "pts": null,
           "reb": 11,
+          "ast": null
+        }
+      },
+      {
+        "code": "30003449",
+        "firstName": "Karl",
+        "lastName": "Lundqvist",
+        "photo": "https://static.acb.com/media/PRO/00/00/92/94/98/0000929498_5-6_01.jpg",
+        "height": 201,
+        "age": 27,
+        "nationality": "SWE",
+        "position": "Guard",
+        "number": "9",
+        "gp": 0,
+        "min": null,
+        "ppg": null,
+        "rpg": null,
+        "apg": null,
+        "spg": null,
+        "bpg": null,
+        "tov": null,
+        "p2": null,
+        "p3": null,
+        "ft": null,
+        "pir": null,
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
           "ast": null
         }
       },

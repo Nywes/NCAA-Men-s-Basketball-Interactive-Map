@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "season": "2026-27",
   "source": "legabasket.it",
   "standings": [
@@ -8,9 +8,9 @@
       "group": null,
       "teamId": "6",
       "name": "Virtus Costa Bologna",
-      "wins": 11,
+      "wins": 12,
       "losses": 1,
-      "winPct": 91.7,
+      "winPct": 92.3,
       "lastFive": [
         "W",
         "W",
@@ -18,9 +18,9 @@
         "W",
         "W"
       ],
-      "pointsFor": 1177,
-      "pointsAgainst": 1023,
-      "diff": 154
+      "pointsFor": 1286,
+      "pointsAgainst": 1127,
+      "diff": 159
     },
     {
       "rank": 2,
@@ -120,11 +120,11 @@
     {
       "rank": 7,
       "group": null,
-      "teamId": "61",
-      "name": "Umana Reyer Venezia",
+      "teamId": "63",
+      "name": "Tezenis Verona",
       "wins": 7,
-      "losses": 5,
-      "winPct": 58.3,
+      "losses": 6,
+      "winPct": 53.8,
       "lastFive": [
         "W",
         "L",
@@ -132,28 +132,28 @@
         "L",
         "W"
       ],
-      "pointsFor": 1050,
-      "pointsAgainst": 1052,
-      "diff": -2
+      "pointsFor": 1160,
+      "pointsAgainst": 1164,
+      "diff": -4
     },
     {
       "rank": 8,
       "group": null,
-      "teamId": "63",
-      "name": "Tezenis Verona",
-      "wins": 6,
+      "teamId": "61",
+      "name": "Umana Reyer Venezia",
+      "wins": 7,
       "losses": 6,
-      "winPct": 50,
+      "winPct": 53.8,
       "lastFive": [
-        "W",
+        "L",
         "W",
         "L",
         "W",
         "L"
       ],
-      "pointsFor": 1070,
-      "pointsAgainst": 1085,
-      "diff": -15
+      "pointsFor": 1129,
+      "pointsAgainst": 1142,
+      "diff": -13
     },
     {
       "rank": 9,
@@ -199,18 +199,18 @@
       "teamId": "111",
       "name": "Bertram Derthona Tortona",
       "wins": 5,
-      "losses": 7,
-      "winPct": 41.7,
+      "losses": 8,
+      "winPct": 38.5,
       "lastFive": [
         "W",
+        "L",
+        "L",
         "W",
-        "L",
-        "L",
-        "W"
+        "L"
       ],
-      "pointsFor": 1027,
-      "pointsAgainst": 1081,
-      "diff": -54
+      "pointsFor": 1131,
+      "pointsAgainst": 1190,
+      "diff": -59
     },
     {
       "rank": 12,
