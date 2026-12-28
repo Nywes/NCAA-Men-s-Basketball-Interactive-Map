@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "season": "2026-27",
   "source": "api-live.euroleague.net",
   "rosters": {
@@ -2501,11 +2501,38 @@
     ],
     "MUN": [
       {
+        "code": "015152",
+        "firstName": "Eugene",
+        "lastName": "German",
+        "photo": null,
+        "height": 182,
+        "nationality": "USA",
+        "position": "Guard",
+        "number": "2",
+        "ppg": 3.8,
+        "rpg": 1,
+        "apg": 1,
+        "gp": 14,
+        "min": 8.533333333333333,
+        "spg": 0.1,
+        "bpg": 0,
+        "tov": 0.2,
+        "p2": 52.4,
+        "p3": 31,
+        "ft": 100,
+        "pir": 2.1,
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
+      {
         "code": "013541",
         "firstName": "Caspar",
         "lastName": "Vossenberg",
         "photo": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTLm/73ac507a-cb19-4d68-a862-78391a1f6635.png",
-        "height": 202,
+        "height": 203,
         "nationality": "GER",
         "position": "Guard",
         "number": "37",
@@ -3341,6 +3368,33 @@
       }
     ],
     "HTA": [
+      {
+        "code": "014163",
+        "firstName": "Jared",
+        "lastName": "Butler",
+        "photo": null,
+        "height": 191,
+        "nationality": "USA",
+        "position": "Guard",
+        "number": "8",
+        "ppg": 10.9,
+        "rpg": 1.4,
+        "apg": 2.7,
+        "gp": 14,
+        "min": 16.717857142857145,
+        "spg": 0.4,
+        "bpg": 0.2,
+        "tov": 1.4,
+        "p2": 42.9,
+        "p3": 37.7,
+        "ft": 85.7,
+        "pir": 7.6,
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
       {
         "code": "011193",
         "firstName": "Tamir",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "season": "2026-27",
   "source": "easycredit-bbl.de",
   "standings": [
@@ -104,40 +104,21 @@
       "teamId": "413",
       "name": "ALBA BERLIN",
       "wins": 8,
-      "losses": 5,
-      "winPct": 61.54,
+      "losses": 6,
+      "winPct": 57.14,
       "lastFive": [
-        "W",
         "L",
         "W",
         "W",
-        "W"
+        "W",
+        "L"
       ],
-      "pointsFor": 1148,
-      "pointsAgainst": 1116,
-      "diff": 32
+      "pointsFor": 1239,
+      "pointsAgainst": 1211,
+      "diff": 28
     },
     {
       "rank": 7,
-      "group": null,
-      "teamId": "420",
-      "name": "BMA365 Bamberg Baskets",
-      "wins": 7,
-      "losses": 5,
-      "winPct": 58.33,
-      "lastFive": [
-        "L",
-        "L",
-        "W",
-        "W",
-        "W"
-      ],
-      "pointsFor": 1051,
-      "pointsAgainst": 1014,
-      "diff": 37
-    },
-    {
-      "rank": 8,
       "group": null,
       "teamId": "426",
       "name": "SKYLINERS",
@@ -156,7 +137,7 @@
       "diff": 34
     },
     {
-      "rank": 9,
+      "rank": 8,
       "group": null,
       "teamId": "428",
       "name": "SYNTAINICS MBC",
@@ -173,6 +154,25 @@
       "pointsFor": 1084,
       "pointsAgainst": 1089,
       "diff": -5
+    },
+    {
+      "rank": 9,
+      "group": null,
+      "teamId": "420",
+      "name": "BMA365 Bamberg Baskets",
+      "wins": 7,
+      "losses": 6,
+      "winPct": 53.85,
+      "lastFive": [
+        "L",
+        "W",
+        "W",
+        "W",
+        "L"
+      ],
+      "pointsFor": 1132,
+      "pointsAgainst": 1110,
+      "diff": 22
     },
     {
       "rank": 10,
@@ -234,62 +234,43 @@
     {
       "rank": 13,
       "group": null,
-      "teamId": "430",
-      "name": "EWE Baskets Oldenburg",
-      "wins": 4,
+      "teamId": "554",
+      "name": "Veolia Towers Hamburg",
+      "wins": 5,
       "losses": 8,
-      "winPct": 33.33,
+      "winPct": 38.46,
       "lastFive": [
+        "W",
         "W",
         "L",
         "L",
-        "L",
-        "L"
+        "W"
       ],
-      "pointsFor": 896,
-      "pointsAgainst": 1030,
-      "diff": -134
+      "pointsFor": 1116,
+      "pointsAgainst": 1199,
+      "diff": -83
     },
     {
       "rank": 14,
       "group": null,
-      "teamId": "554",
-      "name": "Veolia Towers Hamburg",
-      "wins": 4,
+      "teamId": "540",
+      "name": "Fitness First Würzburg Baskets",
+      "wins": 5,
       "losses": 8,
-      "winPct": 33.33,
+      "winPct": 38.46,
       "lastFive": [
-        "W",
-        "W",
-        "W",
         "L",
-        "L"
+        "L",
+        "L",
+        "L",
+        "W"
       ],
-      "pointsFor": 1021,
-      "pointsAgainst": 1108,
-      "diff": -87
+      "pointsFor": 1101,
+      "pointsAgainst": 1120,
+      "diff": -19
     },
     {
       "rank": 15,
-      "group": null,
-      "teamId": "540",
-      "name": "Fitness First Würzburg Baskets",
-      "wins": 4,
-      "losses": 8,
-      "winPct": 33.33,
-      "lastFive": [
-        "L",
-        "L",
-        "L",
-        "L",
-        "L"
-      ],
-      "pointsFor": 1005,
-      "pointsAgainst": 1039,
-      "diff": -34
-    },
-    {
-      "rank": 16,
       "group": null,
       "teamId": "473",
       "name": "Phoenix Hagen",
@@ -306,6 +287,25 @@
       "pointsFor": 1098,
       "pointsAgainst": 1188,
       "diff": -90
+    },
+    {
+      "rank": 16,
+      "group": null,
+      "teamId": "430",
+      "name": "EWE Baskets Oldenburg",
+      "wins": 4,
+      "losses": 9,
+      "winPct": 30.77,
+      "lastFive": [
+        "L",
+        "L",
+        "L",
+        "L",
+        "L"
+      ],
+      "pointsFor": 979,
+      "pointsAgainst": 1119,
+      "diff": -140
     },
     {
       "rank": 17,
@@ -331,19 +331,19 @@
       "group": null,
       "teamId": "483",
       "name": "Science City Jena",
-      "wins": 2,
+      "wins": 3,
       "losses": 10,
-      "winPct": 16.67,
+      "winPct": 23.08,
       "lastFive": [
         "L",
         "L",
         "L",
         "L",
-        "L"
+        "W"
       ],
-      "pointsFor": 907,
-      "pointsAgainst": 1065,
-      "diff": -158
+      "pointsFor": 996,
+      "pointsAgainst": 1148,
+      "diff": -152
     }
   ]
 }

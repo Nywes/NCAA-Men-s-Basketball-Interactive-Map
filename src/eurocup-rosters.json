@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "season": "2026-27",
   "source": "api-live.euroleague.net",
   "rosters": {
@@ -2199,7 +2199,7 @@
         "firstName": "Tim",
         "lastName": "Hegic",
         "photo": null,
-        "height": 207,
+        "height": 2011,
         "nationality": "SLO",
         "position": "Center",
         "number": "31",
@@ -2214,7 +2214,7 @@
         "firstName": "Benjamin",
         "lastName": "Kuranovic",
         "photo": null,
-        "height": 202,
+        "height": 203,
         "nationality": "AUT",
         "position": "Forward",
         "number": "30",
@@ -2274,7 +2274,7 @@
         "firstName": "Jaka",
         "lastName": "Jagodnik",
         "photo": null,
-        "height": 190,
+        "height": 192,
         "nationality": "SLO",
         "position": "Guard",
         "number": "15",
@@ -2304,7 +2304,7 @@
         "firstName": "Roman",
         "lastName": "Kolka",
         "photo": null,
-        "height": 201,
+        "height": 203,
         "nationality": "SLO",
         "position": "Forward",
         "number": "18",
@@ -3873,6 +3873,21 @@
       }
     ],
     "MAN": [
+      {
+        "code": "015580",
+        "firstName": "August",
+        "lastName": "Moller",
+        "photo": null,
+        "height": 208,
+        "nationality": "DEN",
+        "position": "Forward",
+        "number": "23",
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
       {
         "code": "015574",
         "firstName": "Ryan",
@@ -11192,6 +11207,21 @@
       }
     ],
     "TTK": [
+      {
+        "code": "015578",
+        "firstName": "Jalen",
+        "lastName": "Blackmon",
+        "photo": null,
+        "height": 190,
+        "nationality": "USA",
+        "position": "Guard",
+        "number": "5",
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
       {
         "code": "015576",
         "firstName": "Akwasi",
