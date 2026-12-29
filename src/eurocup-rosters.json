@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "season": "2026-27",
   "source": "api-live.euroleague.net",
   "rosters": {
@@ -1474,6 +1474,21 @@
     ],
     "BOS": [
       {
+        "code": "015647",
+        "firstName": "Tyrese",
+        "lastName": "Hunter",
+        "photo": null,
+        "height": 176,
+        "nationality": "USA",
+        "position": "Guard",
+        "number": "12",
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
+      {
         "code": "009911",
         "firstName": "Gary",
         "lastName": "Browne",
@@ -2226,8 +2241,8 @@
       },
       {
         "code": "015570",
-        "firstName": "Dan Matondo",
-        "lastName": "Lukanu",
+        "firstName": "Dan",
+        "lastName": "Matondo",
         "photo": null,
         "height": 196,
         "nationality": "COD",
@@ -6077,13 +6092,13 @@
         "position": "Forward",
         "number": "24",
         "ppg": 5.4,
-        "rpg": 4.8,
+        "rpg": 4.7,
         "apg": 1.6,
         "gp": 11,
         "min": 20.73939393939394,
         "spg": 0.9,
         "bpg": 0.5,
-        "tov": 0.5,
+        "tov": 0.4,
         "p2": 50,
         "p3": 22.7,
         "ft": 63.2,
@@ -8955,11 +8970,11 @@
         "min": 23.716666666666665,
         "spg": 1,
         "bpg": 1.1,
-        "tov": 4.1,
+        "tov": 4,
         "p2": 67.3,
         "p3": 33.3,
         "ft": 75.6,
-        "pir": 17.3,
+        "pir": 17.4,
         "leagueRank": {
           "pts": null,
           "reb": null,
@@ -10441,6 +10456,21 @@
       }
     ],
     "WRO": [
+      {
+        "code": "015639",
+        "firstName": "Patryk",
+        "lastName": "Pobuta",
+        "photo": null,
+        "height": 189,
+        "nationality": "POL",
+        "position": "Guard",
+        "number": "33",
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
       {
         "code": "003637",
         "firstName": "Aj",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "season": "2026-27",
   "source": "easycredit-bbl.de",
   "standings": [
@@ -8,41 +8,22 @@
       "group": null,
       "teamId": "486",
       "name": "FC Bayern Basketball",
-      "wins": 11,
+      "wins": 12,
       "losses": 2,
-      "winPct": 84.62,
+      "winPct": 85.71,
       "lastFive": [
         "W",
         "W",
         "W",
-        "W",
-        "L"
+        "L",
+        "W"
       ],
-      "pointsFor": 1215,
-      "pointsAgainst": 931,
-      "diff": 284
+      "pointsFor": 1311,
+      "pointsAgainst": 1021,
+      "diff": 290
     },
     {
       "rank": 2,
-      "group": null,
-      "teamId": "433",
-      "name": "MHP RIESEN Ludwigsburg",
-      "wins": 9,
-      "losses": 4,
-      "winPct": 69.23,
-      "lastFive": [
-        "W",
-        "W",
-        "W",
-        "W",
-        "W"
-      ],
-      "pointsFor": 1127,
-      "pointsAgainst": 1085,
-      "diff": 42
-    },
-    {
-      "rank": 3,
       "group": null,
       "teamId": "551",
       "name": "ROSTOCK SEAWOLVES",
@@ -59,6 +40,25 @@
       "pointsFor": 1178,
       "pointsAgainst": 1070,
       "diff": 108
+    },
+    {
+      "rank": 3,
+      "group": null,
+      "teamId": "433",
+      "name": "MHP RIESEN Ludwigsburg",
+      "wins": 9,
+      "losses": 5,
+      "winPct": 64.29,
+      "lastFive": [
+        "W",
+        "W",
+        "W",
+        "W",
+        "L"
+      ],
+      "pointsFor": 1217,
+      "pointsAgainst": 1181,
+      "diff": 36
     },
     {
       "rank": 4,

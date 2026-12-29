@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "season": "2026-27",
   "source": "api-live.euroleague.net",
   "rosters": {
@@ -5003,6 +5003,33 @@
     ],
     "OLY": [
       {
+        "code": "009754",
+        "firstName": "Jordan",
+        "lastName": "Loyd",
+        "photo": null,
+        "height": 193,
+        "nationality": "USA",
+        "position": "Guard",
+        "number": "10",
+        "ppg": 10.9,
+        "rpg": 3.2,
+        "apg": 2.2,
+        "gp": 19,
+        "min": 26.21578947368421,
+        "spg": 0.8,
+        "bpg": 0,
+        "tov": 1.1,
+        "p2": 61,
+        "p3": 35.9,
+        "ft": 90,
+        "pir": 11.3,
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
+      {
         "code": "007853",
         "firstName": "Shaquielle",
         "lastName": "Mckissic",
@@ -5456,7 +5483,7 @@
         "firstName": "Iason",
         "lastName": "Varvaritis",
         "photo": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnOS1/7d1fae9d-034c-4483-9f3e-64107fe76201.png",
-        "height": 203,
+        "height": 205,
         "nationality": "GRE",
         "position": "Guard",
         "number": "12",
