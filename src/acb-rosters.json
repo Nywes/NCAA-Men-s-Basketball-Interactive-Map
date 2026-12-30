@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "season": "2026-27",
   "source": "api2.acb.com",
   "rosters": {
@@ -5284,34 +5284,6 @@
         "p3": 25,
         "ft": 65.52,
         "pir": 10.4,
-        "leagueRank": {
-          "pts": null,
-          "reb": null,
-          "ast": null
-        }
-      },
-      {
-        "code": "30003505",
-        "firstName": "Amida",
-        "lastName": "Brimah",
-        "photo": "https://static.acb.com/media/PRO/00/00/94/89/65/0000948965_5-6_01.jpeg",
-        "height": 213,
-        "age": 32,
-        "nationality": "GHA",
-        "position": "Center",
-        "number": "14",
-        "gp": 3,
-        "min": 10.7,
-        "ppg": 3.3,
-        "rpg": 2.7,
-        "apg": 0.3,
-        "spg": 0,
-        "bpg": 1,
-        "tov": 1,
-        "p2": 80,
-        "p3": 0,
-        "ft": 50,
-        "pir": 5,
         "leagueRank": {
           "pts": null,
           "reb": null,

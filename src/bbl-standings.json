@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "season": "2026-27",
   "source": "easycredit-bbl.de",
   "standings": [
@@ -44,6 +44,25 @@
     {
       "rank": 3,
       "group": null,
+      "teamId": "414",
+      "name": "VET-CONCEPT Gladiators Trier",
+      "wins": 9,
+      "losses": 4,
+      "winPct": 69.23,
+      "lastFive": [
+        "L",
+        "W",
+        "L",
+        "L",
+        "W"
+      ],
+      "pointsFor": 1233,
+      "pointsAgainst": 1126,
+      "diff": 107
+    },
+    {
+      "rank": 4,
+      "group": null,
       "teamId": "433",
       "name": "MHP RIESEN Ludwigsburg",
       "wins": 9,
@@ -59,25 +78,6 @@
       "pointsFor": 1217,
       "pointsAgainst": 1181,
       "diff": 36
-    },
-    {
-      "rank": 4,
-      "group": null,
-      "teamId": "414",
-      "name": "VET-CONCEPT Gladiators Trier",
-      "wins": 8,
-      "losses": 4,
-      "winPct": 66.67,
-      "lastFive": [
-        "W",
-        "L",
-        "W",
-        "L",
-        "L"
-      ],
-      "pointsFor": 1127,
-      "pointsAgainst": 1042,
-      "diff": 85
     },
     {
       "rank": 5,
@@ -139,25 +139,6 @@
     {
       "rank": 8,
       "group": null,
-      "teamId": "428",
-      "name": "SYNTAINICS MBC",
-      "wins": 7,
-      "losses": 6,
-      "winPct": 53.85,
-      "lastFive": [
-        "L",
-        "L",
-        "L",
-        "W",
-        "L"
-      ],
-      "pointsFor": 1084,
-      "pointsAgainst": 1089,
-      "diff": -5
-    },
-    {
-      "rank": 9,
-      "group": null,
       "teamId": "420",
       "name": "BMA365 Bamberg Baskets",
       "wins": 7,
@@ -173,6 +154,25 @@
       "pointsFor": 1132,
       "pointsAgainst": 1110,
       "diff": 22
+    },
+    {
+      "rank": 9,
+      "group": null,
+      "teamId": "428",
+      "name": "SYNTAINICS MBC",
+      "wins": 7,
+      "losses": 7,
+      "winPct": 50,
+      "lastFive": [
+        "L",
+        "L",
+        "W",
+        "L",
+        "L"
+      ],
+      "pointsFor": 1168,
+      "pointsAgainst": 1195,
+      "diff": -27
     },
     {
       "rank": 10,
@@ -256,18 +256,18 @@
       "teamId": "540",
       "name": "Fitness First Würzburg Baskets",
       "wins": 5,
-      "losses": 8,
-      "winPct": 38.46,
+      "losses": 9,
+      "winPct": 35.71,
       "lastFive": [
         "L",
         "L",
         "L",
-        "L",
-        "W"
+        "W",
+        "L"
       ],
-      "pointsFor": 1101,
-      "pointsAgainst": 1120,
-      "diff": -19
+      "pointsFor": 1184,
+      "pointsAgainst": 1205,
+      "diff": -21
     },
     {
       "rank": 15,
@@ -310,6 +310,25 @@
     {
       "rank": 17,
       "group": null,
+      "teamId": "483",
+      "name": "Science City Jena",
+      "wins": 4,
+      "losses": 10,
+      "winPct": 28.57,
+      "lastFive": [
+        "L",
+        "L",
+        "L",
+        "W",
+        "W"
+      ],
+      "pointsFor": 1081,
+      "pointsAgainst": 1231,
+      "diff": -150
+    },
+    {
+      "rank": 18,
+      "group": null,
       "teamId": "422",
       "name": "Basketball Löwen Braunschweig",
       "wins": 4,
@@ -325,25 +344,6 @@
       "pointsFor": 1190,
       "pointsAgainst": 1354,
       "diff": -164
-    },
-    {
-      "rank": 18,
-      "group": null,
-      "teamId": "483",
-      "name": "Science City Jena",
-      "wins": 3,
-      "losses": 10,
-      "winPct": 23.08,
-      "lastFive": [
-        "L",
-        "L",
-        "L",
-        "L",
-        "W"
-      ],
-      "pointsFor": 996,
-      "pointsAgainst": 1148,
-      "diff": -152
     }
   ]
 }

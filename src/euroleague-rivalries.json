@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "seasonsRange": "E2019–E2026",
   "source": "api-live.euroleague.net (résultats agrégés localement)",
   "byClub": {
@@ -131,16 +131,16 @@
         "logo": "https://media-cdn.incrowdsports.com/cbb1c3ad-03d5-426a-b5ef-2832a4eee484.png"
       },
       "wins": 2,
-      "losses": 1,
-      "totalMeetings": 3,
+      "losses": 2,
+      "totalMeetings": 4,
       "lastMeeting": {
-        "date": "2026-11-12T20:05:00",
+        "date": "2026-12-29T20:00:00",
         "season": "E2026",
         "phase": "RS",
-        "homeCode": "TEL",
-        "homeScore": 80,
-        "awayCode": "HTA",
-        "awayScore": 73
+        "homeCode": "HTA",
+        "homeScore": 91,
+        "awayCode": "TEL",
+        "awayScore": 89
       }
     },
     "HTA": {
@@ -150,17 +150,17 @@
         "name": "Maccabi Rapyd Tel Aviv",
         "logo": "https://media-cdn.cortextech.io/1b533342-78f5-4932-b714-a7d80b5826b5.png"
       },
-      "wins": 1,
+      "wins": 2,
       "losses": 2,
-      "totalMeetings": 3,
+      "totalMeetings": 4,
       "lastMeeting": {
-        "date": "2026-11-12T20:05:00",
+        "date": "2026-12-29T20:00:00",
         "season": "E2026",
         "phase": "RS",
-        "homeCode": "TEL",
-        "homeScore": 80,
-        "awayCode": "HTA",
-        "awayScore": 73
+        "homeCode": "HTA",
+        "homeScore": 91,
+        "awayCode": "TEL",
+        "awayScore": 89
       }
     },
     "ULK": {
