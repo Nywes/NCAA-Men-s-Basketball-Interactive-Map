@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "season": "2026-27",
   "source": "api-live.euroleague.net",
   "standings": [
@@ -8,7 +8,7 @@
       "group": "A",
       "teamId": "JER",
       "name": "Jerusalem",
-      "wins": 11,
+      "wins": 12,
       "losses": 0,
       "winPct": 100,
       "lastFive": [
@@ -18,9 +18,9 @@
         "W",
         "W"
       ],
-      "pointsFor": 966,
-      "pointsAgainst": 794,
-      "diff": 172
+      "pointsFor": 1059,
+      "pointsAgainst": 877,
+      "diff": 182
     },
     {
       "rank": 2,
@@ -28,18 +28,18 @@
       "teamId": "ARI",
       "name": "Aris",
       "wins": 9,
-      "losses": 2,
-      "winPct": 81.8,
+      "losses": 3,
+      "winPct": 75,
       "lastFive": [
-        "W",
         "W",
         "L",
         "W",
-        "W"
+        "W",
+        "L"
       ],
-      "pointsFor": 1002,
-      "pointsAgainst": 904,
-      "diff": 98
+      "pointsFor": 1080,
+      "pointsAgainst": 989,
+      "diff": 91
     },
     {
       "rank": 3,
@@ -47,18 +47,18 @@
       "teamId": "LEM",
       "name": "Le Mans Sarthe",
       "wins": 5,
-      "losses": 6,
-      "winPct": 45.5,
+      "losses": 7,
+      "winPct": 41.7,
       "lastFive": [
+        "L",
+        "L",
+        "L",
         "W",
-        "L",
-        "L",
-        "L",
-        "W"
+        "L"
       ],
-      "pointsFor": 912,
-      "pointsAgainst": 897,
-      "diff": 15
+      "pointsFor": 995,
+      "pointsAgainst": 990,
+      "diff": 5
     },
     {
       "rank": 4,
@@ -84,38 +84,38 @@
       "group": "A",
       "teamId": "LJU",
       "name": "Cedevita Olimpija",
-      "wins": 4,
+      "wins": 5,
       "losses": 7,
-      "winPct": 36.4,
+      "winPct": 41.7,
       "lastFive": [
-        "W",
         "W",
         "L",
         "W",
-        "L"
+        "L",
+        "W"
       ],
-      "pointsFor": 787,
-      "pointsAgainst": 825,
-      "diff": -38
+      "pointsFor": 872,
+      "pointsAgainst": 903,
+      "diff": -31
     },
     {
       "rank": 6,
       "group": "A",
       "teamId": "RIG",
       "name": "Riga Zelli",
-      "wins": 4,
+      "wins": 5,
       "losses": 7,
-      "winPct": 36.4,
+      "winPct": 41.7,
       "lastFive": [
-        "L",
         "W",
         "L",
         "L",
-        "L"
+        "L",
+        "W"
       ],
-      "pointsFor": 833,
-      "pointsAgainst": 933,
-      "diff": -100
+      "pointsFor": 914,
+      "pointsAgainst": 999,
+      "diff": -85
     },
     {
       "rank": 7,
@@ -142,18 +142,18 @@
       "teamId": "BGS",
       "name": "Burgos",
       "wins": 3,
-      "losses": 8,
-      "winPct": 27.3,
+      "losses": 9,
+      "winPct": 25,
       "lastFive": [
-        "L",
         "L",
         "W",
         "L",
-        "W"
+        "W",
+        "L"
       ],
-      "pointsFor": 860,
-      "pointsAgainst": 925,
-      "diff": -65
+      "pointsFor": 926,
+      "pointsAgainst": 1006,
+      "diff": -80
     },
     {
       "rank": 1,
@@ -234,62 +234,24 @@
     {
       "rank": 5,
       "group": "B",
-      "teamId": "FRA",
-      "name": "Skyliners",
-      "wins": 4,
+      "teamId": "CLU",
+      "name": "Cluj",
+      "wins": 5,
       "losses": 7,
-      "winPct": 36.4,
+      "winPct": 41.7,
       "lastFive": [
-        "L",
+        "W",
         "L",
         "W",
         "L",
-        "L"
+        "W"
       ],
-      "pointsFor": 959,
-      "pointsAgainst": 1033,
-      "diff": -74
+      "pointsFor": 1016,
+      "pointsAgainst": 1108,
+      "diff": -92
     },
     {
       "rank": 6,
-      "group": "B",
-      "teamId": "CLU",
-      "name": "Cluj",
-      "wins": 4,
-      "losses": 7,
-      "winPct": 36.4,
-      "lastFive": [
-        "L",
-        "W",
-        "L",
-        "W",
-        "L"
-      ],
-      "pointsFor": 920,
-      "pointsAgainst": 1018,
-      "diff": -98
-    },
-    {
-      "rank": 7,
-      "group": "B",
-      "teamId": "SIA",
-      "name": "Siauliai",
-      "wins": 4,
-      "losses": 8,
-      "winPct": 33.3,
-      "lastFive": [
-        "L",
-        "L",
-        "L",
-        "W",
-        "L"
-      ],
-      "pointsFor": 972,
-      "pointsAgainst": 1083,
-      "diff": -111
-    },
-    {
-      "rank": 8,
       "group": "B",
       "teamId": "TTK",
       "name": "Turk Telekom",
@@ -308,42 +270,80 @@
       "diff": -10
     },
     {
+      "rank": 7,
+      "group": "B",
+      "teamId": "FRA",
+      "name": "Skyliners",
+      "wins": 4,
+      "losses": 8,
+      "winPct": 33.3,
+      "lastFive": [
+        "L",
+        "W",
+        "L",
+        "L",
+        "L"
+      ],
+      "pointsFor": 1049,
+      "pointsAgainst": 1129,
+      "diff": -80
+    },
+    {
+      "rank": 8,
+      "group": "B",
+      "teamId": "SIA",
+      "name": "Siauliai",
+      "wins": 4,
+      "losses": 8,
+      "winPct": 33.3,
+      "lastFive": [
+        "L",
+        "L",
+        "L",
+        "W",
+        "L"
+      ],
+      "pointsFor": 972,
+      "pointsAgainst": 1083,
+      "diff": -111
+    },
+    {
       "rank": 1,
       "group": "C",
       "teamId": "NAP",
       "name": "Napoli",
-      "wins": 9,
+      "wins": 10,
       "losses": 2,
-      "winPct": 81.8,
+      "winPct": 83.3,
       "lastFive": [
-        "W",
         "L",
         "W",
         "W",
-        "L"
+        "L",
+        "W"
       ],
-      "pointsFor": 998,
-      "pointsAgainst": 923,
-      "diff": 75
+      "pointsFor": 1080,
+      "pointsAgainst": 996,
+      "diff": 84
     },
     {
       "rank": 2,
       "group": "C",
       "teamId": "BUR",
       "name": "Tofas",
-      "wins": 8,
+      "wins": 9,
       "losses": 3,
-      "winPct": 72.7,
+      "winPct": 75,
       "lastFive": [
         "W",
+        "L",
+        "L",
         "W",
-        "L",
-        "L",
         "W"
       ],
-      "pointsFor": 982,
-      "pointsAgainst": 920,
-      "diff": 62
+      "pointsFor": 1087,
+      "pointsAgainst": 986,
+      "diff": 101
     },
     {
       "rank": 3,
@@ -427,18 +427,18 @@
       "teamId": "KLA",
       "name": "Neptunas",
       "wins": 2,
-      "losses": 9,
-      "winPct": 18.2,
+      "losses": 10,
+      "winPct": 16.7,
       "lastFive": [
-        "W",
+        "L",
         "L",
         "L",
         "L",
         "L"
       ],
-      "pointsFor": 913,
-      "pointsAgainst": 997,
-      "diff": -84
+      "pointsFor": 986,
+      "pointsAgainst": 1079,
+      "diff": -93
     },
     {
       "rank": 8,
@@ -446,8 +446,8 @@
       "teamId": "WRO",
       "name": "Slask",
       "wins": 1,
-      "losses": 10,
-      "winPct": 9.1,
+      "losses": 11,
+      "winPct": 8.3,
       "lastFive": [
         "L",
         "L",
@@ -455,9 +455,9 @@
         "L",
         "L"
       ],
-      "pointsFor": 879,
-      "pointsAgainst": 979,
-      "diff": -100
+      "pointsFor": 945,
+      "pointsAgainst": 1084,
+      "diff": -139
     },
     {
       "rank": 1,
@@ -500,6 +500,25 @@
     {
       "rank": 3,
       "group": "D",
+      "teamId": "ULM",
+      "name": "Ulm",
+      "wins": 6,
+      "losses": 6,
+      "winPct": 50,
+      "lastFive": [
+        "L",
+        "W",
+        "W",
+        "L",
+        "W"
+      ],
+      "pointsFor": 1051,
+      "pointsAgainst": 1026,
+      "diff": 25
+    },
+    {
+      "rank": 4,
+      "group": "D",
       "teamId": "MAN",
       "name": "Manresa",
       "wins": 6,
@@ -517,42 +536,23 @@
       "diff": -13
     },
     {
-      "rank": 4,
-      "group": "D",
-      "teamId": "ULM",
-      "name": "Ulm",
-      "wins": 5,
-      "losses": 6,
-      "winPct": 45.5,
-      "lastFive": [
-        "L",
-        "L",
-        "W",
-        "W",
-        "L"
-      ],
-      "pointsFor": 950,
-      "pointsAgainst": 936,
-      "diff": 14
-    },
-    {
       "rank": 5,
       "group": "D",
       "teamId": "BCR",
       "name": "Roma",
-      "wins": 5,
+      "wins": 6,
       "losses": 6,
-      "winPct": 45.5,
+      "winPct": 50,
       "lastFive": [
+        "L",
+        "L",
         "W",
-        "L",
-        "L",
         "W",
         "W"
       ],
-      "pointsFor": 921,
-      "pointsAgainst": 943,
-      "diff": -22
+      "pointsFor": 1001,
+      "pointsAgainst": 1022,
+      "diff": -21
     },
     {
       "rank": 6,
@@ -560,18 +560,18 @@
       "teamId": "LKB",
       "name": "Lietkabelis",
       "wins": 5,
-      "losses": 6,
-      "winPct": 45.5,
+      "losses": 7,
+      "winPct": 41.7,
       "lastFive": [
-        "L",
         "L",
         "W",
         "L",
-        "W"
+        "W",
+        "L"
       ],
-      "pointsFor": 865,
-      "pointsAgainst": 927,
-      "diff": -62
+      "pointsFor": 955,
+      "pointsAgainst": 1028,
+      "diff": -73
     },
     {
       "rank": 7,
@@ -579,18 +579,18 @@
       "teamId": "BOS",
       "name": "BOSNA",
       "wins": 4,
-      "losses": 7,
-      "winPct": 36.4,
+      "losses": 8,
+      "winPct": 33.3,
       "lastFive": [
-        "L",
         "W",
         "L",
         "L",
-        "W"
+        "W",
+        "L"
       ],
-      "pointsFor": 900,
-      "pointsAgainst": 933,
-      "diff": -33
+      "pointsFor": 979,
+      "pointsAgainst": 1013,
+      "diff": -34
     },
     {
       "rank": 8,

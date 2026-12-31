@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "season": "2026-27",
   "seasonName": "NBL27",
   "source": "nbl.com.au",
@@ -64,25 +64,6 @@
     {
       "rank": 4,
       "group": null,
-      "teamId": "6bf2a6e3-2626-491d-962b-48805205c06e",
-      "name": "Cairns Taipans",
-      "wins": 13,
-      "losses": 10,
-      "winPct": 56.5,
-      "lastFive": [
-        "L",
-        "L",
-        "W",
-        "W",
-        "L"
-      ],
-      "pointsFor": 2168,
-      "pointsAgainst": 2238,
-      "diff": -70
-    },
-    {
-      "rank": 5,
-      "group": null,
       "teamId": "3164912c-7e74-463b-8fc3-5f7d45edfcc6",
       "name": "Adelaide 36ers",
       "wins": 12,
@@ -98,6 +79,25 @@
       "pointsFor": 2028,
       "pointsAgainst": 2023,
       "diff": 5
+    },
+    {
+      "rank": 5,
+      "group": null,
+      "teamId": "6bf2a6e3-2626-491d-962b-48805205c06e",
+      "name": "Cairns Taipans",
+      "wins": 13,
+      "losses": 11,
+      "winPct": 54.2,
+      "lastFive": [
+        "L",
+        "W",
+        "W",
+        "L",
+        "L"
+      ],
+      "pointsFor": 2251,
+      "pointsAgainst": 2342,
+      "diff": -91
     },
     {
       "rank": 6,
@@ -124,18 +124,18 @@
       "teamId": "105249a3-251d-4a9d-94f4-f57b8e0854b3",
       "name": "Illawarra Hawks",
       "wins": 11,
-      "losses": 11,
-      "winPct": 50,
+      "losses": 12,
+      "winPct": 47.8,
       "lastFive": [
         "W",
         "W",
         "W",
         "W",
-        "W"
+        "L"
       ],
-      "pointsFor": 2154,
-      "pointsAgainst": 2225,
-      "diff": -71
+      "pointsFor": 2247,
+      "pointsAgainst": 2325,
+      "diff": -78
     },
     {
       "rank": 8,
@@ -161,38 +161,38 @@
       "group": null,
       "teamId": "3bdb8ad6-7cf0-464d-b62c-eaca9145d06e",
       "name": "South East Melbourne Phoenix",
-      "wins": 7,
+      "wins": 8,
       "losses": 13,
-      "winPct": 35,
+      "winPct": 38.1,
       "lastFive": [
-        "L",
         "W",
         "L",
         "L",
+        "W",
         "W"
       ],
-      "pointsFor": 1911,
-      "pointsAgainst": 1930,
-      "diff": -19
+      "pointsFor": 2011,
+      "pointsAgainst": 2023,
+      "diff": -12
     },
     {
       "rank": 10,
       "group": null,
       "teamId": "bbae77db-317d-4c17-aa04-75d53d20ad15",
       "name": "NZ Breakers",
-      "wins": 6,
+      "wins": 7,
       "losses": 14,
-      "winPct": 30,
+      "winPct": 33.3,
       "lastFive": [
         "L",
         "L",
-        "L",
         "W",
-        "L"
+        "L",
+        "W"
       ],
-      "pointsFor": 1828,
-      "pointsAgainst": 1860,
-      "diff": -32
+      "pointsFor": 1932,
+      "pointsAgainst": 1943,
+      "diff": -11
     }
   ]
 }
