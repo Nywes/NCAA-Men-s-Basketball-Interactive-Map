@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "season": "2026-27",
   "source": "legabasket.it",
   "rosters": {
@@ -4706,7 +4706,7 @@
         "lastName": "Flauto",
         "photo": null,
         "height": null,
-        "age": 17,
+        "age": 18,
         "nationality": "ITA",
         "position": "",
         "number": "9",
@@ -6702,7 +6702,7 @@
         "lastName": "Iuzzolino",
         "photo": "https://lba-media.s3.eu-south-1.amazonaws.com/variants/hv1d9NioB2oHDzjXLkyFxUEz/thumb",
         "height": 185,
-        "age": 24,
+        "age": 25,
         "nationality": "USA",
         "position": "Guard",
         "number": "33",

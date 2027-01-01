@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "season": "2026-27",
   "source": "easycredit-bbl.de",
   "standings": [
@@ -27,19 +27,19 @@
       "group": null,
       "teamId": "551",
       "name": "ROSTOCK SEAWOLVES",
-      "wins": 9,
+      "wins": 10,
       "losses": 4,
-      "winPct": 69.23,
+      "winPct": 71.43,
       "lastFive": [
         "W",
         "W",
         "W",
-        "W",
-        "L"
+        "L",
+        "W"
       ],
-      "pointsFor": 1178,
-      "pointsAgainst": 1070,
-      "diff": 108
+      "pointsFor": 1275,
+      "pointsAgainst": 1156,
+      "diff": 119
     },
     {
       "rank": 3,
@@ -104,18 +104,18 @@
       "teamId": "413",
       "name": "ALBA BERLIN",
       "wins": 8,
-      "losses": 6,
-      "winPct": 57.14,
+      "losses": 7,
+      "winPct": 53.33,
       "lastFive": [
+        "W",
+        "W",
+        "W",
         "L",
-        "W",
-        "W",
-        "W",
         "L"
       ],
-      "pointsFor": 1239,
-      "pointsAgainst": 1211,
-      "diff": 28
+      "pointsFor": 1325,
+      "pointsAgainst": 1308,
+      "diff": 17
     },
     {
       "rank": 7,

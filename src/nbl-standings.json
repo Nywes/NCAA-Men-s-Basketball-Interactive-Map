@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "season": "2026-27",
   "seasonName": "NBL27",
   "source": "nbl.com.au",
@@ -48,18 +48,18 @@
       "teamId": "0602b1bc-8dfb-488c-ac11-7895de1a7556",
       "name": "Tasmania JackJumpers",
       "wins": 11,
-      "losses": 8,
-      "winPct": 57.9,
+      "losses": 9,
+      "winPct": 55,
       "lastFive": [
-        "W",
+        "L",
         "L",
         "L",
         "L",
         "L"
       ],
-      "pointsFor": 1773,
-      "pointsAgainst": 1740,
-      "diff": 33
+      "pointsFor": 1842,
+      "pointsAgainst": 1836,
+      "diff": 6
     },
     {
       "rank": 4,
@@ -104,19 +104,19 @@
       "group": null,
       "teamId": "bc5327d5-322e-4796-b103-4c3b63869edb",
       "name": "Perth Wildcats",
-      "wins": 10,
+      "wins": 11,
       "losses": 10,
-      "winPct": 50,
+      "winPct": 52.4,
       "lastFive": [
         "W",
-        "W",
         "L",
         "L",
-        "L"
+        "L",
+        "W"
       ],
-      "pointsFor": 1939,
-      "pointsAgainst": 1970,
-      "diff": -31
+      "pointsFor": 2035,
+      "pointsAgainst": 2039,
+      "diff": -4
     },
     {
       "rank": 7,
