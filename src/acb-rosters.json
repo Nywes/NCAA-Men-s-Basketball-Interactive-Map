@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "season": "2026-27",
   "source": "api2.acb.com",
   "rosters": {
@@ -1354,6 +1354,34 @@
       }
     ],
     "8": [
+      {
+        "code": "30003951",
+        "firstName": "Kaodirichi",
+        "lastName": "Akobundu",
+        "photo": null,
+        "height": 208,
+        "age": 27,
+        "nationality": "NGR",
+        "position": "Forward",
+        "number": "0",
+        "gp": 0,
+        "min": null,
+        "ppg": null,
+        "rpg": null,
+        "apg": null,
+        "spg": null,
+        "bpg": null,
+        "tov": null,
+        "p2": null,
+        "p3": null,
+        "ft": null,
+        "pir": null,
+        "leagueRank": {
+          "pts": null,
+          "reb": null,
+          "ast": null
+        }
+      },
       {
         "code": "30000095",
         "firstName": "Yannick",

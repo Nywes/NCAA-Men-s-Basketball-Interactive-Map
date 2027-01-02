@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "season": "2026-27",
   "source": "legabasket.it",
   "rosters": {
@@ -2850,7 +2850,7 @@
         "lastName": "Pavan",
         "photo": "https://lba-media.s3.eu-south-1.amazonaws.com/variants/XoxCb7U8UC9EuqCVLNJhc1R7/thumb",
         "height": 201,
-        "age": 18,
+        "age": 19,
         "nationality": "ITA",
         "position": "",
         "number": "15",
@@ -6956,7 +6956,7 @@
         "lastName": "Moon",
         "photo": "https://lba-media.s3.eu-south-1.amazonaws.com/variants/aQEXbZU2tXozY4Qb6FU73awP/thumb",
         "height": 183,
-        "age": 31,
+        "age": 32,
         "nationality": "USA",
         "position": "Guard",
         "number": "17",
